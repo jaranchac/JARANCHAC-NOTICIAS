@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "r": "(que es|como funciona|hablame|informacion|cuentame).*tren maya|^(el )?tren maya\\??$",
+  "a": "🚆 El Tren Maya es un tren de pasajeros de unos 1,554 km que recorre Quintana Roo, Yucatán, Campeche, Tabasco y Chiapas, con 34 estaciones y paraderos. Conecta lugares como Cancún (incluido el aeropuerto), Tulum, Mérida y Palenque. Consulta horarios y precios en su sitio oficial antes de viajar.",
+  "t": "tren maya",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(como (llego|llegar|ir|voy|me voy)|transporte|autobus).*(de|desde) (el aeropuerto de )?cancun (a|hasta) tulum|como (llego|llegar|ir|voy) (a|hasta) tulum",
+  "a": "🚌 De Cancún a Tulum: en autobús ADO son unas 2.5 a 3 horas; en Tren Maya, cerca de 2 horas desde la estación del aeropuerto; en auto, alrededor de 2 horas por la carretera 307. La estación del tren queda fuera del centro, así que calcula ese traslado. Confirma horarios y precios.",
+  "t": "cómo ir a Tulum",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(entrada|entrar|boleto).*(tulum|jaguar)|(tulum|jaguar).*(entrada|boleto)|parque (del )?jaguar",
+  "a": "🏛️ Zona arqueológica de Tulum: según reportes de noviembre de 2026, la tarifa unificada es de 265 pesos para extranjeros y 80 para mexicanos, y abre de 8:00 a 17:00 (último acceso 15:30). El Parque del Jaguar y sus playas son de acceso gratuito. Precios y horarios pueden cambiar: confirma con el INAH.",
+  "t": "entrada a Tulum",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(como (llego|llegar|ir|voy)|ferry|barco|transporte).*isla mujeres|isla mujeres.*(ferry|barco)",
+  "a": "⛴️ A Isla Mujeres se llega en ferry: desde Puerto Juárez (centro de Cancún) son unos 20 minutos, y desde la Zona Hotelera, por ejemplo Playa Tortugas, unos 30. Revisa horarios y tarifas con la empresa naviera el día de tu viaje.",
+  "t": "ferry Isla Mujeres",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "tiburon(es)? ballena|whale shark",
+  "a": "🦈 El nado con tiburón ballena en Quintana Roo es de temporada: del 15 de mayo al 17 de septiembre, así que en diciembre no se puede. Se sale sobre todo desde Isla Mujeres, Holbox y Cancún; elige un operador autorizado y respeta las reglas de no tocarlos.",
+  "t": "tiburón ballena",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(vuelos?|volar|directo).*toronto|toronto.*(vuelos?|directo)",
+  "a": "✈️ Sí, hay vuelos directos de Toronto (YYZ) a Cancún: Air Canada, Air Transat, WestJet, Flair y Porter tienen la ruta, con unas 4 horas y media de vuelo. Las frecuencias cambian según la temporada, así que confirma fechas y tarifas con la aerolínea.",
+  "t": "vuelos desde Toronto",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "visitax|impuesto (de |al )?turis",
+  "a": "💵 El Visitax es el cobro de Quintana Roo a turistas extranjeros. Desde febrero de 2026 es de 293 pesos por persona (suele actualizarse cada año). Págalo solo en el sitio oficial visitax.gob.mx; otras páginas con nombre parecido no son del gobierno.",
+  "t": "Visitax",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(llevar|traer|meter|ingresar|entrar con|viajar con|paso con|pasar).*(medicamento|medicina|medicinas|pastillas|receta medica)",
+  "a": "💊 Puedes entrar a México con medicamentos de uso personal: lleva receta o carta médica (de preferencia traducida al español), solo la cantidad para tu viaje, y decláralos en aduana. Ojo: algunos que en otros países se venden sin receta, como la pseudoefedrina, están controlados o prohibidos. Confirma con la embajada de México o COFEPRIS.",
+  "t": "medicamentos a México",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "pasaporte.*(estados unidos|eeuu|ee\\. ?uu|\\busa\\b)|(estados unidos|eeuu|ee\\. ?uu|\\busa\\b).*pasaporte",
+  "a": "🛂 Sí. Para volar de Estados Unidos a Cancún necesitas pasaporte en libreta (passport book), vigente al entrar; la tarjeta de pasaporte no sirve para viajes aéreos. Los requisitos pueden cambiar y dependen de tu nacionalidad: confirma en travel.state.gov o con el consulado de México.",
+  "t": "pasaporte desde EE.UU.",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "^(?!.*(clima|receta|vuelo|hotel))(?=.*cancun)(?=.*(navidad|ano nuevo|fin de ano|nochevieja))",
+  "a": "🎄 Fiestas 2026 en Cancún: hay Villa Navideña en Happi Arena (GO Grand Outlet) del 11 al 24 de diciembre, y para Año Nuevo varias fiestas y cenas en la Zona Hotelera con boleto, además de cenas en hoteles. Reserva con anticipación y confirma fechas y precios con los organizadores.",
+  "t": "Navidad y Año Nuevo",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "mundial.*(femenil|femenino)|(femenil|femenina).*mundial|brasil 2027",
+  "a": "⚽ El Mundial Femenil de Brasil 2027 es del 24 de junio al 25 de julio. México está en el Grupo G: juega contra Japón el 28 de junio, Argelia el 3 de julio y Países Bajos el 8 de julio. Confirma horarios en el sitio de FIFA.",
+  "t": "Mundial Femenil 2027",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "^(?!.*(clausura|femenil))(?=.*(liga mx|apertura 2026|cruz azul))(?=.*(final|campeon|quien gano))",
+  "a": "🏆 Cruz Azul es campeón del Apertura 2026 y logra el bicampeonato: venció 5-4 en penales a Chivas el 13 de diciembre, tras empatar 3-3 en el marcador global.",
+  "t": "final Liga MX",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "^(?!.*(femenil|femenina|mundial))(?=.*(cuando juega|proximo partido|siguiente partido))(?=.*(seleccion|\\btri\\b))",
+  "a": "⚽ El próximo partido anunciado de la Selección Mexicana varonil es un amistoso contra Guatemala el domingo 31 de enero de 2027, en el Q2 Stadium de Austin, Texas. Confirma el horario en los canales oficiales de la selección.",
+  "t": "próximo partido del Tri",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "^(?!.*(hoy|ahora))(?=.*(frentes? frios?))",
+  "a": "🧥 En Cancún los frentes fríos (nortes) llegan sobre todo de otoño a inicios de primavera y traen lluvia, viento y oleaje. El frío suele ser moderado; en eventos fuertes se han registrado 10 a 12 °C en Playa del Carmen y Tulum. Lleva una sudadera o chamarra ligera y revisa el pronóstico del Servicio Meteorológico Nacional.",
+  "t": "frentes fríos Cancún",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "capital (de |del )?(japon|japonesa)",
+  "a": "🗼 La capital de Japón es Tokio, una de las áreas metropolitanas más grandes del mundo.",
+  "t": "capital de Japón",
+  "v": "2026-12-14"
+ }
+]
