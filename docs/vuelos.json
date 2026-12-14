@@ -1,68 +1,14 @@
 {
- "actualizado": 1797279479394,
- "fuente": "AirNav Radar (llegadas) y Airportia.com (salidas)",
+ "actualizado": 1797282729380,
+ "fuente": "Cancuniairport.com (próximos vuelos, tabla de las 11:09) y AirNav Radar (vuelos recientes, 15:11)",
  "llegadas": [
-  {
-   "h": "15:00",
-   "f": "BY192",
-   "a": "TUI Airways",
-   "o": "Mánchester",
-   "c": "MAN",
-   "e": "En vuelo",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:09",
-   "f": "AA492",
-   "a": "American Airlines",
-   "o": "Chicago",
-   "c": "ORD",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:10",
-   "f": "DL592",
-   "a": "Delta",
-   "o": "Atlanta",
-   "c": "ATL",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:10",
-   "f": "B6771",
-   "a": "JetBlue",
-   "o": "Boston",
-   "c": "BOS",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:15",
-   "f": "WS2962",
-   "a": "WestJet",
-   "o": "Montreal",
-   "c": "YUL",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:24",
-   "f": "UA2604",
-   "a": "United",
-   "o": "Houston",
-   "c": "IAH",
-   "e": "En vuelo",
-   "d": "14 dic"
-  },
   {
    "h": "15:25",
    "f": "VB2199",
-   "a": "Viva",
+   "a": "Viva Aerobus",
    "o": "Monterrey",
    "c": "MTY",
-   "e": "Aterrizó",
+   "e": "Aterrizó 15:00",
    "d": "14 dic"
   },
   {
@@ -71,25 +17,7 @@
    "a": "Volaris",
    "o": "Puebla",
    "c": "PBC",
-   "e": "Aterrizó",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:30",
-   "f": "AR1372",
-   "a": "Aerolíneas Argentinas",
-   "o": "Buenos Aires",
-   "c": "EZE",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:30",
-   "f": "WN307",
-   "a": "Southwest",
-   "o": "Houston",
-   "c": "HOU",
-   "e": "Retrasado",
+   "e": "Aterrizó 15:01",
    "d": "14 dic"
   },
   {
@@ -98,16 +26,16 @@
    "a": "Volaris",
    "o": "Guadalajara",
    "c": "GDL",
-   "e": "Aterrizó",
+   "e": "Aterrizó 14:56",
    "d": "14 dic"
   },
   {
    "h": "15:35",
    "f": "VB7409",
-   "a": "Viva",
+   "a": "Viva Aerobus",
    "o": "Monterrey",
    "c": "MTY",
-   "e": "Aterrizó",
+   "e": "Aterrizó 15:08",
    "d": "14 dic"
   },
   {
@@ -115,127 +43,244 @@
    "f": "AC1828",
    "a": "Air Canada",
    "o": "Edmonton",
-   "c": "YEG",
-   "e": "Aterrizó",
+   "c": "",
+   "e": "Aterrizó 14:55",
    "d": "14 dic"
   },
   {
-   "h": "15:35",
-   "f": "DL648",
+   "h": "16:20",
+   "f": "DL594",
    "a": "Delta",
-   "o": "Mineápolis",
-   "c": "MSP",
-   "e": "En vuelo",
+   "o": "Seattle",
+   "c": "SEA",
+   "e": "Programado",
    "d": "14 dic"
   },
   {
-   "h": "15:36",
-   "f": "AM524",
+   "h": "16:30",
+   "f": "UA1276",
+   "a": "United Airlines",
+   "o": "Los Ángeles",
+   "c": "LAX",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:34",
+   "f": "Y43939",
+   "a": "Volaris",
+   "o": "San José",
+   "c": "SJO",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:35",
+   "f": "WN131",
+   "a": "Southwest",
+   "o": "Denver",
+   "c": "DEN",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:35",
+   "f": "VB2171",
+   "a": "Viva Aerobus",
+   "o": "Monterrey",
+   "c": "MTY",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:36",
+   "f": "AA158",
+   "a": "American Airlines",
+   "o": "Miami",
+   "c": "MIA",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:55",
+   "f": "UA1618",
+   "a": "United Airlines",
+   "o": "Washington",
+   "c": "IAD",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:55",
+   "f": "BA2203",
+   "a": "British Airways",
+   "o": "Londres",
+   "c": "LGW",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:55",
+   "f": "AC1314",
+   "a": "Air Canada",
+   "o": "Vancouver",
+   "c": "YVR",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:56",
+   "f": "AM596",
    "a": "Aeroméxico",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "En vuelo",
+   "o": "Ciudad de México (AIFA)",
+   "c": "NLU",
+   "e": "Programado",
    "d": "14 dic"
   },
   {
-   "h": "15:36",
-   "f": "CM324",
-   "a": "Copa Airlines",
-   "o": "Ciudad de Panamá",
-   "c": "PTY",
+   "h": "16:57",
+   "f": "DM7002",
+   "a": "Arajet",
+   "o": "Punta Cana",
+   "c": "PUJ",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:00",
+   "f": "WS2712",
+   "a": "WestJet",
+   "o": "Toronto",
+   "c": "YYZ",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:00",
+   "f": "AV264",
+   "a": "Avianca",
+   "o": "Bogotá",
+   "c": "BOG",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:00",
+   "f": "WN1607",
+   "a": "Southwest",
+   "o": "Baltimore",
+   "c": "BWI",
    "e": "Retrasado",
    "d": "14 dic"
   },
   {
-   "h": "15:37",
-   "f": "UA1167",
-   "a": "United",
-   "o": "Houston",
-   "c": "IAH",
-   "e": "En vuelo",
+   "h": "17:08",
+   "f": "UA1679",
+   "a": "United Airlines",
+   "o": "San Francisco",
+   "c": "SFO",
+   "e": "Programado",
    "d": "14 dic"
   },
   {
-   "h": "15:40",
-   "f": "WS2360",
+   "h": "17:09",
+   "f": "Y43519",
+   "a": "Volaris",
+   "o": "Querétaro",
+   "c": "QRO",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:19",
+   "f": "B61365",
+   "a": "JetBlue",
+   "o": "Tampa",
+   "c": "TPA",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:27",
+   "f": "Y43931",
+   "a": "Volaris",
+   "o": "Ciudad de Guatemala",
+   "c": "GUA",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:30",
+   "f": "AA1507",
+   "a": "American Airlines",
+   "o": "Dallas",
+   "c": "DFW",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:35",
+   "f": "LP2456",
+   "a": "LATAM Perú",
+   "o": "Lima",
+   "c": "LIM",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:35",
+   "f": "AM532",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:40",
+   "f": "VB2027",
+   "a": "Viva Aerobus",
+   "o": "Puebla",
+   "c": "PBC",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:40",
+   "f": "WS2052",
    "a": "WestJet",
-   "o": "Saskatoon",
-   "c": "YXE",
-   "e": "En vuelo",
+   "o": "Vancouver",
+   "c": "YVR",
+   "e": "Programado",
    "d": "14 dic"
   },
   {
-   "h": "15:40",
-   "f": "AA1326",
-   "a": "American Airlines",
-   "o": "Nueva York",
-   "c": "JFK",
-   "e": "En vuelo",
+   "h": "17:50",
+   "f": "WS2202",
+   "a": "WestJet",
+   "o": "Calgary",
+   "c": "YYC",
+   "e": "Programado",
    "d": "14 dic"
   },
   {
-   "h": "15:45",
-   "f": "VB2255",
-   "a": "Viva",
-   "o": "Tuxtla Gutiérrez",
-   "c": "TGZ",
-   "e": "En vuelo",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:45",
-   "f": "UA2030",
-   "a": "United",
-   "o": "Denver",
-   "c": "DEN",
-   "e": "En vuelo",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:50",
-   "f": "AA3029",
-   "a": "American Airlines",
-   "o": "Phoenix",
-   "c": "PHX",
-   "e": "En vuelo",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:55",
-   "f": "AV68",
-   "a": "Avianca",
-   "o": "Bogotá",
-   "c": "BOG",
-   "e": "En vuelo",
+   "h": "18:00",
+   "f": "AC1882",
+   "a": "Air Canada",
+   "o": "Montreal",
+   "c": "YUL",
+   "e": "Programado",
    "d": "14 dic"
   }
  ],
  "salidas": [
   {
-   "h": "14:45",
-   "f": "WS2537",
-   "a": "WestJet",
-   "o": "Winnipeg",
-   "c": "YWG",
-   "e": "En vuelo",
-   "d": "14 dic"
-  },
-  {
-   "h": "14:50",
-   "f": "VB2166",
-   "a": "Viva",
-   "o": "Monterrey",
-   "c": "MTY",
-   "e": "En vuelo",
-   "d": "14 dic"
-  },
-  {
    "h": "14:58",
    "f": "Y43502",
    "a": "Volaris",
-   "o": "León/Guanajuato",
+   "o": "León/Silao",
    "c": "BJX",
-   "e": "En vuelo",
+   "e": "Salió",
    "d": "14 dic"
   },
   {
@@ -244,160 +289,34 @@
    "a": "Volaris",
    "o": "Ciudad de México (AIFA)",
    "c": "NLU",
-   "e": "En vuelo",
+   "e": "Salió",
+   "d": "14 dic"
+  },
+  {
+   "h": "15:10",
+   "f": "AC1373",
+   "a": "Air Canada",
+   "o": "Toronto",
+   "c": "YYZ",
+   "e": "Salió",
+   "d": "14 dic"
+  },
+  {
+   "h": "15:11",
+   "f": "AA1750",
+   "a": "American Airlines",
+   "o": "Dallas",
+   "c": "DFW",
+   "e": "Salió",
    "d": "14 dic"
   },
   {
    "h": "15:15",
-   "f": "VB7090",
-   "a": "Viva",
-   "o": "Veracruz",
-   "c": "VER",
-   "e": "En vuelo",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:21",
-   "f": "AM539",
-   "a": "Aeroméxico",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:25",
-   "f": "WS2303",
-   "a": "WestJet",
-   "o": "Edmonton",
-   "c": "YEG",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:30",
-   "f": "WN750",
-   "a": "Southwest",
-   "o": "Kansas City",
-   "c": "MCI",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:34",
-   "f": "AA792",
-   "a": "American Airlines",
-   "o": "Charlotte",
-   "c": "CLT",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:40",
-   "f": "VB2134",
-   "a": "Viva",
-   "o": "Guadalajara",
-   "c": "GDL",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:44",
-   "f": "Y43628",
-   "a": "Volaris",
-   "o": "Morelia",
-   "c": "MLM",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:49",
-   "f": "AA2577",
-   "a": "American Airlines",
-   "o": "Miami",
-   "c": "MIA",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:50",
-   "f": "VB2264",
-   "a": "Viva",
-   "o": "Tijuana",
-   "c": "TIJ",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "15:55",
-   "f": "WS2413",
-   "a": "WestJet",
-   "o": "Regina",
-   "c": "YQR",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "16:00",
-   "f": "AA2850",
-   "a": "American Airlines",
-   "o": "Nueva York",
-   "c": "JFK",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "16:09",
-   "f": "AA1799",
-   "a": "American Airlines",
-   "o": "Chicago",
-   "c": "ORD",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "16:10",
-   "f": "B61852",
-   "a": "JetBlue",
-   "o": "Nueva York",
-   "c": "JFK",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "16:10",
-   "f": "DL1962",
-   "a": "Delta",
-   "o": "Atlanta",
-   "c": "ATL",
-   "e": "Retrasado",
-   "d": "14 dic"
-  },
-  {
-   "h": "16:10",
-   "f": "LA2459",
-   "a": "LATAM",
-   "o": "Lima",
-   "c": "LIM",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "16:15",
-   "f": "WS2053",
-   "a": "WestJet",
-   "o": "Vancouver",
-   "c": "YVR",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "16:15",
-   "f": "WS2965",
-   "a": "WestJet",
-   "o": "Montreal",
-   "c": "YUL",
-   "e": "Programado",
+   "f": "UA1136",
+   "a": "United Airlines",
+   "o": "Denver",
+   "c": "DEN",
+   "e": "Salió",
    "d": "14 dic"
   },
   {
@@ -419,29 +338,38 @@
    "d": "14 dic"
   },
   {
-   "h": "16:25",
+   "h": "16:30",
+   "f": "B6772",
+   "a": "JetBlue",
+   "o": "Boston",
+   "c": "BOS",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:30",
    "f": "VB7408",
-   "a": "Viva",
+   "a": "Viva Aerobus",
    "o": "Monterrey",
    "c": "MTY",
    "e": "Programado",
    "d": "14 dic"
   },
   {
-   "h": "16:30",
-   "f": "B6772",
-   "a": "JetBlue",
-   "o": "Boston",
-   "c": "BOS",
-   "e": "Retrasado",
+   "h": "16:34",
+   "f": "UA1134",
+   "a": "United Airlines",
+   "o": "Denver",
+   "c": "DEN",
+   "e": "Programado",
    "d": "14 dic"
   },
   {
-   "h": "16:34",
-   "f": "UA1134",
-   "a": "United",
-   "o": "Denver",
-   "c": "DEN",
+   "h": "16:35",
+   "f": "VB2124",
+   "a": "Viva Aerobus",
+   "o": "Villahermosa",
+   "c": "VSA",
    "e": "Programado",
    "d": "14 dic"
   },
@@ -456,20 +384,11 @@
   },
   {
    "h": "16:35",
-   "f": "VB2124",
-   "a": "Viva",
-   "o": "Villahermosa",
-   "c": "VSA",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "16:35",
    "f": "WN1018",
    "a": "Southwest",
    "o": "Denver",
    "c": "DEN",
-   "e": "Retrasado",
+   "e": "Programado",
    "d": "14 dic"
   },
   {
@@ -478,6 +397,150 @@
    "a": "American Airlines",
    "o": "Dallas",
    "c": "DFW",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:40",
+   "f": "VB2194",
+   "a": "Viva Aerobus",
+   "o": "Monterrey",
+   "c": "MTY",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:40",
+   "f": "WS2207",
+   "a": "WestJet",
+   "o": "Calgary",
+   "c": "YYC",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:46",
+   "f": "AM543",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:47",
+   "f": "CM347",
+   "a": "Copa Airlines",
+   "o": "Panamá",
+   "c": "PTY",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:47",
+   "f": "UA1019",
+   "a": "United Airlines",
+   "o": "Houston",
+   "c": "IAH",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:50",
+   "f": "AA3132",
+   "a": "American Airlines",
+   "o": "Phoenix",
+   "c": "PHX",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:55",
+   "f": "AV69",
+   "a": "Avianca",
+   "o": "Bogotá",
+   "c": "BOG",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:55",
+   "f": "VB2026",
+   "a": "Viva Aerobus",
+   "o": "Puebla",
+   "c": "PBC",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "16:55",
+   "f": "UA1133",
+   "a": "United Airlines",
+   "o": "Washington",
+   "c": "IAD",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:00",
+   "f": "AC2121",
+   "a": "Air Canada",
+   "o": "Calgary",
+   "c": "YYC",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:00",
+   "f": "TB193",
+   "a": "TUI Belgium",
+   "o": "Mánchester",
+   "c": "",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:00",
+   "f": "TB39",
+   "a": "TUI Belgium",
+   "o": "Londres (Gatwick)",
+   "c": "",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:05",
+   "f": "DL647",
+   "a": "Delta",
+   "o": "Salt Lake City",
+   "c": "SLC",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:05",
+   "f": "WS2201",
+   "a": "WestJet",
+   "o": "Calgary",
+   "c": "YYC",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:05",
+   "f": "WN587",
+   "a": "Southwest",
+   "o": "Austin",
+   "c": "AUS",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "17:06",
+   "f": "UA1712",
+   "a": "United Airlines",
+   "o": "Newark",
+   "c": "EWR",
    "e": "Programado",
    "d": "14 dic"
   }
