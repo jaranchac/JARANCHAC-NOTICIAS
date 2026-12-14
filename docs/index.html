@@ -165,6 +165,7 @@ document.addEventListener('keydown',e=>e.key==='Escape'&&closeM());
 $('#q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
 $('#th').onclick=()=>{const r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);r.dataset.theme=d?'light':'dark'};
 ART=SNAP;real=true;POS=PSNAP;render();
+fetch('noticias.json?v='+Date.now()).then(r=>r.ok?r.json():null).then(j=>{if(Array.isArray(j)&&j.length&&!COL){ART=j;render()}}).catch(()=>{});
 $('#fi').addEventListener('change',e=>{const f=e.target.files[0],v=$('#pv');if(f){v.src=URL.createObjectURL(f);v.style.display='block'}else v.style.display='none'});
 $('#f').addEventListener('reset',()=>{$('#pv').style.display='none'});
 function route(){const a=location.hash==='#admin';view();$('#adm').style.display=a&&isAdm?'block':'none';$('#noadm').style.display=a&&!isAdm?'block':'none';$('#ab').textContent=a?'Ver sitio':'Administrar';scrollTo(0,0)}
