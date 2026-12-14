@@ -1,5 +1,5 @@
 {
- "actualizado": 1797289866670,
+ "actualizado": 1797289873651,
  "fuente": "Airportcancun.com (tabla actualizada a las 18:00)",
  "llegadas": [
   {
@@ -63,15 +63,6 @@
    "o": "Dallas",
    "c": "DFW",
    "e": "Aterrizó 17:45",
-   "d": "14 dic"
-  },
-  {
-   "h": "17:35",
-   "f": "AM532",
-   "a": "Aeroméxico",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Aterrizó 17:28",
    "d": "14 dic"
   },
   {
@@ -269,6 +260,15 @@
    "a": "Viva Aerobus",
    "o": "Monterrey",
    "c": "MTY",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "20:30",
+   "f": "AC1812",
+   "a": "Air Canada",
+   "o": "Toronto",
+   "c": "YYZ",
    "e": "Programado",
    "d": "14 dic"
   }
