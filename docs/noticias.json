@@ -376,7 +376,12 @@
   "s": "cancun",
   "src": "Ruptura360, Grupo Animal y Azteca Quintana Roo",
   "url": "https://grupoanimal.mx/quintana-roo/sociedad/incendio-galerias-el-triunfo-cancun",
-  "ts": 1797199200000
+  "ts": 1797199200000,
+  "img": "https://images.pexels.com/photos/28602759/pexels-photo-28602759.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "Israyosoy S., licencia Pexels",
+  "cu": "https://www.pexels.com/photo/mexican-military-parade-with-fire-truck-in-mexico-city-28602759/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20261214x6",
@@ -387,7 +392,12 @@
   "s": "internacional",
   "src": "Al Jazeera, CBS News y Balkan Insight",
   "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
-  "ts": 1797188400000
+  "ts": 1797188400000,
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag_of_Serbia_in_Srbobran_(1).jpg?width=1280",
+  "cr": "Tournasol7, CC BY 4.0",
+  "cu": "https://commons.wikimedia.org/wiki/File:Flag_of_Serbia_in_Srbobran_(1).jpg",
+  "cp": "Wikimedia Commons",
+  "ar": true
  },
  {
   "id": "n20261214x7",
@@ -446,7 +456,12 @@
   "s": "cancun",
   "src": "Noticaribe",
   "url": "https://noticaribe.com.mx/2026/12/13/reforzara-instituto-de-la-mujer-acciones-de-prevencion-y-atencion-de-la-violencia-familiar-durante-fiestas-decembrinas/",
-  "ts": 1797174000000
+  "ts": 1797174000000,
+  "img": "https://images.pexels.com/photos/16891201/pexels-photo-16891201.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "AINNNEK, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/street-with-restaurants-in-playa-del-carmen-16891201/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20261214x10",
@@ -457,7 +472,12 @@
   "s": "mexico",
   "src": "Infobae",
   "url": "https://www.infobae.com/mexico/2026/12/13/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-13-de-diciembre-fgr-catea-residencia-de-michelle-nunez/",
-  "ts": 1797170400000
+  "ts": 1797170400000,
+  "img": "https://images.pexels.com/photos/12315548/pexels-photo-12315548.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "Carlos Jairo, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/pemex-gas-station-in-mexico-12315548/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20261214x11",
@@ -468,7 +488,12 @@
   "s": "internacional",
   "src": "Infobae, Vanguardia y El Tiempo",
   "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-acondicionados-con-explosivos-en-abrego-norte-de-santander-dejo-seis-militares-muertos-y-otros-cuatro-uniformados-heridos-3609003",
-  "ts": 1797166800000
+  "ts": 1797166800000,
+  "img": "https://images.pexels.com/photos/2962230/pexels-photo-2962230.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "Athena Sandrini, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/silhouette-of-drone-2962230/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20261214x12",
@@ -479,6 +504,11 @@
   "s": "internacional",
   "src": "Al Jazeera y The Rio Times",
   "url": "https://aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege",
-  "ts": 1797159600000
+  "ts": 1797159600000,
+  "img": "https://images.unsplash.com/photo-1603767868273-d59d712c8188?w=1280&q=80&fm=jpg",
+  "cr": "Heather Suggitt, licencia Unsplash",
+  "cu": "https://unsplash.com/photos/white-and-brown-concrete-houses-near-green-trees-during-daytime-P8ZZ0aofrXI",
+  "cp": "Unsplash",
+  "ar": true
  }
 ]
