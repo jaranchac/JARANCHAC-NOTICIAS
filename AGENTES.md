@@ -18,3 +18,8 @@ Si no hay foto con licencia clara, NO poner `img`: el sitio dibuja una ilustraci
 - Antes de usar una foto confirma en su página el autor y la licencia. Si no puedes confirmarlo, NO la uses. No inventes autores ni licencias.
 - Nunca uses fotos de medios de noticias, agencias (Reuters, AP, Getty, AFP, Mexsport) ni redes sociales.
 - Si no hay ninguna foto con licencia verificada, deja sin `img` y el sitio dibuja una ilustración.
+
+## Regla editorial (obligatoria): la nota es de Jaranchac Noticias
+- Cada noticia se escribe como NOTA PROPIA de Jaranchac Noticias: se toma la información de varias fuentes, pero se redacta de nuevo, con estructura, titular y palabras propias. Nunca se copia ni se parafrasea de cerca una sola nota original.
+- La nota NO muestra ni enlaza la nota original. El sitio ya no muestra "Leer nota original" ni el medio en la nota.
+- La fuente se cita solo para la IMAGEN (campos cr, cu, cp, ar). Los campos src y url pueden guardarse como registro interno, pero no se muestran al público.
