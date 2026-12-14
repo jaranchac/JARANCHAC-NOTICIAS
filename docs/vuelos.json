@@ -1,6 +1,6 @@
 {
- "actualizado": 1797239417996,
- "fuente": "Avionio.com",
+ "actualizado": 1797243089197,
+ "fuente": "Avionio.com y airportinfo.live",
  "llegadas": [
   {
    "h": "05:50",
@@ -235,7 +235,7 @@
    "a": "Viva",
    "o": "Ciudad de México",
    "c": "MEX",
-   "e": "Estimado 03:15",
+   "e": "Estimado 03:13",
    "d": "14 dic"
   },
   {
@@ -325,7 +325,7 @@
    "a": "Mustique Airways",
    "o": "La Habana",
    "c": "HAV",
-   "e": "Programado",
+   "e": "Estimado 06:55",
    "d": "14 dic"
   },
   {
@@ -411,6 +411,15 @@
   },
   {
    "h": "08:00",
+   "f": "AC1811",
+   "a": "Air Canada",
+   "o": "Toronto",
+   "c": "YYZ",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "08:00",
    "f": "RV1811",
    "a": "Air Canada Rouge",
    "o": "Toronto",
@@ -428,38 +437,29 @@
    "d": "14 dic"
   },
   {
+   "h": "08:02",
+   "f": "DL8001",
+   "a": "Delta Air Lines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "08:02",
+   "f": "LA7573",
+   "a": "LATAM Airlines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
    "h": "08:15",
    "f": "DL609",
    "a": "Delta Air Lines",
    "o": "Atlanta",
    "c": "ATL",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "08:20",
-   "f": "WN328",
-   "a": "Southwest Airlines",
-   "o": "Houston",
-   "c": "HOU",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "08:23",
-   "f": "UA1988",
-   "a": "United Airlines",
-   "o": "Nueva York",
-   "c": "EWR",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "08:39",
-   "f": "UA1059",
-   "a": "United Airlines",
-   "o": "Houston",
-   "c": "IAH",
    "e": "Programado",
    "d": "14 dic"
   }
