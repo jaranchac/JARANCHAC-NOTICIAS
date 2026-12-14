@@ -1,0 +1,33 @@
+{
+ "actualizado": 1797230170518,
+ "fuente": "Redacción Jaranchac (datos verificados en medios deportivos)",
+ "agenda": [
+  {
+   "f": "2027-01-31",
+   "h": "19:00",
+   "dep": "Fútbol",
+   "comp": "Amistoso internacional",
+   "e": "México vs Guatemala",
+   "lugar": "Q2 Stadium, Austin, Texas",
+   "nota": "Hora del centro de México"
+  },
+  {
+   "f": "2027-06-28",
+   "h": "",
+   "dep": "Fútbol femenil",
+   "comp": "Mundial Femenil Brasil 2027",
+   "e": "Japón vs México",
+   "lugar": "Brasil",
+   "nota": "Debut de México en el Grupo G"
+  }
+ ],
+ "resultados": [
+  {
+   "f": "2026-12-13",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Final Apertura 2026",
+   "e": "Chivas 2-1 Cruz Azul (global 3-3)",
+   "nota": "Cruz Azul campeón 5-4 en penales en el Estadio Akron"
+  }
+ ]
+}

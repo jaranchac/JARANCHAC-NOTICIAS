@@ -23,3 +23,7 @@ Si no hay foto con licencia clara, NO poner `img`: el sitio dibuja una ilustraci
 - Cada noticia se escribe como NOTA PROPIA de Jaranchac Noticias: se toma la información de varias fuentes, pero se redacta de nuevo, con estructura, titular y palabras propias. Nunca se copia ni se parafrasea de cerca una sola nota original.
 - La nota NO muestra ni enlaza la nota original. El sitio ya no muestra "Leer nota original" ni el medio en la nota.
 - La fuente se cita solo para la IMAGEN (campos cr, cu, cp, ar). Los campos src y url pueden guardarse como registro interno, pero no se muestran al público.
+
+## Agenda deportiva (docs/deportes.json)
+Formato: {"actualizado": epoch ms, "fuente": "...", "agenda": [ {"f":"AAAA-MM-DD","h":"HH:MM" (hora de Cancún, o "" si no se sabe),"dep":"Fútbol|Béisbol|Básquetbol|Box|Fórmula 1|Tenis|Futbol americano|Lucha libre|...","comp":"competencia","e":"Equipo A vs Equipo B o evento","lugar":"estadio, ciudad","tv":"canal (opcional)","nota":"dato breve (opcional)"} ], "resultados": [ {"f","dep","comp","e":"Equipo A 2-1 Equipo B","nota"} ] }
+Reglas: solo datos verificados en al menos una fuente confiable; nunca inventar horarios ni marcadores; agenda de hoy a 14 días (más grandes citas próximas); resultados de los últimos 3 días; máximo 40 en agenda y 25 en resultados.
