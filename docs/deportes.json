@@ -1,6 +1,6 @@
 {
- "actualizado": 1797231109648,
- "fuente": "ESPN, CBS Sports, NFL.com, TUDN, Claro Sports, El Desmarque, TV Azteca, Superluchas, Infobae, AP, The Canadian Press, FIFA, PGA Tour, Ministry of Sport, Mediotiempo, 24 Horas",
+ "actualizado": 1797246957061,
+ "fuente": "ESPN, CBS Sports, NFL.com, TUDN, Claro Sports, El Desmarque, TV Azteca, Superluchas, Infobae, AP, The Canadian Press, FIFA, PGA Tour, Ministry of Sport, Mediotiempo, 24 Horas, PremierLeague.com, NHL.com, Fox Sports, Sports Illustrated",
  "agenda": [
   {
    "f": "2026-12-14",
@@ -123,6 +123,15 @@
    "nota": "Inicio de serie, segunda vuelta"
   },
   {
+   "f": "2026-12-16",
+   "h": "19:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · TransPerfect San Juan Bowl",
+   "e": "South Alabama vs Fresno State",
+   "lugar": "Estadio Hiram Bithorn, San Juan, Puerto Rico",
+   "tv": "CBS Sports Network"
+  },
+  {
    "f": "2026-12-17",
    "h": "20:15",
    "dep": "Futbol americano",
@@ -130,6 +139,24 @@
    "e": "49ers de San Francisco vs Chargers de Los Ángeles",
    "lugar": "SoFi Stadium, Inglewood",
    "tv": "Prime Video"
+  },
+  {
+   "f": "2026-12-18",
+   "h": "13:00",
+   "dep": "Hockey",
+   "comp": "NHL · Global Series Alemania",
+   "e": "Blackhawks de Chicago vs Senators de Ottawa",
+   "lugar": "PSD Bank Dome, Düsseldorf, Alemania",
+   "nota": "19:00 h de Alemania"
+  },
+  {
+   "f": "2026-12-18",
+   "h": "14:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Gasparilla Bowl",
+   "e": "Cincinnati vs Alabama",
+   "lugar": "Raymond James Stadium, Tampa",
+   "tv": "ESPN"
   },
   {
    "f": "2026-12-18",
@@ -240,6 +267,15 @@
   },
   {
    "f": "2026-12-20",
+   "h": "08:00",
+   "dep": "Hockey",
+   "comp": "NHL · Global Series Alemania",
+   "e": "Blackhawks de Chicago vs Senators de Ottawa",
+   "lugar": "PSD Bank Dome, Düsseldorf, Alemania",
+   "nota": "Segundo juego; 14:00 h de Alemania"
+  },
+  {
+   "f": "2026-12-20",
    "h": "10:15",
    "dep": "Fútbol",
    "comp": "LaLiga · Jornada 17",
@@ -300,6 +336,15 @@
    "tv": "NBC"
   },
   {
+   "f": "2026-12-20",
+   "h": "",
+   "dep": "Golf",
+   "comp": "PGA Tour Champions · PNC Championship",
+   "e": "PNC Championship (torneo de padres e hijos)",
+   "lugar": "Ritz-Carlton Golf Club, Orlando, Florida",
+   "nota": "Semana del torneo: 14 al 20 de diciembre"
+  },
+  {
    "f": "2026-12-21",
    "h": "15:00",
    "dep": "Fútbol",
@@ -327,12 +372,147 @@
    "nota": "Nueve clubes mexicanos: América, Chivas, Cruz Azul, Toluca, Monterrey, Tigres, Pumas, Pachuca y León"
   },
   {
+   "f": "2026-12-22",
+   "h": "13:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Puerto Rico Bowl",
+   "e": "Delaware vs Miami (Ohio)",
+   "lugar": "Estadio Juan Ramón Loubriel, Bayamón, Puerto Rico",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-22",
+   "h": "20:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Independence Bowl",
+   "e": "Arizona State vs Washington",
+   "lugar": "Independence Stadium, Shreveport",
+   "tv": "ESPN"
+  },
+  {
    "f": "2026-12-24",
    "h": "",
    "dep": "Box",
    "comp": "Dubái",
    "e": "Jake Paul vs Cédric Doumbé",
    "lugar": "Dubái, Emiratos Árabes Unidos"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "12:00",
+   "dep": "Básquetbol",
+   "comp": "NBA · Juegos de Navidad",
+   "e": "Spurs de San Antonio vs Knicks de Nueva York",
+   "lugar": "Nueva York",
+   "tv": "ABC"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "13:00",
+   "dep": "Futbol americano",
+   "comp": "NFL · Navidad",
+   "e": "Packers de Green Bay vs Bears de Chicago",
+   "lugar": "Soldier Field, Chicago",
+   "tv": "Netflix"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "14:30",
+   "dep": "Básquetbol",
+   "comp": "NBA · Juegos de Navidad",
+   "e": "Heat de Miami vs Celtics de Boston",
+   "lugar": "Boston",
+   "tv": "ABC"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "16:30",
+   "dep": "Futbol americano",
+   "comp": "NFL · Navidad",
+   "e": "Bills de Buffalo vs Broncos de Denver",
+   "lugar": "Empower Field at Mile High, Denver",
+   "tv": "Netflix"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "17:00",
+   "dep": "Básquetbol",
+   "comp": "NBA · Juegos de Navidad",
+   "e": "76ers de Filadelfia vs Lakers de Los Ángeles",
+   "lugar": "Los Ángeles",
+   "tv": "ABC"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA · Juegos de Navidad",
+   "e": "Thunder de Oklahoma City vs Timberwolves de Minnesota",
+   "lugar": "Minneapolis",
+   "tv": "ABC"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "20:15",
+   "dep": "Futbol americano",
+   "comp": "NFL · Navidad",
+   "e": "Rams de Los Ángeles vs Seahawks de Seattle",
+   "lugar": "Lumen Field, Seattle",
+   "tv": "FOX"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "22:30",
+   "dep": "Básquetbol",
+   "comp": "NBA · Juegos de Navidad",
+   "e": "Nuggets de Denver vs Warriors de Golden State",
+   "lugar": "San Francisco",
+   "tv": "ABC"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "07:30",
+   "dep": "Fútbol",
+   "comp": "Premier League · Boxing Day",
+   "e": "Aston Villa vs Leeds United",
+   "lugar": "Villa Park, Birmingham",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "12:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Pinstripe Bowl",
+   "e": "Virginia vs Northwestern",
+   "lugar": "Yankee Stadium, Nueva York",
+   "tv": "ABC"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "12:30",
+   "dep": "Fútbol",
+   "comp": "Premier League · Boxing Day",
+   "e": "Hull City vs Liverpool",
+   "lugar": "MKM Stadium, Hull",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "Premier League · Boxing Day",
+   "e": "Newcastle vs Manchester City",
+   "lugar": "St James' Park, Newcastle",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-27",
+   "h": "14:00",
+   "dep": "Fútbol",
+   "comp": "Premier League · Boxing Day",
+   "e": "Crystal Palace vs Arsenal",
+   "lugar": "Selhurst Park, Londres",
+   "nota": "Hora convertida desde Reino Unido"
   },
   {
    "f": "2026-12-30",
@@ -342,6 +522,15 @@
    "e": "Cierre de la temporada regular 2026-27",
    "lugar": "",
    "nota": "Avanzan a playoffs los 8 mejores por puntos de ambas vueltas"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "20:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · College Football Playoff, cuartos de final (Rose Bowl)",
+   "e": "(4) Wake Forest vs ganador de primera ronda",
+   "lugar": "Rose Bowl, Pasadena, California",
+   "tv": "ESPN"
   },
   {
    "f": "2027-01-08",
