@@ -1,5 +1,5 @@
 {
- "actualizado": 1797253861809,
+ "actualizado": 1797257473125,
  "fuente": "planefinder.net",
  "llegadas": [
   {
@@ -253,45 +253,18 @@
    "c": "YYZ",
    "e": "Estimado 10:45",
    "d": "14 dic"
+  },
+  {
+   "h": "10:40",
+   "f": "WS2772",
+   "a": "WestJet",
+   "o": "Toronto",
+   "c": "YYZ",
+   "e": "Estimado 11:06",
+   "d": "14 dic"
   }
  ],
  "salidas": [
-  {
-   "h": "07:15",
-   "f": "CM104",
-   "a": "Copa Airlines",
-   "o": "Ciudad de Panamá",
-   "c": "PTY",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "07:20",
-   "f": "VB7314",
-   "a": "Viva",
-   "o": "Santa Lucía (CDMX)",
-   "c": "NLU",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "08:00",
-   "f": "AC1811",
-   "a": "Air Canada",
-   "o": "Toronto",
-   "c": "YYZ",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "08:02",
-   "f": "AM509",
-   "a": "Aeroméxico",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "14 dic"
-  },
   {
    "h": "08:15",
    "f": "DL609",
@@ -515,6 +488,51 @@
    "o": "Ciudad de México",
    "c": "MEX",
    "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "11:28",
+   "f": "F9152",
+   "a": "Frontier",
+   "o": "Atlanta",
+   "c": "ATL",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "11:30",
+   "f": "B6152",
+   "a": "JetBlue",
+   "o": "Nueva York",
+   "c": "JFK",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "11:32",
+   "f": "AA2588",
+   "a": "American Airlines",
+   "o": "Austin",
+   "c": "AUS",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "11:35",
+   "f": "AC1813",
+   "a": "Air Canada",
+   "o": "Toronto",
+   "c": "YYZ",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "11:35",
+   "f": "VB7412",
+   "a": "Viva",
+   "o": "Guadalajara",
+   "c": "GDL",
+   "e": "Estimado 11:40",
    "d": "14 dic"
   }
  ]
