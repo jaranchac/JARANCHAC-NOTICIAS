@@ -1,5 +1,95 @@
 [
  {
+  "r": "^(?=.*cancun)(?=.*madrid)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
+  "a": "✈️ Sí, hay vuelos sin escalas de Madrid (MAD) a Cancún (CUN): Air Europa, Iberojet y World2Fly figuran en la ruta, con unas 11 horas de vuelo. Las frecuencias cambian por temporada, así que confirma fechas y tarifas con la aerolínea.",
+  "t": "vuelos desde Madrid",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "^(?=.*cancun)(?=.*bogota)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
+  "a": "✈️ Un vuelo directo de Bogotá a Cancún dura cerca de 4 horas. Avianca, Wingo y Viva figuran con vuelos sin escalas. Confirma frecuencias y tarifas con la aerolínea, y revisa los requisitos de entrada a México para tu pasaporte.",
+  "t": "vuelos desde Bogotá",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(como (llego|llegar|ir|voy|me voy)|transporte|autobus).*cancun.*\\b(a|hasta|para) playa del carmen|como (llego|llegar|ir|voy) (a|hasta) playa del carmen",
+  "a": "🚌 De Cancún a Playa del Carmen: el autobús ADO sale del aeropuerto y del centro, y el trayecto suele durar de 1 h 15 a 1 h 50 según salida y tráfico. También puedes ir en taxi, traslado privado o auto por la carretera 307. Confirma horarios y tarifas con ADO.",
+  "t": "cómo ir a Playa del Carmen",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(temperatura|fria|caliente|tibia).*\\b(mar|oceano)\\b|\\b(mar|oceano)\\b.*(temperatura|fria|caliente|tibia)",
+  "a": "🌊 En diciembre el mar en Cancún ronda los 27 a 28 °C en promedio, así que se puede nadar a gusto. Con frentes fríos puede haber oleaje y bandera roja: respeta las señales de la playa.",
+  "t": "temperatura del mar",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "playas?.*(gratis|gratuitas?|publicas?|cobran)",
+  "a": "🏖️ En México las playas son de acceso público. En Cancún puedes ir sin pagar a Playa Delfines, Playa Tortugas, Playa Langosta, Gaviota Azul o Playa Marlín; camastros, sombrillas y consumos sí pueden cobrarse. Revisa la bandera antes de nadar.",
+  "t": "playas públicas",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(cuanto (cuesta|vale|es|sale)|precios?|entrada|boleto|horarios?).*chichen|chichen.*(cuesta|precios?|entrada|boleto|horarios?|abre)",
+  "a": "🏛️ Chichén Itzá: según INAH y reportes de 2026, la entrada total es de 697 pesos para extranjeros y 310 para mexicanos (cuota federal más estatal). Abre de 8:00 a 17:00, último acceso a las 16:00. Tours y transporte van aparte. Confirma el precio antes de ir, suele cambiar.",
+  "t": "entrada a Chichén Itzá",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "\\buber\\b.*aeropuerto|aeropuerto.*\\buber\\b",
+  "a": "🚕 Uber puede dejarte en el aeropuerto de Cancún, pero recogerte ahí es problemático: la autoridad federal de transporte no lo autoriza, aunque hay un amparo en disputa. Para salir sin líos usa taxi autorizado, ADO o un traslado reservado.",
+  "t": "Uber en el aeropuerto",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "\\bdron(es)?\\b|\\bdrone",
+  "a": "🚁 Puedes llevar un dron para uso personal. En México, los de 250 g o menos (con batería y cámara) no requieren registro. No vueles de noche, fuera de tu vista, a más de 122 m ni a menos de 9.2 km de un aeropuerto. Confirma reglas en aduana, AFAC y en parques o zonas arqueológicas.",
+  "t": "llevar un dron",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "^(?!.*(receta|como (hacer|preparar|se hace))).*rosca de reyes",
+  "a": "👑 La Rosca de Reyes se parte el 6 de enero, Día de Reyes. A quien le toca el muñequito del Niño Dios, la costumbre es que invite los tamales el 2 de febrero, Día de la Candelaria.",
+  "t": "Rosca de Reyes",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(receta|como (hacer|preparar|hago|preparo|se hacen?)).*bunuelos?|bunuelos?.*receta",
+  "a": "🥠 Buñuelos (12 aprox.): mezcla 500 g de harina, 1 huevo, 50 g de manteca, 1 cdita de polvo para hornear, sal y agua tibia con anís. Amasa, reposa 30 min, estira muy delgado y fríe en aceite caliente. Báñalos con miel de piloncillo y canela.",
+  "t": "receta de buñuelos",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(receta|como (hacer|preparar|hago|preparo|se hace)).*ponche|ponche.*(receta|navideno)",
+  "a": "🍵 Ponche navideño (8 tazas): hierve 2 L de agua con 1 piloncillo, 2 rajas de canela y 50 g de tamarindo. Agrega 10 tejocotes, 3 guayabas, 2 manzanas, 1 taza de caña en trozos y ciruela pasa. Cocina a fuego bajo 30 a 40 min y sirve caliente.",
+  "t": "ponche navideño",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "\\bnfl\\b|super ?bowl",
+  "a": "🏈 NFL: en Navidad juegan Packers vs Bears, Bills vs Broncos y Rams vs Seahawks. El Super Bowl LXI es el 14 de febrero de 2027 en el SoFi Stadium de Los Ángeles. Para los partidos de hoy y sus horarios, mira la agenda deportiva del sitio.",
+  "t": "NFL y Super Bowl",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "^(?!.*playa tortugas)(?=.*tortugas)(?=.*(\\bver\\b|liberar|liberacion|soltar|temporada|anida|desov|marinas))",
+  "a": "🐢 En Cancún las tortugas marinas anidan y nacen aproximadamente de mayo a octubre, así que en diciembre normalmente no hay liberaciones. En temporada, únete a una liberación organizada por un campamento tortuguero u hotel, sin flash y sin tocar nidos.",
+  "t": "ver tortugas",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(que (hacer|puedo hacer|hago)|actividades|planes?).*(llueve|lluvia|lloviendo|lluvioso)",
+  "a": "🌧️ Si llueve en Cancún: visita el Museo Maya de Cancún, el acuario, un centro comercial como La Isla, toma una clase de cocina, date un spa o disfruta tu hotel. Con tormenta eléctrica evita mar y cenotes abiertos, y confirma que tu tour siga en pie.",
+  "t": "plan si llueve",
+  "v": "2026-12-14"
+ },
+ {
+  "r": "(cuanto (dinero )?(necesito|se necesita|gasto|se gasta)|presupuesto).*(cancun|semana)",
+  "a": "💰 Depende mucho de tu estilo: calcula hospedaje, comida, transporte y tours por separado, más el Visitax si eres extranjero y un 10 a 15% de propinas. Ahorras alojándote en el centro, comiendo en mercados y usando camiones urbanos. Dime cuántos días y cuántas personas y te ayudo a planear.",
+  "t": "presupuesto del viaje",
+  "v": "2026-12-14"
+ },
+ {
   "r": "(que es|como funciona|hablame|informacion|cuentame).*tren maya|^(el )?tren maya\\??$",
   "a": "🚆 El Tren Maya es un tren de pasajeros de unos 1,554 km que recorre Quintana Roo, Yucatán, Campeche, Tabasco y Chiapas, con 34 estaciones y paraderos. Conecta lugares como Cancún (incluido el aeropuerto), Tulum, Mérida y Palenque. Consulta horarios y precios en su sitio oficial antes de viajar.",
   "t": "tren maya",
