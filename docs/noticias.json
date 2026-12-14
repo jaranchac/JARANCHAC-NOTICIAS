@@ -264,7 +264,12 @@
   "s": "internacional",
   "src": "Al Jazeera y Anadolu",
   "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda",
-  "ts": 1797228000000
+  "ts": 1797228000000,
+  "img": "https://images.unsplash.com/photo-1602792384159-e0f1e8ed0062?w=1280&q=80&fm=jpg",
+  "cr": "Kevin Choi, licencia Unsplash",
+  "cu": "https://unsplash.com/photos/city-skyline-across-body-of-water-during-daytime-AXeF1w_TLTY",
+  "cp": "Unsplash",
+  "ar": true
  },
  {
   "id": "n20261214d1",
@@ -307,7 +312,12 @@
   "s": "deportes",
   "src": "ABC Noticias, TUDN y Yucatán.com.mx",
   "ts": 1797227629085,
-  "url": "https://abcnoticias.mx/deportes/2026/12/3/mexico-enfrentara-a-la-guatemala-de-luis-fernando-tena-en-su-primer-partido-de-2027-297418.html"
+  "url": "https://abcnoticias.mx/deportes/2026/12/3/mexico-enfrentara-a-la-guatemala-de-luis-fernando-tena-en-su-primer-partido-de-2027-297418.html",
+  "img": "https://images.unsplash.com/photo-1561862663-421ccd49cb8d?w=1280&q=80&fm=jpg",
+  "cr": "David Nicolai, licencia Unsplash",
+  "cu": "https://unsplash.com/photos/soccer-field-in-stadium-Qug9S8kIRM4",
+  "cp": "Unsplash",
+  "ar": true
  },
  {
   "id": "n20261214d4",
@@ -318,7 +328,12 @@
   "s": "deportes",
   "src": "Publimetro, N+ y Telemundo",
   "ts": 1797227569085,
-  "url": "https://www.publimetro.com.mx/deportes/2026/12/06/checo-perez-firma-el-peor-ano-de-su-carrera-en-formula-1-23-grandes-premios-y-ni-un-solo-punto/"
+  "url": "https://www.publimetro.com.mx/deportes/2026/12/06/checo-perez-firma-el-peor-ano-de-su-carrera-en-formula-1-23-grandes-premios-y-ni-un-solo-punto/",
+  "img": "https://images.unsplash.com/photo-1789123472411-8dfd5c149bf0?w=1280&q=80&fm=jpg",
+  "cr": "Nenad Kaevik, licencia Unsplash",
+  "cu": "https://unsplash.com/photos/formula-1-race-car-on-track-R6KqSRMscSI",
+  "cp": "Unsplash",
+  "ar": true
  },
  {
   "id": "n20261214x3",
@@ -329,7 +344,12 @@
   "s": "mexico",
   "src": "Infobae, Anadolu y Excélsior",
   "url": "https://www.infobae.com/mexico/2026/12/13/sheinbaum-viaja-hoy-a-miami-para-la-cumbre-del-g20-agenda-comitiva-y-lo-que-busca-mexico/",
-  "ts": 1797210000000
+  "ts": 1797210000000,
+  "img": "https://images.unsplash.com/photo-1506966953602-c20cc11f75e3?w=1280&q=80&fm=jpg",
+  "cr": "Ryan Parker, licencia Unsplash",
+  "cu": "https://unsplash.com/photos/aerial-photography-of-high-rise-buildings-near-sea-mqpawAQXRyA",
+  "cp": "Unsplash",
+  "ar": true
  },
  {
   "id": "n20261214x4",
@@ -340,7 +360,12 @@
   "s": "mexico",
   "src": "Proceso, UnoTV y Milenio",
   "url": "https://www.proceso.com.mx/nacional/estados/2026/12/13/sismo-de-52-en-puerto-escondido-reportan-saldo-blanco-385408.html",
-  "ts": 1797201000000
+  "ts": 1797201000000,
+  "img": "https://images.unsplash.com/photo-1648161494429-84ad69e01370?w=1280&q=80&fm=jpg",
+  "cr": "Gerardo Suarez, licencia Unsplash",
+  "cu": "https://unsplash.com/photos/a-wave-crashes-against-a-rock-in-the-ocean-KY6LvCn9JU8",
+  "cp": "Unsplash",
+  "ar": true
  },
  {
   "id": "n20261214x1",
@@ -405,7 +430,12 @@
   "s": "cancun",
   "src": "Noticaribe y El Heraldo de México Quintana Roo",
   "url": "https://noticaribe.com.mx/2026/12/13/aeropuerto-de-cancun-programa-487-vuelos-este-domingo-mantiene-conexion-con-mas-de-70-destinos/",
-  "ts": 1797177600000
+  "ts": 1797177600000,
+  "img": "https://images.unsplash.com/photo-1732069047260-5a614b4edc12?w=1280&q=80&fm=jpg",
+  "cr": "Ahilan Sasi, licencia Unsplash",
+  "cu": "https://unsplash.com/photos/a-view-of-the-wing-of-an-airplane-flying-over-the-ocean-sKfoROqXVMs",
+  "cp": "Unsplash",
+  "ar": true
  },
  {
   "id": "n20261214x8",
