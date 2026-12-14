@@ -1,7 +1,23 @@
 {
- "actualizado": 1797230420249,
- "fuente": "TUDN, ESPN, Claro Sports, El Imparcial, Infobae, Publimetro, 365Scores, The Ring, UFCalendar, TV Azteca, Superluchas, Luz Noticias",
+ "actualizado": 1797231109648,
+ "fuente": "ESPN, CBS Sports, NFL.com, TUDN, Claro Sports, El Desmarque, TV Azteca, Superluchas, Infobae, AP, The Canadian Press, FIFA, PGA Tour, Ministry of Sport, Mediotiempo, 24 Horas",
  "agenda": [
+  {
+   "f": "2026-12-14",
+   "h": "19:00",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Panthers de Florida vs Flyers de Filadelfia",
+   "lugar": "Filadelfia"
+  },
+  {
+   "f": "2026-12-14",
+   "h": "19:30",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Oilers de Edmonton vs Canadiens de Montreal",
+   "lugar": "Montreal"
+  },
   {
    "f": "2026-12-14",
    "h": "20:00",
@@ -11,6 +27,55 @@
    "lugar": "Estadio Banorte, Ciudad de México",
    "tv": "El NUEVE, ViX",
    "nota": "Ida 2-2; el ganador enfrenta a Rayadas en la final. 19:00 h del centro de México"
+  },
+  {
+   "f": "2026-12-14",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Warriors de Golden State vs Grizzlies de Memphis",
+   "lugar": "Memphis"
+  },
+  {
+   "f": "2026-12-14",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Heat de Miami vs Bulls de Chicago",
+   "lugar": "Chicago"
+  },
+  {
+   "f": "2026-12-14",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Bucks de Milwaukee vs Mavericks de Dallas",
+   "lugar": "Dallas"
+  },
+  {
+   "f": "2026-12-14",
+   "h": "20:15",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14 (Monday Night Football)",
+   "e": "Steelers de Pittsburgh vs Jaguars de Jacksonville",
+   "lugar": "EverBank Stadium, Jacksonville",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-14",
+   "h": "20:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Knicks de Nueva York vs Rockets de Houston",
+   "lugar": "Houston"
+  },
+  {
+   "f": "2026-12-14",
+   "h": "22:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Pelicans de Nueva Orleans vs Lakers de Los Ángeles",
+   "lugar": "Los Ángeles"
   },
   {
    "f": "2026-12-15",
@@ -58,6 +123,86 @@
    "nota": "Inicio de serie, segunda vuelta"
   },
   {
+   "f": "2026-12-17",
+   "h": "20:15",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 15",
+   "e": "49ers de San Francisco vs Chargers de Los Ángeles",
+   "lugar": "SoFi Stadium, Inglewood",
+   "tv": "Prime Video"
+  },
+  {
+   "f": "2026-12-18",
+   "h": "20:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · College Football Playoff, primera ronda",
+   "e": "(9) Indiana vs (8) BYU",
+   "lugar": "LaVell Edwards Stadium, Provo, Utah",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "10:15",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 17",
+   "e": "Valencia vs Espanyol",
+   "lugar": "Mestalla, Valencia",
+   "nota": "Valencia dirigido por Javier Aguirre; 16:15 h de España"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "12:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · College Football Playoff, primera ronda",
+   "e": "(11) Iowa vs (6) Tennessee",
+   "lugar": "Neyland Stadium, Knoxville",
+   "tv": "TNT / HBO Max"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 17",
+   "e": "Barcelona vs Real Sociedad",
+   "lugar": "Spotify Camp Nou, Barcelona",
+   "nota": "21:00 h de España"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "15:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · College Football Playoff, primera ronda",
+   "e": "(12) Boise State vs (5) Texas",
+   "lugar": "Royal-Texas Memorial Stadium, Austin",
+   "tv": "ABC / ESPN"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "17:00",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 15",
+   "e": "Seahawks de Seattle vs Eagles de Filadelfia",
+   "lugar": "Lincoln Financial Field, Filadelfia",
+   "tv": "FOX"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "19:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · College Football Playoff, primera ronda",
+   "e": "(10) Texas Tech vs (7) Miami",
+   "lugar": "Hard Rock Stadium, Miami Gardens",
+   "tv": "TNT / HBO Max"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "20:20",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 15",
+   "e": "Bears de Chicago vs Bills de Buffalo",
+   "lugar": "Highmark Stadium, Orchard Park"
+  },
+  {
    "f": "2026-12-19",
    "h": "",
    "dep": "Box",
@@ -76,6 +221,103 @@
    "nota": "También Fatal 4 Way por contendiente al Campeonato Crucero AAA"
   },
   {
+   "f": "2026-12-19",
+   "h": "",
+   "dep": "Box",
+   "comp": "Peso welter · Unificación OMB/FIB",
+   "e": "Devin Haney vs Liam Paro",
+   "lugar": "Chase Center, San Francisco",
+   "tv": "DAZN",
+   "nota": "En la cartelera: Brian Norman Jr. vs Abel Ramos"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "",
+   "dep": "Box",
+   "comp": "Superpluma · Título AMB",
+   "e": "Anthony Cacace vs Nick Ball",
+   "lugar": "Belfast, Irlanda del Norte"
+  },
+  {
+   "f": "2026-12-20",
+   "h": "10:15",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 17",
+   "e": "Celta de Vigo vs Atlético de Madrid",
+   "lugar": "Balaídos, Vigo",
+   "nota": "16:15 h de España"
+  },
+  {
+   "f": "2026-12-20",
+   "h": "13:00",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 15",
+   "e": "Dolphins de Miami vs Packers de Green Bay",
+   "lugar": "Lambeau Field, Green Bay",
+   "tv": "FOX"
+  },
+  {
+   "f": "2026-12-20",
+   "h": "13:00",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 15",
+   "e": "Bengals de Cincinnati vs Panthers de Carolina",
+   "lugar": "Bank of America Stadium, Charlotte",
+   "tv": "FOX"
+  },
+  {
+   "f": "2026-12-20",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 17",
+   "e": "Deportivo La Coruña vs Real Madrid",
+   "lugar": "Riazor, La Coruña",
+   "nota": "21:00 h de España"
+  },
+  {
+   "f": "2026-12-20",
+   "h": "16:25",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 15",
+   "e": "Cowboys de Dallas vs Rams de Los Ángeles",
+   "lugar": "SoFi Stadium, Inglewood"
+  },
+  {
+   "f": "2026-12-20",
+   "h": "16:25",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 15",
+   "e": "Broncos de Denver vs Raiders de Las Vegas",
+   "lugar": "Allegiant Stadium, Las Vegas"
+  },
+  {
+   "f": "2026-12-20",
+   "h": "20:20",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 15 (Sunday Night Football)",
+   "e": "Lions de Detroit vs Vikings de Minnesota",
+   "lugar": "U.S. Bank Stadium, Minneapolis",
+   "tv": "NBC"
+  },
+  {
+   "f": "2026-12-21",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 17",
+   "e": "Athletic Club vs Betis",
+   "lugar": "San Mamés, Bilbao",
+   "nota": "Betis de Álvaro Fidalgo; 21:00 h de España"
+  },
+  {
+   "f": "2026-12-21",
+   "h": "20:15",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 15 (Monday Night Football)",
+   "e": "Patriots de Nueva Inglaterra vs Chiefs de Kansas City",
+   "lugar": "Arrowhead Stadium, Kansas City",
+   "tv": "ABC"
+  },
+  {
    "f": "2026-12-21",
    "h": "",
    "dep": "Fútbol",
@@ -83,6 +325,14 @@
    "e": "Sorteo del torneo",
    "lugar": "",
    "nota": "Nueve clubes mexicanos: América, Chivas, Cruz Azul, Toluca, Monterrey, Tigres, Pumas, Pachuca y León"
+  },
+  {
+   "f": "2026-12-24",
+   "h": "",
+   "dep": "Box",
+   "comp": "Dubái",
+   "e": "Jake Paul vs Cédric Doumbé",
+   "lugar": "Dubái, Emiratos Árabes Unidos"
   },
   {
    "f": "2026-12-30",
@@ -103,6 +353,15 @@
    "nota": "Termina el 30 de mayo; sin jornadas dobles"
   },
   {
+   "f": "2027-01-17",
+   "h": "",
+   "dep": "Tenis",
+   "comp": "Abierto de Australia 2027",
+   "e": "Arranca el cuadro principal",
+   "lugar": "Melbourne Park, Melbourne",
+   "nota": "Del 17 al 31 de enero; finales 30 y 31"
+  },
+  {
    "f": "2027-01-31",
    "h": "",
    "dep": "Fútbol",
@@ -121,6 +380,14 @@
    "nota": "Del 1 al 7 de febrero; final el 7"
   },
   {
+   "f": "2027-02-14",
+   "h": "",
+   "dep": "Futbol americano",
+   "comp": "NFL · Super Bowl LXI",
+   "e": "Super Bowl LXI",
+   "lugar": "SoFi Stadium, Inglewood, California"
+  },
+  {
    "f": "2027-03-14",
    "h": "",
    "dep": "Fórmula 1",
@@ -137,15 +404,6 @@
    "e": "Japón vs México",
    "lugar": "Brasil (sede por confirmar: Belo Horizonte o Fortaleza)",
    "nota": "17:00 h del centro de México"
-  },
-  {
-   "f": "2027-10-31",
-   "h": "",
-   "dep": "Fórmula 1",
-   "comp": "Temporada 2027",
-   "e": "Gran Premio de México",
-   "lugar": "Autódromo Hermanos Rodríguez, CDMX",
-   "nota": "Fin de semana del 29 al 31 de octubre"
   }
  ],
  "resultados": [
@@ -188,6 +446,136 @@
    "e": "Cañeros de Los Mochis 15-5 Águilas de Mexicali"
   },
   {
+   "f": "2026-12-13",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14",
+   "e": "Bills 40-37 Packers"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14",
+   "e": "49ers 27-12 Rams"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14",
+   "e": "Seahawks 38-10 Giants"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14",
+   "e": "Chargers 41-18 Raiders"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14",
+   "e": "Colts 27-0 Eagles"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14",
+   "e": "Bengals 30-20 Chiefs"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14",
+   "e": "Buccaneers 33-32 Ravens"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14",
+   "e": "Panthers 52-35 Saints"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14",
+   "e": "Lions 31-24 Titans"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Thunder 116-110 Raptors"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Spurs 111-106 Clippers",
+   "nota": "Tiempo extra"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Bulls 115-107 Rockets"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Ducks 4-3 Maple Leafs"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Hurricanes 4-1 Bruins"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 16",
+   "e": "Real Madrid 5-0 Osasuna"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 16",
+   "e": "Atlético de Madrid 2-2 Valencia",
+   "nota": "Valencia dirigido por Javier Aguirre"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Arsenal 4-1 Bournemouth"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Crystal Palace 2-1 Manchester United"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Fútbol",
+   "comp": "Serie A",
+   "e": "Napoli 1-1 Milan"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Fútbol",
+   "comp": "Mundial Sub-17 Catar 2026 · Final",
+   "e": "Italia 3-1 España",
+   "nota": "Italia, campeón por primera vez"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Fútbol",
+   "comp": "Liga de Croacia",
+   "e": "Osijek 2-1 Varaždin",
+   "nota": "Doblete del mexicano Armando León"
+  },
+  {
    "f": "2026-12-12",
    "dep": "MMA",
    "comp": "UFC 335 · Las Vegas",
@@ -227,6 +615,19 @@
    "nota": "Álvaro Fidalgo entró al minuto 79"
   },
   {
+   "f": "2026-12-12",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Army-Navy",
+   "e": "Army 27-24 Navy"
+  },
+  {
+   "f": "2026-12-12",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Maple Leafs 4-3 Golden Knights",
+   "nota": "Tiempo extra"
+  },
+  {
    "f": "2026-12-11",
    "dep": "Box",
    "comp": "Cardiff, Gales",
@@ -253,6 +654,13 @@
    "comp": "Liga MX Femenil · Semifinal ida",
    "e": "Pumas 2-2 América",
    "nota": "Estadio Olímpico Universitario"
+  },
+  {
+   "f": "2026-12-11",
+   "dep": "Básquetbol",
+   "comp": "NBA Cup · Final",
+   "e": "Celtics de Boston 94-84 Spurs de San Antonio",
+   "nota": "Boston campeón de la Copa NBA en Indianápolis"
   }
  ]
 }
