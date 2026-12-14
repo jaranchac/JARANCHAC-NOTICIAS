@@ -234,6 +234,7 @@ body:not([data-sec="cancun"]) #wx{display:none!important}
 .fso.g{background:linear-gradient(120deg,#1a73e8,#4c8df6)}.fso.s{background:linear-gradient(120deg,#0062e3,#00a3e0)}.fso.k{background:linear-gradient(120deg,#ff690f,#ff9a3c)}
 .fsal{font-size:13px!important;color:#5f5878!important}.fsal a{color:#c01f86;font-weight:700}
 @media(max-width:760px){.fsr2{flex-direction:column;align-items:stretch;gap:4px}.fswap{align-self:center;transform:rotate(90deg);width:38px;height:38px}.fsw{min-width:0}.fsb2{grid-template-columns:1fr}.fsgo{flex-basis:100%}}
+.mgb{display:flex;flex-direction:column;gap:6px;margin-top:10px}.mgb a{display:block;text-align:center;background:var(--g);color:#fff!important;text-decoration:none;font-weight:700;font-size:13px;padding:9px 12px;border-radius:12px}.mgb a:hover{filter:brightness(1.08)}
 </style>
 </head>
 <body>
@@ -555,10 +556,40 @@ const a=document.getElementById('fxa');if(a)a.addEventListener('input',draw);fx(
   if(hits.length)return hits.map(h=>h.fx?(window.FXT?'💱 '+window.FXT:'💱 El tipo de cambio cambia cada día: mira el cuadro de cambio de moneda en la pestaña Aeropuerto o consúltalo en tu banco.'):h.live?(window.WXT?'🌦️ '+window.WXT.replace('Clima en vivo en Cancún ahora','Cancún ahora'):'🌦️ Clima de Cancún: cálido casi todo el año (26-30 °C). Mira el cuadro del clima en vivo en la parte de arriba de la página.'):h.a).join('\n\n')+(/noticia|paso|pasa|hoy|ultim|resumen/.test(nq)&&found?'\n\n📰 '+n.replace('Esto encontré en Jaranchac Noticias:\n\n','').split('\n\nToca')[0]:'');
   return n}
  const sug=document.createElement('div');sug.className='sg';
- ['¿Qué pasó hoy en Cancún?','¿Qué me recomiendas hacer en Cancún?','¿Cómo llego del aeropuerto al hotel?','Plan de 3 días en Cancún'].forEach(q=>{const b=document.createElement('button');b.type='button';b.textContent=q;b.onclick=()=>{sug.remove();send(q)};sug.appendChild(b)});
+ ['¿Qué pasó hoy en Cancún?','¿Qué me recomiendas hacer en Cancún?','¿Cómo llego del aeropuerto al hotel?','Vuelos baratos de Ciudad de México a Cancún'].forEach(q=>{const b=document.createElement('button');b.type='button';b.textContent=q;b.onclick=()=>{sug.remove();send(q)};sug.appendChild(b)});
  add('¡Hola! Soy Chac, el reportero de Jaranchac. Pregúntame por las noticias de hoy, el clima, vuelos, comida, eventos o recomendaciones turísticas.','a');log.appendChild(sug);
  const err={not_granted:'Para usar el chat debes permitir el acceso a Claude cuando se te pida.',rate_limited:'Hay muchas consultas ahora. Intenta de nuevo en unos minutos.',session_expired:'Tu sesión venció. Vuelve a iniciar sesión.'};
+
+ function flightHelp(q){const N=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');const nq=' '+N(q).replace(/[¿?¡!.,]/g,' ')+' ';
+  const fnum=q.toUpperCase().match(/\b([A-Z]{2}|[A-Z]\d|\d[A-Z])\s?(\d{1,4})\b/);const isStatus=/estado|llega|aterriz|sale |salio|retras|status|rastre/.test(nq);
+  if(fnum&&isStatus&&/vuelo|flight/.test(nq)){const f=fnum[1]+fnum[2];return{t:'✈️ Para ver el estado del vuelo '+f+' en tiempo real, ábrelo aquí. También puedes buscarlo con la lupa en la sección Aeropuerto.',b:[['Avionio','https://www.avionio.com/es/flight/'+fnum[1].toLowerCase()+'-'+fnum[2]],['FlightAware','https://www.flightaware.com/live/flight/'+f],['Flightradar24','https://www.flightradar24.com/data/flights/'+f.toLowerCase()]]}}
+  if(!/vuelo|vuela|volar|boleto|pasaje|tarifa|aerolinea|avion/.test(nq))return null;
+  if(/llegan|llegadas|salen |salidas|tablero|terminal|aterriz/.test(nq)&&!/barat|precio|cuesta|compr|cotiz|boleto/.test(nq))return null;
+  const ops=[...document.querySelectorAll('#fs_al option')].map(o=>{const m=o.value.match(/^(.*) \(([A-Z]{3})\)$/);return m?{n:N(m[1]),c:m[2],v:o.value}:null}).filter(Boolean);
+  const alias={'cdmx':'MEX','df':'MEX','mexico df':'MEX','ciudad de mexico':'MEX','aifa':'NLU','nueva york':'NYC','new york':'NYC','los angeles':'LAX','sao paulo':'SAO','costa rica':'SJO','republica dominicana':'SDQ','cuba':'HAV','colombia':'BOG','peru':'LIM','argentina':'BUE','chile':'SCL','espana':'MAD','canada':'YYZ','estados unidos':'MIA','usa':'MIA','riviera maya':'CUN','playa del carmen':'CUN','los cabos':'SJD','cabo':'SJD'};
+  const hits=[];ops.forEach(o=>{const k=o.n.split(' / ')[0].replace(/, .*$/,'');let i=nq.indexOf(' '+k+' ');if(i<0)i=nq.indexOf(' '+k);if(i>=0&&k.length>2)hits.push({c:o.c,i,l:k.length})});
+  Object.entries(alias).forEach(([k,c])=>{const i=nq.indexOf(' '+k+' ');if(i>=0)hits.push({c,i,l:k.length})});
+  (q.match(/\b[A-Z]{3}\b/g)||[]).forEach(c=>{if(ops.some(o=>o.c===c)){const i=nq.indexOf(' '+c.toLowerCase()+' ');hits.push({c,i:i<0?999:i,l:3})}});
+  hits.sort((a,b)=>a.i-b.i||b.l-a.l);const H=[];hits.forEach(h=>{if(!H.some(x=>x.c===h.c||(h.i>=x.i&&h.i<x.i+x.l)))H.push(h)});
+  let o='',d='';const before=h=>nq.slice(Math.max(0,h.i-10),h.i+1);
+  if(H.length>=2){const a=H[0],b=H[1];if(/ (a|hacia|para|rumbo a) $/.test(before(a))&&/ (de|desde) $/.test(before(b))){o=b.c;d=a.c}else{o=a.c;d=b.c}}
+  else if(H.length===1){const h=H[0];if(/ (de|desde) $/.test(before(h))){o=h.c;d=h.c==='CUN'?'':'CUN'}else{d=h.c;o=h.c==='CUN'?'':'CUN'}}
+  const M={enero:1,febrero:2,marzo:3,abril:4,mayo:5,junio:6,julio:7,agosto:8,septiembre:9,setiembre:9,octubre:10,noviembre:11,diciembre:12};const now=new Date(),ds=[];
+  (nq.match(/\b(\d{1,2}) de (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)\b/g)||[]).forEach(x=>{const m=x.match(/(\d{1,2}) de (\w+)/);let y=now.getFullYear();const dt=new Date(y,M[m[2]]-1,+m[1]);if(dt<new Date(now.getFullYear(),now.getMonth(),now.getDate()))dt.setFullYear(y+1);ds.push(dt)});
+  const pad=n=>String(n).padStart(2,'0'),ymd=x=>x.getFullYear()+'-'+pad(x.getMonth()+1)+'-'+pad(x.getDate()),yy=x=>ymd(x).slice(2).replace(/-/g,'');
+  const pm=nq.match(/\b(\d)\s*(personas|pasajeros|adultos|boletos)/);const p=pm?Math.min(9,+pm[1]):(/ somos dos | para dos | 2 personas /.test(nq)?2:1);const oneway=/solo ida|sencillo|one way/.test(nq)||ds.length===1&&!/regres|vuelta|redondo/.test(nq);
+  const tips='\n\n💡 Para pagar menos: compara las fechas cercanas (±3 días), entre semana suele salir más barato, compra con 1 a 3 meses de anticipación y, en aerolíneas de bajo costo, suma la maleta antes de comparar.';
+  if(!o||!d){return{t:'✈️ ¡Te ayudo a encontrar el mejor precio! Dime la ruta así: "vuelos de Bogotá a Cancún el 20 de diciembre" (puedes agregar la fecha de regreso y cuántas personas viajan). También puedes usar el buscador en la sección Aeropuerto.',b:[['Ir al buscador de vuelos','#go-aeropuerto']]}}
+  const d1=ds[0],d2=oneway?null:ds[1];const g='https://www.google.com/travel/flights?hl=es-419&curr=MXN&q='+encodeURIComponent('Vuelos baratos de '+o+' a '+d+(d1?' el '+ymd(d1):'')+(d2?' regreso '+ymd(d2):d1&&oneway?' solo ida':'')+' '+p+' adultos');
+  const sk='https://www.skyscanner.com.mx/transporte/vuelos/'+o.toLowerCase()+'/'+d.toLowerCase()+'/'+(d1?yy(d1)+'/'+(d2?yy(d2)+'/':''):'')+'?adultsv2='+p+'&cabinclass=economy&rtn='+(d2?1:0);
+  const b=[['Google Flights (mejor precio)',g],['Skyscanner'+(d1?'':' (mes más barato)'),sk]];if(d1)b.push(['Kayak (ordenado por precio)','https://www.kayak.com.mx/flights/'+o+'-'+d+'/'+ymd(d1)+(d2?'/'+ymd(d2):'')+'/'+p+'adults?sort=price_a']);
+  const fd=x=>x.toLocaleDateString('es-MX',{day:'numeric',month:'long'});
+  return{t:'✈️ Busqué tu ruta '+o+' → '+d+(d1?' para el '+fd(d1)+(d2?' con regreso el '+fd(d2):oneway?' (solo ida)':''):' (sin fecha: te muestro los días más baratos)')+', '+p+' '+(p>1?'pasajeros':'pasajero')+'. No veo los precios en vivo desde aquí, pero estos botones abren la búsqueda ya ordenada por precio para que compres directo:'+tips,b,fill:{o,d,d1:d1&&ymd(d1),d2:d2&&ymd(d2),p}}}
+ function addBtns(el,b){const w=document.createElement('div');w.className='mgb';b.forEach(([t,u])=>{const a=document.createElement('a');a.textContent=t;if(u==='#go-aeropuerto'){a.href='#';a.onclick=e=>{e.preventDefault();box.classList.remove('o');go('aeropuerto')}}else{a.href=u;a.target='_blank';a.rel='noopener noreferrer'}w.appendChild(a)});el.appendChild(w);log.scrollTop=log.scrollHeight}
  async function send(q){if(busy||!q.trim())return;busy=true;btn.disabled=true;inp.value='';add(q,'u');turns.push({role:'user',content:q});
+  try{const fh=flightHelp(q);if(fh){await new Promise(r=>setTimeout(r,400));const m=add(fh.t,'a');addBtns(m,fh.b);turns.push({role:'assistant',content:fh.t});
+   if(fh.fill){try{const $i=id=>document.getElementById(id),O=[...document.querySelectorAll('#fs_al option')].map(x=>x.value);$i('fs_o').value=O.find(v=>v.endsWith('('+fh.fill.o+')'))||fh.fill.o;$i('fs_d').value=O.find(v=>v.endsWith('('+fh.fill.d+')'))||fh.fill.d;if(fh.fill.d1)$i('fs_f1').value=fh.fill.d1;$i('fs_t').value=fh.fill.d2||!fh.fill.d1?'r':'o';$i('fs_t').onchange&&$i('fs_t').onchange();if(fh.fill.d2)$i('fs_f2').value=fh.fill.d2;$i('fs_p').value=String(fh.fill.p)}catch(_){}}
+   busy=false;btn.disabled=false;inp.focus();return}}catch(_){}
   const out=add('Pensando…','a');
   try{if(!sm){await new Promise(r=>setTimeout(r,500));const t=local(q);out.textContent=t;turns.push({role:'assistant',content:t});busy=false;btn.disabled=false;return}const r=await sm([{role:'user',content:rules()},...turns.slice(-8)],{modelTier:'quick',cache:false,onText:({text})=>{out.textContent=text;log.scrollTop=log.scrollHeight}});
    out.textContent=r.text;turns.push({role:'assistant',content:r.text})}
