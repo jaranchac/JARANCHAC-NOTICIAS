@@ -80,21 +80,70 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding:28px 0;color:var
 .wx .d{font-size:13px;opacity:.95}.wx .d b{font-size:16px}.wx .fc{display:flex;gap:10px;margin-left:auto;flex-wrap:wrap}
 .wx .fd{background:rgba(255,255,255,.18);border-radius:12px;padding:8px 12px;text-align:center;font-size:12px;min-width:74px}.wx .fd span{display:block;font-size:22px}
 .wx .src{width:100%;font-size:11px;opacity:.8}
+
+/* === Reorganización editorial (revista digital con IA) === */
+.ad{display:flex;justify-content:center;align-items:center;gap:10px;font-size:13px;padding:7px 40px;position:relative}.ad>span{max-width:900px}
+#adx{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--bg);font-size:20px;cursor:pointer;opacity:.7;line-height:1}
+.bar{height:70px}.logo{display:flex;flex-direction:column;line-height:1.05}.logo small{font:600 10.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:4px;-webkit-text-fill-color:var(--mut)}
+.sbt{display:none}
+.ed{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12.5px;color:var(--mut);padding:12px 0 0}.ed .edai{text-transform:none;font-weight:600;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.img img{width:100%;height:100%;object-fit:cover;display:block;position:relative;z-index:1}
+.hero{align-items:stretch}.hero .big .img{height:auto;flex:1;min-height:320px}.hero .big .cb{flex:0 0 auto}
+.card .cb{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
+.card:focus-visible{outline:3px solid var(--ac2);outline-offset:3px}
+.hs .sec{margin:44px 0 16px;border-top:3px solid var(--tx);padding-top:12px}.hs .sec h2{font-size:24px;text-transform:uppercase;letter-spacing:.02em}
+.hs-cancun .sec{border-color:#1fb4d2}.hs-mexico .sec{border-color:#5aa21f}.hs-internacional .sec{border-color:#9b2fae}.hs-deportes .sec{border-color:#e8590c}
+.btn.sm{padding:7px 14px;font-size:13px}.btn.ghost{background:var(--bg);color:var(--tx);border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.row .card h3{font-size:16px}.row .card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.aib{margin:48px 0 8px;border-radius:24px;padding:28px 32px;background:linear-gradient(120deg,#1d1238,#4a1d6e 55%,#9b2fae);color:#fff;display:flex;align-items:center;gap:24px;overflow:hidden}
+.aib .k{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.85}.aib h3{font-size:28px;margin:6px 0 6px;letter-spacing:-.02em}.aib p{margin:0 0 14px;opacity:.9;max-width:560px}
+.aib img{width:150px;flex-shrink:0;margin-left:auto;filter:drop-shadow(0 10px 20px rgba(0,0,0,.35))}
+.aq{display:flex;flex-wrap:wrap;gap:8px}.aq button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:99px;padding:8px 14px;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}.aq button:hover{background:rgba(255,255,255,.26)}
+.pane{position:relative;max-width:740px;padding:36px 40px}.mx{position:sticky;top:0;float:right;margin:-18px -22px 0 0;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--surf);color:var(--tx);font-size:22px;cursor:pointer;z-index:2}
+.pane h2{font-size:32px}.pane .lead{font-size:18px;font-weight:600;color:var(--mut);margin:0 0 16px;line-height:1.45}
+.by{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut);padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:18px}.by img{width:40px;height:40px;object-fit:contain;border-radius:50%;background:var(--bg)}.by b{color:var(--tx)}
+figure{margin:0 0 18px}figure .pic{width:100%;border-radius:16px;display:block}figcaption{font-size:12px;color:var(--mut);margin-top:6px}
+.pane .body{font-size:17px;line-height:1.7}
+.ainote{margin:22px 0 0;padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line);font-size:13px;color:var(--mut)}
+.shr{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.shr .btn{text-decoration:none;font-size:13px;padding:10px 16px}
+footer{padding:40px 0 24px}.fgr{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px}.fgr p{margin:12px 0 0;max-width:420px;line-height:1.5}.fgr .logo{color:var(--tx)}.fgr h4{margin:0 0 10px;color:var(--tx);font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.fgr button,.fgr a{display:block;background:none;border:0;padding:4px 0;color:var(--mut);font:14px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:none;text-align:left}.fgr button:hover,.fgr a:hover{color:var(--tx)}.fcp{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:12px}
+.cbf img{width:104px}
+@media(max-width:1000px){.row{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){
+ .ad{font-size:12px;padding:6px 34px;text-align:left}
+ .bar{flex-wrap:wrap;height:auto;padding:10px 16px 0;row-gap:6px}.logo{font-size:19px}.logo small{font-size:9.5px}
+ .tools{margin-left:auto}.sbt{display:inline-block}
+ nav{order:3;flex:1 0 100%;overflow-x:auto;scrollbar-width:none;padding-bottom:8px;-webkit-overflow-scrolling:touch}nav::-webkit-scrollbar{display:none}nav button{white-space:nowrap;padding:7px 12px}
+ header.so input.s{display:block;order:4;width:100%;margin-bottom:10px}header.so input.s:focus{width:100%}header.so .tools{display:contents}
+ .ed{font-size:11.5px}.ed .edai{display:none}
+ .hero{margin:18px 0;gap:14px}.hero .big .img{min-height:210px}
+ .row,.grid{grid-template-columns:1fr;gap:12px}
+ .row .card,.grid .card,.hero .card:not(.big){flex-direction:row;border-radius:16px}
+ .row .card .img,.grid .card .img,.hero .card:not(.big) .img{width:108px;min-width:108px;height:auto;min-height:108px}
+ .row .card p,.grid .card p,.hero .card:not(.big) p{display:none}.row .card .cb,.grid .card .cb,.hero .card:not(.big) .cb{padding:12px 14px;gap:5px}.card h3,.row .card h3{font-size:15.5px}
+ .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{white-space:nowrap}
+ .hs .sec{margin:32px 0 12px}.hs .sec h2{font-size:20px}
+ .aib{padding:22px;flex-direction:column-reverse;align-items:flex-start;gap:6px}.aib img{width:84px;margin:0}.aib h3{font-size:23px}
+ .modal{padding:0;align-items:flex-end}.pane{max-height:94vh;border-radius:22px 22px 0 0;padding:26px 20px 30px}.mx{margin:-10px -6px 0 0}.pane h2{font-size:25px}.pane .lead{font-size:16px}.pane .body{font-size:16.5px}
+ .fgr{grid-template-columns:1fr 1fr}.fgr>div:first-child{grid-column:1/-1}
+ .cbf img{width:74px}.tb{display:none}
+}
 </style>
 </head>
 <body>
-<div class="ad" id="ad">📣 ¿Quieres pautar con nuestros amigos <b>Chac</b> o <b>Balam</b>? Escríbenos por <span id="wa">WhatsApp</span> y te cotizamos una publicidad para tu negocio. ¿También quieres pautar en <b>Meta</b>? Te prestamos el servicio, contáctanos.</div>
+<div class="ad" id="ad"><span>📣 ¿Quieres pautar con <b>Chac</b> o <b>Balam</b>, o en <b>Meta</b>? Escríbenos por <span id="wa">WhatsApp</span></span><button id="adx" aria-label="Cerrar anuncio">×</button></div>
 
 <header><div class="wrap bar">
-<div class="logo" onclick="go('todo')">Jaranchac <b>Noticias</b></div>
+<div class="logo" onclick="go('todo')" role="link" tabindex="0"><span>Jaranchac <b>Noticias</b></span><small>Revista digital con inteligencia artificial</small></div>
 <nav id="nav"><button data-s="todo" class="on">Inicio</button><button data-s="cancun">Cancún</button><button data-s="mexico">México</button><button data-s="internacional">Internacional</button><button data-s="deportes">Deportes</button><button data-s="portadas">Portadas</button><button data-s="aeropuerto">Aeropuerto</button></nav>
-<div class="tools"><input class="s" id="q" placeholder="Buscar…" aria-label="Buscar"><button class="ib" id="th" aria-label="Tema">◐</button><button class="btn" id="ab" style="display:none;padding:8px 14px">Administrar</button></div>
+<div class="tools"><input class="s" id="q" placeholder="Buscar…" aria-label="Buscar"><button class="ib sbt" id="sbt" aria-label="Buscar">🔍</button><button class="ib" id="th" aria-label="Cambiar tema claro u oscuro">🌓</button><button class="btn" id="ab" style="display:none;padding:8px 14px">Administrar</button></div>
 </div></header>
 <div class="tick"><div id="tk"></div></div>
-<div class="wrap"><section class="wx" id="wx" aria-live="polite" style="display:none"></section></div>
+<div class="wrap"><div class="ed" id="ed"></div><section class="wx" id="wx" aria-live="polite" style="display:none"></section></div>
 <main class="wrap">
-<div id="pub"><section class="pbn" id="pbn" style="display:none" aria-label="Portadas"><div class="ph2"><h2>PORTADAS<small>Lo principal de las portadas, hoy</small></h2><button class="btn" data-go="portadas">Ver todas →</button></div><div class="pst" id="pst"></div></section><div class="cunh" id="cunh"><h2><span>C</span><span>A</span><span>N</span><span>C</span><span>Ú</span><span>N</span></h2><button class="btn" data-go="cancun" style="padding:8px 16px">Ver todo →</button></div><div class="hero" id="hero"></div>
-<section class="fx" id="sp" style="display:none"><div class="fh"><b>⚽ Liga MX en vivo</b><span class="fs" id="sps"></span></div><div class="sg2" id="spg"></div><div class="src">Datos de TheSportsDB.com. Horarios en hora de Cancún.</div></section><div class="sec"><h2 id="ttl">Últimas noticias</h2><div class="chips" id="chips"></div></div>
+<div id="pub"><section class="pbn" id="pbn" style="display:none" aria-label="Portadas"><div class="ph2"><h2>PORTADAS<small>Lo principal de las portadas, hoy</small></h2><button class="btn" data-go="portadas">Ver todas →</button></div><div class="pst" id="pst"></div></section><div class="cunh" id="cunh"><h2><span>C</span><span>A</span><span>N</span><span>C</span><span>Ú</span><span>N</span></h2><button class="btn" data-go="cancun" style="padding:8px 16px">Ver todo →</button></div><div class="hero" id="hero"></div><div id="home"></div>
+<section class="fx" id="sp" style="display:none"><div class="fh"><b>⚽ Liga MX en vivo</b><span class="fs" id="sps"></span></div><div class="sg2" id="spg"></div><div class="src">Datos de TheSportsDB.com. Horarios en hora de Cancún.</div></section><div class="sec" id="sech"><h2 id="ttl">Últimas noticias</h2><div class="chips" id="chips"></div></div>
 <div class="grid" id="grid"></div>
 <p class="demo" id="demo"></p>
 </div><div id="apt" style="display:none"><div class="sec"><h2>Aeropuerto de Cancún</h2></div><section class="fx" id="fl"><div class="fh"><b>✈️ Llegadas y salidas · Aeropuerto de Cancún (CUN)</b><span class="fs" id="fls"></span></div><div id="fln" class="fnote" style="display:none"></div><div class="bd"><div class="bc"><h3>🛬 Llegadas</h3><div id="fla" class="ft"></div></div><div class="bc"><h3>🛫 Salidas</h3><div id="fld" class="ft"></div></div></div><div class="src">Datos de <a href="https://www.avionio.com/en/airport/cun/arrivals" target="_blank" rel="noopener noreferrer">Avionio.com</a>, actualizados cada hora. Las horas pueden cambiar: confirma con tu aerolínea. Para ver el tablero minuto a minuto:</div><div class="fb"><a class="btn" href="https://www.flightradar24.com/data/airports/cun/arrivals" target="_blank" rel="noopener noreferrer">Llegadas en vivo</a><a class="btn" href="https://www.flightradar24.com/data/airports/cun/departures" target="_blank" rel="noopener noreferrer">Salidas en vivo</a><a class="btn" href="https://www.flightaware.com/live/airport/MMUN" target="_blank" rel="noopener noreferrer">FlightAware</a><a class="btn" href="https://www.asur.com.mx/" target="_blank" rel="noopener noreferrer">ASUR (oficial)</a></div></section><section class="fx" id="an"><div class="fh"><b>📰 Noticias del aeropuerto y los vuelos</b></div><div id="anl"></div></section><section class="fx" id="ai"><div class="fh"><b>🏢 Información del aeropuerto</b></div><ul class="al"><li><b>Aeropuerto Internacional de Cancún (CUN)</b>, operado por ASUR, con 4 terminales. Confirma con tu aerolínea cuál te corresponde.</li><li><b>Distancia:</b> unos 20 a 30 minutos de la Zona Hotelera, según el tráfico.</li><li><b>Antes del vuelo:</b> en vuelos internacionales se recomienda llegar unas 3 horas antes.</li><li><b>Cómo llegar al hotel:</b> autobuses ADO, taxis oficiales con tarifa fija, traslados privados reservados y el Tren Maya (confirma horarios vigentes). Usa siempre transporte formal.</li><li><b>Aerolíneas:</b> Volaris, Viva Aerobus y Aeroméxico, además de American, United, Delta, JetBlue, Air Canada, WestJet y otras, con vuelos desde EE.UU., Canadá, Europa y Latinoamérica.</li></ul></section><section class="fx" id="ap"><div class="fh"><b>🎟️ Precios de vuelos</b></div><p style="margin:8px 0 0;font-size:14px;color:var(--mut)">Aún no mostramos precios de aerolíneas porque no tenemos una conexión con datos reales. Para ver tarifas, consulta directamente la aerolínea. Cuando exista la conexión con un proveedor de datos, los precios aparecerán aquí en pesos mexicanos y en otras monedas.</p></section></div><div id="pos" style="display:none"><div class="sec"><h2>Portadas</h2></div><div class="grid pg" id="pg"></div></div><section class="adm" id="adm"><h2 style="margin-top:0">Publicar noticia</h2>
@@ -103,7 +152,7 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding:28px 0;color:var
 <textarea id="fb" rows="6" placeholder="Texto completo" required></textarea><input id="fu" placeholder="Fuente (opcional)"><label style="font-size:14px;color:var(--mut)">Foto de la noticia (opcional)</label><input id="fi" type="file" accept="image/*"><img id="pv" alt="Vista previa">
 <button class="btn" type="submit">Publicar</button></form><h3 style="margin-top:28px">Noticias publicadas</h3><div id="al"></div><h2 style="margin-top:36px">Subir portada (póster)</h2><form id="pf"><input id="pt" placeholder="Título o edición (ej. Edición 16 de noviembre)" required><input id="pi" type="file" accept="image/*" required><button class="btn" type="submit">Subir portada</button></form><h3 style="margin-top:28px">Portadas publicadas</h3><div id="pl"></div></section><div id="noadm" class="empty" style="display:none">Esta área es solo para el administrador. Abre la página con tu cuenta de Claude para entrar.</div>
 </main>
-<footer><div class="wrap">© 2026 Jaranchac Noticias · Información de México y el mundo · <a href="#admin" style="color:inherit">Administrador</a></div></footer>
+<footer><div class="wrap fgr"><div><div class="logo"><span>Jaranchac <b>Noticias</b></span><small>Revista digital con inteligencia artificial</small></div><p>Noticias de Cancún, México y el mundo. Nuestras notas son propias: la inteligencia artificial nos ayuda a investigar y redactar, y cada dato se contrasta con varias fuentes.</p></div><div><h4>Secciones</h4><button data-go="cancun">Cancún</button><button data-go="mexico">México</button><button data-go="internacional">Internacional</button><button data-go="deportes">Deportes</button><button data-go="portadas">Portadas</button><button data-go="aeropuerto">Aeropuerto</button></div><div><h4>Jaranchac</h4><button onclick="askChac&&askChac('¿Qué me recomiendas hacer en Cancún?')">Pregúntale a mi amiga la AI</button><a href="https://wa.me/52998345941" target="_blank" rel="noopener noreferrer">Anúnciate con nosotros</a><a href="#admin">Administrador</a></div></div><div class="wrap fcp">© 2026 Jaranchac Noticias · Las fotos llevan el crédito de su autor y licencia.</div></footer>
 <button class="cbf" id="cbf" aria-label="Abrir chat con Chac"><span class="tb" id="tb">Pregúntale a mi amiga la AI</span><img src="imagenes/458df4a97ffdc5e3280e53ea5ac4b58c.png" alt="Chac, el axolote reportero de Jaranchac"></button>
 <div class="cb2" id="cb" role="dialog" aria-label="Pregúntale a mi amiga la AI"><div class="ch"><span><img src="imagenes/458df4a97ffdc5e3280e53ea5ac4b58c.png" alt="">Pregúntale a mi amiga la AI</span><button id="cx" aria-label="Cerrar">×</button></div><div class="cl" id="cl"></div><form class="cf" id="cfm"><input id="ci" placeholder="Pregunta sobre las noticias…" autocomplete="off" aria-label="Tu pregunta"><button type="submit" id="cs">Enviar</button></form></div>
 <div class="modal" id="m"><div class="pane" id="p"></div></div>
@@ -138,25 +187,32 @@ else g=`<circle cx="200" cy="100" r="66" fill="none" stroke="${W}" stroke-width=
 return `<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`};
 const IC=c=>{c=(c||'').toLowerCase();return c.includes('turis')?'🏖️':c.includes('clima')?'🌧️':c.includes('salud')?'🩺':c.includes('seguridad')?'🚨':c.includes('pol')?'🏛️':c.includes('econom')?'📈':c.includes('soci')?'👥':'📰'};
 const ago=ts=>{const m=Math.max(1,(Date.now()-ts)/6e4|0);return m<60?`hace ${m} min`:m<1440?`hace ${m/60|0} h`:`hace ${m/1440|0} d`};
+const when=ts=>(Date.now()-ts)<864e5?ago(ts):new Date(ts).toLocaleDateString('es-MX',{day:'numeric',month:'short',timeZone:'America/Cancun'});
+window.imgErr=el=>{const a=ART.find(x=>x.id===el.dataset.id),p=el.parentNode;if(!p)return;p.classList.remove('ph');p.innerHTML=a?`<span class="ico">${SC(a)}</span>`:''};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function card(a,k,big){return `<article class="card ${big?'big':''}" data-id="${a.id}"><div class="img i${k%4}${a.img?' ph':''}" ${a.img?`style="background:url(${IMGU(a.img)}) center/cover"`:''}>${a.img?'':`<span class="ico">${SC(a)}</span>`}</div><div class="cb"><span class="tag t-${a.s}">${SN[a.s]} · ${esc(a.c)}</span><h3>${esc(a.t)}</h3><p>${esc(a.r)}</p><div class="meta">${ago(a.ts)}</div></div></article>`}
+function card(a,k,big){return `<article class="card ${big?'big':''}" data-id="${a.id}" tabindex="0" role="button" aria-label="${esc(a.t)}"><div class="img i${k%4}${a.img?' ph':''}">${a.img?`<img src="${IMGU(a.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-id="${a.id}" onerror="imgErr(this)">`:`<span class="ico">${SC(a)}</span>`}</div><div class="cb"><span class="tag t-${a.s}">${SN[a.s]} · ${esc(a.c)}</span><h3>${esc(a.t)}</h3><p>${esc(a.r)}</p><div class="meta">${when(a.ts)}</div></div></article>`}
+function block(id,title,L){return L.length?`<section class="hs hs-${id}"><div class="sec"><h2>${title}</h2><button class="btn sm" data-go="${id}">Ver todo →</button></div><div class="row">${L.map((a,i)=>card(a,i)).join('')}</div></section>`:''}
+function aiBand(){return `<section class="aib"><div><span class="k">✨ Revista con inteligencia artificial</span><h3>Pregúntale a mi amiga la AI</h3><p>Chac te responde al momento sobre Cancún, vuelos, clima, playas, recetas, deportes y eventos de México.</p><div class="aq">${['¿Qué me recomiendas hacer en Cancún?','¿Cómo llego del aeropuerto al hotel?','Receta de cochinita pibil','Plan de 3 días en Cancún'].map(t=>`<button data-ask="${esc(t)}">${esc(t)}</button>`).join('')}</div></div><img src="imagenes/458df4a97ffdc5e3280e53ea5ac4b58c.png" alt="Chac, el axolote reportero" loading="lazy"></section>`}
 function render(){view();renderPos();
  const all=[...ART].sort((a,b)=>b.ts-a.ts);
  let L=all.filter(a=>(sec==='todo'||a.s===sec)&&(!cat||a.c===cat)&&(!q||(a.t+a.r+a.c).toLowerCase().includes(q)));
  $('#tk').innerHTML=[...all.slice(0,6),...all.slice(0,6)].map(a=>`<span>● ${esc(a.t)}</span>`).join('');
  const cun=all.filter(a=>a.s==='cancun'),top=[...cun,...all.filter(a=>a.s!=='cancun')].slice(0,3),showHero=sec==='todo'&&!cat&&!q&&all.length>=3;$('#cunh').style.display=showHero&&cun.length?'flex':'none';
  $('#hero').style.display=showHero?'grid':'none';$('#sp').style.display=sec==='deportes'&&window.SPOK?'block':'none';
- if(showHero){$('#hero').innerHTML=card(top[0],1,1)+card(top[1],2)+card(top[2],3);const ids=top.map(a=>a.id);L=L.filter(a=>!ids.includes(a.id))}
+ if(showHero){$('#hero').innerHTML=card(top[0],1,1)+card(top[1],2)+card(top[2],3);const ids=top.map(a=>a.id);const rest=all.filter(a=>!ids.includes(a.id)),by=x=>rest.filter(a=>a.s===x).slice(0,4);
+ $('#home').innerHTML=block('cancun','Más de Cancún',by('cancun'))+block('mexico','México',by('mexico'))+aiBand()+block('internacional','Internacional',by('internacional'))+block('deportes','Deportes',by('deportes'));L=[]}else $('#home').innerHTML='';
+ $('#sech').style.display=showHero?'none':'flex';$('#grid').style.display=showHero?'none':'grid';
  const cats=[...new Set(all.filter(a=>sec==='todo'||a.s===sec).map(a=>a.c))];
  $('#chips').innerHTML=cats.map(c=>`<button class="chip ${c===cat?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
  $('#ttl').textContent=sec==='cancun'?'Cancún':sec==='mexico'?'México':sec==='internacional'?'Internacional':sec==='deportes'?'Deportes de México':'Últimas noticias';
  $('#grid').innerHTML=L.length?L.map((a,i)=>card(a,i)).join(''):'<div class="empty" style="grid-column:1/-1">No hay noticias que mostrar.</div>';
  $('#al').innerHTML=real?all.map(a=>`<div style="display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)"><span>${esc(a.t)}</span><button class="chip" data-del="${a.id}">Borrar</button></div>`).join(''):'<p class="demo">Aún no has publicado noticias.</p>';$('#demo').textContent=real?'':'Contenido de ejemplo para mostrar el diseño. Publica noticias desde el panel de administración para reemplazarlo.';
 }
-function open(id){const a=ART.find(x=>x.id===id);if(!a)return;
- $('#p').innerHTML=(a.img?`<img class="pic" src="${IMGU(a.img)}" alt="" referrerpolicy="no-referrer">`+(a.cr?`<div class="meta" style="margin:4px 0 12px;font-size:12px">${a.ia?'Imagen ilustrativa generada con IA · ':'Foto: '}${esc(a.cr)}${a.cp?' · Publicada en '+esc(a.cp):''}${a.ar?' · Imagen de archivo (no es de este momento)':''}${/^https:\/\//.test(a.cu||'')?` · <a href="${esc(a.cu)}" target="_blank" rel="noopener noreferrer">fuente</a>`:''}</div>`:''):'')+`<span class="tag t-${a.s}">${SN[a.s]} · ${esc(a.c)}</span><h2>${esc(a.t)}</h2><div class="meta">${ago(a.ts)}</div><p style="font-weight:600">${esc(a.r)}</p><div class="body">${esc(a.b)}</div><p><button class="btn" onclick="closeM()">Cerrar</button></p>`;
- $('#m').classList.add('o')}
-function closeM(){$('#m').classList.remove('o')}
+function open(id){const a=ART.find(x=>x.id===id);if(!a)return;const min=Math.max(1,Math.round(((a.r||'')+' '+(a.b||'')).split(/\s+/).length/200));
+ const link=location.origin+location.pathname+'#nota-'+a.id,wa='https://wa.me/?text='+encodeURIComponent(a.t+' · Jaranchac Noticias '+link);
+ $('#p').innerHTML=`<button class="mx" onclick="closeM()" aria-label="Cerrar">×</button><span class="tag t-${a.s}">${SN[a.s]} · ${esc(a.c)}</span><h2>${esc(a.t)}</h2><p class="lead">${esc(a.r)}</p><div class="by"><img src="imagenes/458df4a97ffdc5e3280e53ea5ac4b58c.png" alt=""><span><b>Redacción Jaranchac</b><br>${new Date(a.ts).toLocaleString('es-MX',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'America/Cancun'})} · ${min} min de lectura</span></div>`+(a.img?`<figure><img class="pic" src="${IMGU(a.img)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">`+(a.cr?`<figcaption>${a.ia?'Imagen ilustrativa generada con IA · ':'Foto: '}${esc(a.cr)}${a.cp?' · Publicada en '+esc(a.cp):''}${a.ar?' · Imagen de archivo (no es de este momento)':''}${/^https:\/\//.test(a.cu||'')?` · <a href="${esc(a.cu)}" target="_blank" rel="noopener noreferrer">fuente de la foto</a>`:''}</figcaption>`:'')+'</figure>':'')+`<div class="body">${esc(a.b)}</div><div class="ainote">✨ Nota propia de Jaranchac Noticias, investigada y redactada con apoyo de inteligencia artificial.</div><div class="shr"><a class="btn" href="${wa}" target="_blank" rel="noopener noreferrer">Compartir por WhatsApp</a><button class="btn ghost" onclick="navigator.clipboard&&navigator.clipboard.writeText('${link}').then(()=>{this.textContent='¡Enlace copiado!'})">Copiar enlace</button><button class="btn ghost" onclick="closeM()">Cerrar</button></div>`;
+ $('#m').classList.add('o');$('#p').scrollTop=0;document.body.style.overflow='hidden';try{history.replaceState(null,'','#nota-'+a.id)}catch(_){}}
+function closeM(){$('#m').classList.remove('o');document.body.style.overflow='';if(/^#nota-/.test(location.hash))try{history.replaceState(null,'',location.pathname)}catch(_){}}
 function aptNews(){const e=document.getElementById('anl');if(!e)return;const L=[...ART].filter(a=>/aeropuerto|vuelo|aerol|asur|aviaci/i.test(a.t+' '+a.r)).sort((x,y)=>y.ts-x.ts).slice(0,5);e.innerHTML=L.length?L.map(a=>`<div class="an" data-an="${a.id}"><b>${esc(a.t)}</b><span>${ago(a.ts)}</span></div>`).join(''):'<p style="margin:8px 0 0;font-size:14px;color:var(--mut)">Por ahora no hay noticias del aeropuerto. Aparecerán aquí cuando se publiquen.</p>'}
 function view(){const a=location.hash==='#admin';$('#pub').style.display=a||sec==='portadas'||sec==='aeropuerto'?'none':'block';$('#pos').style.display=!a&&sec==='portadas'?'block':'none';const ap=!a&&sec==='aeropuerto';$('#apt').style.display=ap?'block':'none';if(ap){aptNews();if(window.drawFl)window.drawFl()}}
 function renderPos(){const L=[...POS].sort((a,b)=>b.ts-a.ts);const pb=$('#pbn');if(pb){pb.style.display=sec==='todo'&&!cat&&!q&&L.length?'block':'none';$('#pst').innerHTML=L.slice(0,10).map(p=>`<article class="poster" data-p="${p.id}"><div class="pb" style="background-image:url(${IMGU(p.img)})"></div><div class="pt">${esc(p.t)}</div></article>`).join('')}$('#pg').innerHTML=L.length?L.map(p=>`<article class="card poster" data-p="${p.id}"><div class="pimg" style="background-image:url(${IMGU(p.img)})"></div><div class="cb"><h3>${esc(p.t)}</h3><div class="meta">${ago(p.ts)}</div></div></article>`).join(''):'<div class="empty" style="grid-column:1/-1">Aún no hay portadas publicadas.</div>';$('#pl').innerHTML=L.length?L.map(p=>`<div style="display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)"><span>${esc(p.t)}</span><button class="chip" data-delp="${p.id}">Borrar</button></div>`).join(''):'<p class="demo">Aún no has subido portadas.</p>'}
@@ -166,19 +222,24 @@ document.addEventListener('click',e=>{
  const d=e.target.closest('[data-del]');if(d){if(COL&&confirm('¿Borrar esta noticia?'))COL.doc(d.dataset.del).delete();return}
  const dp=e.target.closest('[data-delp]');if(dp){if(PCOL&&confirm('¿Borrar esta portada?'))PCOL.doc(dp.dataset.delp).delete();return}
  const pp=e.target.closest('.poster');if(pp)return openP(pp.dataset.p);const an=e.target.closest('[data-an]');if(an)return open(an.dataset.an);
+ const ak=e.target.closest('[data-ask]');if(ak&&window.askChac)return askChac(ak.dataset.ask);
  const c=e.target.closest('.card');if(c)return open(c.dataset.id);
  const gg=e.target.closest('[data-go]');if(gg)return go(gg.dataset.go);
  const n=e.target.closest('nav button');if(n)return go(n.dataset.s);
  const h=e.target.closest('.chip');if(h){cat=cat===h.dataset.c?'':h.dataset.c;return render()}
  if(e.target.id==='m')closeM()});
-document.addEventListener('keydown',e=>e.key==='Escape'&&closeM());
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM();if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('card'))open(e.target.dataset.id)});
+$('#sbt').onclick=()=>{document.querySelector('header').classList.toggle('so');if(document.querySelector('header').classList.contains('so'))$('#q').focus()};
+try{if(localStorage.getItem('adx')==='1')$('#ad').style.display='none'}catch(_){}$('#adx').onclick=()=>{$('#ad').style.display='none';try{localStorage.setItem('adx','1')}catch(_){}};
+$('#ed').innerHTML='<span>'+new Date().toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'America/Cancun'}).replace(/^./,c=>c.toUpperCase())+' · Cancún, Quintana Roo</span><span class="edai">✨ Revista digital con inteligencia artificial · Notas propias</span>';
+const deep=()=>{const m=location.hash.match(/^#nota-(.+)$/);if(m)open(decodeURIComponent(m[1]))};
 $('#q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
 $('#th').onclick=()=>{const r=document.documentElement,d=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);r.dataset.theme=d?'light':'dark'};
 ART=SNAP;real=true;POS=PSNAP;render();
-fetch('noticias.json?v='+Date.now()).then(r=>r.ok?r.json():null).then(j=>{if(Array.isArray(j)&&j.length&&!COL){ART=j;render()}}).catch(()=>{});
+fetch('noticias.json?v='+Date.now()).then(r=>r.ok?r.json():null).then(j=>{if(Array.isArray(j)&&j.length&&!COL){ART=j;render()}deep()}).catch(()=>deep());
 $('#fi').addEventListener('change',e=>{const f=e.target.files[0],v=$('#pv');if(f){v.src=URL.createObjectURL(f);v.style.display='block'}else v.style.display='none'});
 $('#f').addEventListener('reset',()=>{$('#pv').style.display='none'});
-function route(){const a=location.hash==='#admin';view();$('#adm').style.display=a&&isAdm?'block':'none';$('#noadm').style.display=a&&!isAdm?'block':'none';$('#ab').textContent=a?'Ver sitio':'Administrar';scrollTo(0,0)}
+function route(){if(/^#nota-/.test(location.hash))return deep();const a=location.hash==='#admin';view();$('#adm').style.display=a&&isAdm?'block':'none';$('#noadm').style.display=a&&!isAdm?'block':'none';$('#ab').textContent=a?'Ver sitio':'Administrar';scrollTo(0,0)}
 addEventListener('hashchange',route);
 $('#ab').onclick=()=>{location.hash=location.hash==='#admin'?'':'admin'};
 route();
@@ -348,6 +409,7 @@ const a=document.getElementById('fxa');if(a)a.addEventListener('input',draw);fx(
  fab.onclick=()=>{document.getElementById('tb').style.display='none';box.classList.toggle('o');if(box.classList.contains('o'))inp.focus()};
  document.getElementById('cx').onclick=()=>box.classList.remove('o');
  document.getElementById('cfm').onsubmit=e=>{e.preventDefault();if(sug.parentNode)sug.remove();send(inp.value)};
+ window.askChac=q=>{document.getElementById('tb').style.display='none';box.classList.add('o');if(sug.parentNode)sug.remove();send(q)};
 }catch(e){}})();
 </script>
 <script>(()=>{const WA='52998345941';if(!WA)return;const w=document.getElementById('wa');w.innerHTML='<a href="https://wa.me/'+WA+'?text='+encodeURIComponent('Hola, quiero cotizar publicidad en Jaranchac Noticias')+'" target="_blank" rel="noopener noreferrer">WhatsApp</a>'})();</script>
