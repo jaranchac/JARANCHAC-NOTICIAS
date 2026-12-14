@@ -3,8 +3,8 @@
 Sitio de noticias de Cancún, México y el mundo, con Chac, el ajolote reportero.
 
 ## Estructura
-- `public/index.html`: el sitio completo.
-- `public/imagenes/`: fotos de noticias, portadas y Chac.
+- `docs/index.html`: el sitio completo.
+- `docs/imagenes/`: fotos de noticias, portadas y Chac.
 - `firebase.json`: configuración de Firebase Hosting (con cabeceras de seguridad).
 
 ## Publicar en Firebase Hosting
@@ -17,3 +17,7 @@ Sitio de noticias de Cancún, México y el mundo, con Chac, el ajolote reportero
 ## Nota
 Esta versión es de solo lectura: el panel de administración y el chat con IA dependen de la Etapa 2 (Firebase con base de datos y usuarios).
 No guardar contraseñas ni llaves en este repositorio.
+
+## Publicar con GitHub Pages (opción sin terminal)
+Settings → Pages → Source: "Deploy from a branch" → Branch: `main`, carpeta `/docs` → Save.
+Dominio propio: archivo `docs/CNAME` y registros DNS en el registrador (GoDaddy).
