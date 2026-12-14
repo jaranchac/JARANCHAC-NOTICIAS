@@ -1,7 +1,34 @@
 {
- "actualizado": 1797243089197,
+ "actualizado": 1797246695557,
  "fuente": "Avionio.com y airportinfo.live",
  "llegadas": [
+  {
+   "h": "00:32",
+   "f": "AM560",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Aterrizó 00:07",
+   "d": "14 dic"
+  },
+  {
+   "h": "01:32",
+   "f": "AM564",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Aterrizó 01:23",
+   "d": "14 dic"
+  },
+  {
+   "h": "02:15",
+   "f": "VB1374",
+   "a": "Viva",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Aterrizó 02:40",
+   "d": "14 dic"
+  },
   {
    "h": "05:50",
    "f": "VB437",
@@ -26,7 +53,7 @@
    "a": "United Airlines",
    "o": "San Francisco",
    "c": "SFO",
-   "e": "Estimado 02:23",
+   "e": "Programado",
    "d": "14 dic"
   },
   {
@@ -113,7 +140,7 @@
   {
    "h": "09:12",
    "f": "F96100",
-   "a": "Frontier Airlines",
+   "a": "Frontier",
    "o": "Ciudad de México",
    "c": "MEX",
    "e": "Programado",
@@ -185,7 +212,7 @@
   {
    "h": "09:41",
    "f": "F96052",
-   "a": "Frontier Airlines",
+   "a": "Frontier",
    "o": "Guadalajara",
    "c": "GDL",
    "e": "Programado",
@@ -226,18 +253,27 @@
    "c": "MEX",
    "e": "Programado",
    "d": "14 dic"
+  },
+  {
+   "h": "09:45",
+   "f": "LA7574",
+   "a": "LATAM",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "09:45",
+   "f": "UX2471",
+   "a": "Air Europa",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "14 dic"
   }
  ],
  "salidas": [
-  {
-   "h": "01:10",
-   "f": "VB1025",
-   "a": "Viva",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Estimado 03:13",
-   "d": "14 dic"
-  },
   {
    "h": "06:00",
    "f": "VB2102",
@@ -268,7 +304,7 @@
   {
    "h": "06:04",
    "f": "DL8067",
-   "a": "Delta Air Lines",
+   "a": "Delta",
    "o": "Ciudad de México",
    "c": "MEX",
    "e": "Programado",
@@ -313,7 +349,7 @@
   {
    "h": "06:35",
    "f": "Q47612",
-   "a": "Euroairlines",
+   "a": "euroAirlines",
    "o": "La Habana",
    "c": "HAV",
    "e": "Programado",
@@ -331,7 +367,7 @@
   {
    "h": "06:45",
    "f": "Q4312",
-   "a": "Euroairlines",
+   "a": "euroAirlines",
    "o": "La Habana",
    "c": "HAV",
    "e": "Programado",
@@ -358,7 +394,7 @@
   {
    "h": "06:49",
    "f": "DL8086",
-   "a": "Delta Air Lines",
+   "a": "Delta",
    "o": "Ciudad de México",
    "c": "MEX",
    "e": "Programado",
@@ -411,15 +447,6 @@
   },
   {
    "h": "08:00",
-   "f": "AC1811",
-   "a": "Air Canada",
-   "o": "Toronto",
-   "c": "YYZ",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "08:00",
    "f": "RV1811",
    "a": "Air Canada Rouge",
    "o": "Toronto",
@@ -437,29 +464,47 @@
    "d": "14 dic"
   },
   {
-   "h": "08:02",
-   "f": "DL8001",
-   "a": "Delta Air Lines",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "08:02",
-   "f": "LA7573",
-   "a": "LATAM Airlines",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
    "h": "08:15",
    "f": "DL609",
-   "a": "Delta Air Lines",
+   "a": "Delta",
    "o": "Atlanta",
    "c": "ATL",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "08:20",
+   "f": "WN328",
+   "a": "Southwest",
+   "o": "Houston",
+   "c": "HOU",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "08:23",
+   "f": "UA1988",
+   "a": "United Airlines",
+   "o": "Nueva York",
+   "c": "EWR",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "08:39",
+   "f": "UA1059",
+   "a": "United Airlines",
+   "o": "Houston",
+   "c": "IAH",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "08:50",
+   "f": "F82811",
+   "a": "Flair Airlines",
+   "o": "Vancouver",
+   "c": "YVR",
    "e": "Programado",
    "d": "14 dic"
   }
