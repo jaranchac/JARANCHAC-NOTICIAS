@@ -1,33 +1,258 @@
 {
- "actualizado": 1797230170518,
- "fuente": "Redacción Jaranchac (datos verificados en medios deportivos)",
+ "actualizado": 1797230420249,
+ "fuente": "TUDN, ESPN, Claro Sports, El Imparcial, Infobae, Publimetro, 365Scores, The Ring, UFCalendar, TV Azteca, Superluchas, Luz Noticias",
  "agenda": [
   {
+   "f": "2026-12-14",
+   "h": "20:00",
+   "dep": "Fútbol femenil",
+   "comp": "Liga MX Femenil · Semifinal vuelta Apertura 2026",
+   "e": "América vs Pumas",
+   "lugar": "Estadio Banorte, Ciudad de México",
+   "tv": "El NUEVE, ViX",
+   "nota": "Ida 2-2; el ganador enfrenta a Rayadas en la final. 19:00 h del centro de México"
+  },
+  {
+   "f": "2026-12-15",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Tomateros de Culiacán vs Águilas de Mexicali",
+   "lugar": "",
+   "nota": "Inicio de serie, segunda vuelta"
+  },
+  {
+   "f": "2026-12-15",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Yaquis de Obregón vs Naranjeros de Hermosillo",
+   "lugar": "",
+   "nota": "Inicio de serie, segunda vuelta"
+  },
+  {
+   "f": "2026-12-15",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Cañeros de Los Mochis vs Venados de Mazatlán",
+   "lugar": "",
+   "nota": "Inicio de serie, segunda vuelta"
+  },
+  {
+   "f": "2026-12-15",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Mayos de Navojoa vs Charros de Jalisco",
+   "lugar": "",
+   "nota": "Inicio de serie, segunda vuelta"
+  },
+  {
+   "f": "2026-12-15",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Algodoneros de Guasave vs Jaguares de Nayarit",
+   "lugar": "",
+   "nota": "Inicio de serie, segunda vuelta"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "",
+   "dep": "Box",
+   "comp": "Box Azteca",
+   "e": "José \"Azulito\" Ramírez vs José López",
+   "lugar": "Durango, Dgo.",
+   "tv": "TV Azteca"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "",
+   "dep": "Lucha libre",
+   "comp": "Lucha Libre AAA",
+   "e": "El Grande Americano vs Dominik Mysterio (Megacampeonato AAA)",
+   "lugar": "Arena Guadalajara, Jalisco",
+   "nota": "También Fatal 4 Way por contendiente al Campeonato Crucero AAA"
+  },
+  {
+   "f": "2026-12-21",
+   "h": "",
+   "dep": "Fútbol",
+   "comp": "Concacaf Champions Cup 2027",
+   "e": "Sorteo del torneo",
+   "lugar": "",
+   "nota": "Nueve clubes mexicanos: América, Chivas, Cruz Azul, Toluca, Monterrey, Tigres, Pumas, Pachuca y León"
+  },
+  {
+   "f": "2026-12-30",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Cierre de la temporada regular 2026-27",
+   "lugar": "",
+   "nota": "Avanzan a playoffs los 8 mejores por puntos de ambas vueltas"
+  },
+  {
+   "f": "2027-01-08",
+   "h": "",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Clausura 2027",
+   "e": "Arranca el Clausura 2027",
+   "lugar": "",
+   "nota": "Termina el 30 de mayo; sin jornadas dobles"
+  },
+  {
    "f": "2027-01-31",
-   "h": "19:00",
+   "h": "",
    "dep": "Fútbol",
    "comp": "Amistoso internacional",
    "e": "México vs Guatemala",
    "lugar": "Q2 Stadium, Austin, Texas",
-   "nota": "Hora del centro de México"
+   "nota": "Primer partido del Tri en 2027"
+  },
+  {
+   "f": "2027-02-01",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Serie del Caribe Hermosillo 2027",
+   "e": "Inicia la Serie del Caribe",
+   "lugar": "Estadio Fernando Valenzuela, Hermosillo",
+   "nota": "Del 1 al 7 de febrero; final el 7"
+  },
+  {
+   "f": "2027-03-14",
+   "h": "",
+   "dep": "Fórmula 1",
+   "comp": "Temporada 2027",
+   "e": "Gran Premio de Bahréin",
+   "lugar": "Bahréin",
+   "nota": "Primera carrera de 2027 (12 al 14 de marzo)"
   },
   {
    "f": "2027-06-28",
-   "h": "",
+   "h": "18:00",
    "dep": "Fútbol femenil",
-   "comp": "Mundial Femenil Brasil 2027",
+   "comp": "Mundial Femenil Brasil 2027 · Grupo G",
    "e": "Japón vs México",
-   "lugar": "Brasil",
-   "nota": "Debut de México en el Grupo G"
+   "lugar": "Brasil (sede por confirmar: Belo Horizonte o Fortaleza)",
+   "nota": "17:00 h del centro de México"
+  },
+  {
+   "f": "2027-10-31",
+   "h": "",
+   "dep": "Fórmula 1",
+   "comp": "Temporada 2027",
+   "e": "Gran Premio de México",
+   "lugar": "Autódromo Hermanos Rodríguez, CDMX",
+   "nota": "Fin de semana del 29 al 31 de octubre"
   }
  ],
  "resultados": [
   {
    "f": "2026-12-13",
    "dep": "Fútbol",
-   "comp": "Liga MX · Final Apertura 2026",
+   "comp": "Liga MX · Final vuelta Apertura 2026",
    "e": "Chivas 2-1 Cruz Azul (global 3-3)",
-   "nota": "Cruz Azul campeón 5-4 en penales en el Estadio Akron"
+   "nota": "Cruz Azul bicampeón: ganó 5-4 en penales en el Estadio Akron"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Yaquis de Obregón 14-8 Charros de Jalisco",
+   "nota": "En el Estadio Panamericano"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Tomateros de Culiacán 12-3 Jaguares de Nayarit"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Algodoneros de Guasave 6-4 Naranjeros de Hermosillo"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Mayos de Navojoa 3-2 Venados de Mazatlán"
+  },
+  {
+   "f": "2026-12-13",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Cañeros de Los Mochis 15-5 Águilas de Mexicali"
+  },
+  {
+   "f": "2026-12-12",
+   "dep": "MMA",
+   "comp": "UFC 335 · Las Vegas",
+   "e": "Brandon Moreno venció a Charles Johnson",
+   "nota": "Decisión unánime; en la estelar Diego Lopes noqueó a Charles Oliveira en 58 segundos"
+  },
+  {
+   "f": "2026-12-12",
+   "dep": "Fútbol femenil",
+   "comp": "Liga MX Femenil · Semifinal vuelta",
+   "e": "Rayadas 1-0 Chivas (global 2-1)",
+   "nota": "Rayadas a la final"
+  },
+  {
+   "f": "2026-12-12",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Algodoneros de Guasave 8-7 Naranjeros de Hermosillo"
+  },
+  {
+   "f": "2026-12-12",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Tomateros de Culiacán 7-3 Jaguares de Nayarit"
+  },
+  {
+   "f": "2026-12-12",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Águilas de Mexicali 8-5 Cañeros de Los Mochis"
+  },
+  {
+   "f": "2026-12-12",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 16",
+   "e": "Betis 1-1 Racing de Santander",
+   "nota": "Álvaro Fidalgo entró al minuto 79"
+  },
+  {
+   "f": "2026-12-11",
+   "dep": "Box",
+   "comp": "Cardiff, Gales",
+   "e": "Joe Cordina venció a Mauricio \"Bronco\" Lara",
+   "nota": "Decisión unánime (98-90, 98-90, 97-92); Lara derribó a Cordina en el 4.º"
+  },
+  {
+   "f": "2026-12-11",
+   "dep": "Box",
+   "comp": "Cardiff, Gales",
+   "e": "Hayato Tsutsumi venció a Víctor Pasillas",
+   "nota": "Decisión dividida a 12 rounds"
+  },
+  {
+   "f": "2026-12-11",
+   "dep": "Box",
+   "comp": "Peso completo · Cardiff",
+   "e": "Anthony Joshua venció a Tyson Fury",
+   "nota": "Decisión mayoritaria; título AMB (Súper)"
+  },
+  {
+   "f": "2026-12-11",
+   "dep": "Fútbol femenil",
+   "comp": "Liga MX Femenil · Semifinal ida",
+   "e": "Pumas 2-2 América",
+   "nota": "Estadio Olímpico Universitario"
   }
  ]
 }
