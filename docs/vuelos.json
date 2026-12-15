@@ -1,124 +1,7 @@
 {
- "actualizado": 1797297092065,
+ "actualizado": 1797300663730,
  "fuente": "Airportcancun.com (tabla actualizada a las 18:00)",
  "llegadas": [
-  {
-   "h": "13:10",
-   "f": "WN1609",
-   "a": "Southwest",
-   "o": "Baltimore",
-   "c": "BWI",
-   "e": "Aterrizó 17:36",
-   "d": "14 dic"
-  },
-  {
-   "h": "13:57",
-   "f": "UA1050",
-   "a": "United Airlines",
-   "o": "Newark",
-   "c": "EWR",
-   "e": "Aterrizó 17:55",
-   "d": "14 dic"
-  },
-  {
-   "h": "17:30",
-   "f": "AA1507",
-   "a": "American Airlines",
-   "o": "Dallas",
-   "c": "DFW",
-   "e": "Aterrizó 17:45",
-   "d": "14 dic"
-  },
-  {
-   "h": "17:35",
-   "f": "LP2456",
-   "a": "LATAM Perú",
-   "o": "Lima",
-   "c": "LIM",
-   "e": "Aterrizó 17:35",
-   "d": "14 dic"
-  },
-  {
-   "h": "17:50",
-   "f": "WS2202",
-   "a": "WestJet",
-   "o": "Calgary",
-   "c": "YYC",
-   "e": "Aterrizó 17:40",
-   "d": "14 dic"
-  },
-  {
-   "h": "18:49",
-   "f": "PD795",
-   "a": "Porter",
-   "o": "Ottawa",
-   "c": "YOW",
-   "e": "Retrasado 20:20",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:10",
-   "f": "WS2136",
-   "a": "WestJet",
-   "o": "Toronto",
-   "c": "YYZ",
-   "e": "Estimado 20:43",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:20",
-   "f": "VB2125",
-   "a": "Viva Aerobus",
-   "o": "Villahermosa",
-   "c": "VSA",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:25",
-   "f": "VB2179",
-   "a": "Viva Aerobus",
-   "o": "Monterrey",
-   "c": "MTY",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:30",
-   "f": "AC1812",
-   "a": "Air Canada",
-   "o": "Toronto",
-   "c": "YYZ",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:35",
-   "f": "WS2792",
-   "a": "WestJet",
-   "o": "London (Ontario)",
-   "c": "YXU",
-   "e": "Estimado 20:57",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:40",
-   "f": "AM544",
-   "a": "Aeroméxico",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:40",
-   "f": "WS2786",
-   "a": "WestJet",
-   "o": "Windsor",
-   "c": "YQG",
-   "e": "Estimado 20:53",
-   "d": "14 dic"
-  },
   {
    "h": "20:50",
    "f": "VB7417",
@@ -271,90 +154,54 @@
    "c": "MEX",
    "e": "Programado",
    "d": "14 dic"
-  }
- ],
- "salidas": [
+  },
   {
-   "h": "16:30",
-   "f": "B6772",
-   "a": "JetBlue",
-   "o": "Boston",
-   "c": "BOS",
-   "e": "Salió 17:50",
+   "h": "23:55",
+   "f": "VB7091",
+   "a": "Viva Aerobus",
+   "o": "Veracruz",
+   "c": "VER",
+   "e": "Programado",
    "d": "14 dic"
   },
   {
-   "h": "17:25",
-   "f": "VB2172",
+   "h": "23:55",
+   "f": "VB7404",
    "a": "Viva Aerobus",
    "o": "Monterrey",
    "c": "MTY",
-   "e": "Salió 17:45",
-   "d": "14 dic"
-  },
-  {
-   "h": "17:35",
-   "f": "AC1829",
-   "a": "Air Canada",
-   "o": "Edmonton",
-   "c": "YEG",
-   "e": "Salió 17:45",
-   "d": "14 dic"
-  },
-  {
-   "h": "17:36",
-   "f": "AA1723",
-   "a": "American Airlines",
-   "o": "Miami",
-   "c": "MIA",
-   "e": "Salió 19:50",
-   "d": "14 dic"
-  },
-  {
-   "h": "17:49",
-   "f": "Y43518",
-   "a": "Volaris",
-   "o": "Querétaro",
-   "c": "QRO",
-   "e": "Salió 17:49",
-   "d": "14 dic"
-  },
-  {
-   "h": "19:45",
-   "f": "PD796",
-   "a": "Porter",
-   "o": "Ottawa",
-   "c": "YOW",
-   "e": "Retrasado 20:40",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:10",
-   "f": "TX649",
-   "a": "Air Caraïbes",
-   "o": "París",
-   "c": "ORY",
    "e": "Programado",
    "d": "14 dic"
   },
   {
-   "h": "20:30",
-   "f": "TS939",
-   "a": "Air Transat",
-   "o": "Montreal",
-   "c": "YUL",
+   "h": "00:10",
+   "f": "VB1024",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "MEX",
    "e": "Programado",
-   "d": "14 dic"
+   "d": "15 dic"
   },
   {
-   "h": "20:35",
-   "f": "DE2119",
-   "a": "Condor",
-   "o": "Fráncfort",
-   "c": "FRA",
+   "h": "00:32",
+   "f": "AM560",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "MEX",
    "e": "Programado",
-   "d": "14 dic"
+   "d": "15 dic"
   },
+  {
+   "h": "01:32",
+   "f": "AM564",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  }
+ ],
+ "salidas": [
   {
    "h": "20:46",
    "f": "AM561",
@@ -543,6 +390,42 @@
    "c": "MTY",
    "e": "Cancelado",
    "d": "14 dic"
+  },
+  {
+   "h": "23:25",
+   "f": "VB1039",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Retrasado 00:50",
+   "d": "14 dic"
+  },
+  {
+   "h": "23:55",
+   "f": "TS923",
+   "a": "Air Transat",
+   "o": "Ottawa",
+   "c": "YOW",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "23:55",
+   "f": "Y4111",
+   "a": "Volaris",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "01:10",
+   "f": "VB1025",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
   }
  ]
 }
