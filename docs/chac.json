@@ -1,5 +1,77 @@
 [
  {
+  "r": "^(?!.*(femenil|femenino|2027|2030|sub))(?=.*mundial)(?=.*(2026|ultimo))(?=.*(gano|campeon|final|quien))",
+  "a": "🏆 España es campeona del Mundial 2026: venció 1-0 a Argentina en la final, tras tiempo extra, el 19 de julio de 2026 en el estadio de Nueva York/Nueva Jersey. Fue su segundo título mundial. El torneo se jugó en México, EE.UU. y Canadá.",
+  "t": "Mundial 2026 campeón",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "(como (llego|llegar|ir|voy|me voy|cruzo)|ferry|barco|transporte|cruzar).*cozumel|cozumel.*(ferry|como (llego|llegar|ir)|llegar)",
+  "a": "⛴️ A Cozumel se llega en ferry desde Playa del Carmen (Ultramar, cruce de unos 35 minutos) o en avión al aeropuerto de la isla. Desde el aeropuerto de Cancún toma un autobús o traslado a Playa del Carmen y de ahí el ferry. Confirma horarios y precios en la naviera antes de viajar.",
+  "t": "ferry a Cozumel",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "holbox",
+  "a": "🐋 A Holbox se llega por carretera hasta Chiquilá (autobús ADO desde el centro de Cancún, unas 3 a 3.5 horas) y de ahí un ferry de 20 a 25 minutos con salidas casi cada hora. Es una isla sin autos: se usan carritos de golf y bicicletas. Tiene playas tranquilas, kayak y paseos en lancha. Confirma horarios y tarifas antes de ir.",
+  "t": "llegar a Holbox",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "tren maya.*(aeropuerto|terminal)|(aeropuerto|terminal).*tren maya",
+  "a": "🚆 Sí: la estación Cancún Aeropuerto del Tren Maya está junto al aeropuerto, con conexión de transporte intermodal a las terminales. Confirma horarios, rutas y boletos en el sitio oficial del Tren Maya, porque pueden cambiar.",
+  "t": "Tren Maya al aeropuerto",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "(receta|como (hacer|preparar|hago|preparo|se hacen?)).*tamales?|tamales?.*(receta|como (hacer|preparar|se hacen?))",
+  "a": "🫔 Tamales (aprox. 12): bate 250 g de manteca con 1 cdta de sal y 1 de polvo para hornear; alterna con 500 g de masa para tamal y 2 tazas de caldo tibio hasta que una bolita flote en agua. Unta la masa en hojas de maíz remojadas, rellena con salsa y pollo o cerdo, dobla y cuece al vapor 1 hora a 1 h 15 min.",
+  "t": "receta de tamales",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "posadas?\\b",
+  "a": "🎉 Las posadas son fiestas tradicionales del 16 al 24 de diciembre que recuerdan el camino de María y José a Belén. Hay villancicos, piñatas, ponche, tamales y colación. Se celebran en casas, escuelas, trabajos y plazas.",
+  "t": "posadas navideñas",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "(mejor|donde).*(zona|lugar|hospedar|quedar|alojar|hotel).*cancun|cancun.*(mejor zona|donde (hospedar|quedar|alojar))",
+  "a": "🏨 En Cancún: la Zona Hotelera tiene playa, resorts y vida nocturna (más cara); el Centro es más económico y local, con buena comida y autobuses; si buscas calma, mira Puerto Morelos o Isla Mujeres. Elige según tu presupuesto y si quieres playa a pie.",
+  "t": "hospedaje en Cancún",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "(taxi|transporte).*(seguro|confiable)|(seguro|confiable).*taxi",
+  "a": "🚕 Para taxi seguro en Cancún: usa taxis oficiales de mostrador en el aeropuerto o pide a tu hotel, acuerda la tarifa antes de subir y pide recibo. Evita ofertas en la calle que parezcan demasiado baratas. Un traslado reservado de antemano da más certeza.",
+  "t": "taxi seguro Cancún",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "(tradiciones?|costumbres?|rituales?|que se hace).*ano nuevo|ano nuevo.*(tradiciones?|costumbres?|rituales?)",
+  "a": "🍇 Año Nuevo en México: se comen 12 uvas a las 12 campanadas pidiendo un deseo por cada una, hay quienes usan ropa interior roja (amor) o amarilla (dinero), salen a caminar con maletas para atraer viajes y se brinda con ponche o sidra.",
+  "t": "tradiciones Año Nuevo",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "oaxaca.*(comer|comida|platillos?|gastronomia)|(comer|comida|platillos?).*oaxaca",
+  "a": "🌶️ En Oaxaca prueba mole negro y los otros moles, tlayudas, quesillo, memelas, tasajo, chapulines y chocolate con pan de yema, además de mezcal. Los mercados 20 de Noviembre y Benito Juárez son un buen lugar para empezar.",
+  "t": "comida en Oaxaca",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "(donde (queda|esta)|ubicacion).*chichen",
+  "a": "🗺️ Chichén Itzá está en el estado de Yucatán, a unas 2.5 a 3 horas por carretera desde Cancún (hay autobuses y tours de un día). Es una de las siete maravillas del mundo moderno. Ve temprano para evitar calor y filas.",
+  "t": "ubicación Chichén Itzá",
+  "v": "2026-12-15"
+ },
+ {
+  "r": "cenotes?.*(cancun|cerca|mejores|recomiend)|(mejores|recomiend).*cenotes?",
+  "a": "💧 Cenotes cercanos a Cancún: los de la Ruta de los Cenotes en Puerto Morelos, y más al sur, Dos Ojos y Gran Cenote cerca de Tulum. También Ik Kil, junto a Chichén Itzá. Lleva bloqueador biodegradable y confirma horarios y entradas antes de ir.",
+  "t": "cenotes cerca de Cancún",
+  "v": "2026-12-15"
+ },
+ {
   "r": "^(?=.*cancun)(?=.*madrid)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
   "a": "✈️ Sí, hay vuelos sin escalas de Madrid (MAD) a Cancún (CUN): Air Europa, Iberojet y World2Fly figuran en la ruta, con unas 11 horas de vuelo. Las frecuencias cambian por temporada, así que confirma fechas y tarifas con la aerolínea.",
   "t": "vuelos desde Madrid",
