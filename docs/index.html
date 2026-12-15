@@ -130,7 +130,7 @@ footer{padding:40px 0 24px}.fgr{display:grid;grid-template-columns:2fr 1fr 1fr;g
  .aib{padding:22px;flex-direction:column-reverse;align-items:flex-start;gap:6px}.aib img{width:84px;margin:0}.aib h3{font-size:23px}
  .modal{padding:0;align-items:flex-end}.pane{max-height:94vh;border-radius:22px 22px 0 0;padding:26px 20px 30px}.mx{margin:-10px -6px 0 0}.pane h2{font-size:25px}.pane .lead{font-size:16px}.pane .body{font-size:16.5px}
  .fgr{grid-template-columns:1fr 1fr}.fgr>div:first-child{grid-column:1/-1}
- .cbf img{width:74px}.tb{display:none}
+ .cbf img{width:80px}
 }
 
 /* === Mejora visual: estrella, tipografía, en vivo, menú inferior === */
@@ -295,6 +295,9 @@ body.chopen .cbf,body.chopen #bnav{display:none!important}body.chopen{overflow:h
 }
 .fbl{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:#1877f2}.fbl:hover{background:#1877f2;color:#fff}
 .nott [data-lsn],.nott [data-voz]{display:none!important}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}button,a{-webkit-tap-highlight-color:transparent}
+@media(max-width:760px){.tb{display:block!important;font-size:12.5px;line-height:1.2;max-width:128px;padding:7px 10px;margin:0 6px 14px 0;animation:tbp 2.8s ease-in-out infinite}.tb::before{right:26px;bottom:-14px;width:11px;height:11px}.tb::after{right:18px;bottom:-22px;width:7px;height:7px}}
+@keyframes tbp{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media(prefers-reduced-motion:reduce){.tb{animation:none!important}}
 </style>
 </head>
 <body>
@@ -716,13 +719,13 @@ const a=document.getElementById('fxa');if(a)a.addEventListener('input',draw);fx(
    out.textContent=r.text;turns.push({role:'assistant',content:r.text})}
   catch(e){if(e&&e.code==='cancelled'){}else{const t=local(q);out.textContent=t;turns.push({role:'assistant',content:t})}}
   busy=false;btn.disabled=false;inp.focus()}
- fab.onclick=()=>{document.getElementById('tb').style.display='none';box.classList.toggle('o');if(box.classList.contains('o'))inp.focus()};
+ fab.onclick=()=>{box.classList.toggle('o');if(box.classList.contains('o'))inp.focus()};
  document.getElementById('cx').onclick=()=>box.classList.remove('o');
  new MutationObserver(()=>document.body.classList.toggle('chopen',box.classList.contains('o'))).observe(box,{attributes:true,attributeFilter:['class']});
  addEventListener('keydown',e=>{if(e.key==='Escape')box.classList.remove('o')});
  document.getElementById('cfm').onsubmit=e=>{e.preventDefault();if(sug.parentNode)sug.remove();send(inp.value)};
- window.openChac=()=>{document.getElementById('tb').style.display='none';box.classList.add('o');inp.focus()};
- window.askChac=q=>{document.getElementById('tb').style.display='none';box.classList.add('o');if(sug.parentNode)sug.remove();send(q)};
+ window.openChac=()=>{box.classList.add('o');inp.focus()};
+ window.askChac=q=>{box.classList.add('o');if(sug.parentNode)sug.remove();send(q)};
 }catch(e){}})();
 </script>
 <script>(()=>{const WA='52998345941';if(!WA)return;const w=document.getElementById('wa');w.innerHTML='<a href="https://wa.me/'+WA+'?text='+encodeURIComponent('Hola, quiero cotizar publicidad en Jaranchac Noticias')+'" target="_blank" rel="noopener noreferrer">WhatsApp</a>'})();</script>
