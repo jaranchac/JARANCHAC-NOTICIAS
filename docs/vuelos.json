@@ -1,5 +1,5 @@
 {
- "actualizado": 1797293513911,
+ "actualizado": 1797293521167,
  "fuente": "Airportcancun.com (tabla actualizada a las 18:00)",
  "llegadas": [
   {
@@ -523,6 +523,24 @@
    "a": "Aeroméxico",
    "o": "Ciudad de México",
    "c": "MEX",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "21:35",
+   "f": "WS2805",
+   "a": "WestJet",
+   "o": "Ottawa",
+   "c": "YOW",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
+   "h": "21:35",
+   "f": "WS2577",
+   "a": "WestJet",
+   "o": "Toronto",
+   "c": "YYZ",
    "e": "Programado",
    "d": "14 dic"
   }
