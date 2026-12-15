@@ -1,82 +1,7 @@
 {
- "actualizado": 1797246957061,
- "fuente": "ESPN, CBS Sports, NFL.com, TUDN, Claro Sports, El Desmarque, TV Azteca, Superluchas, Infobae, AP, The Canadian Press, FIFA, PGA Tour, Ministry of Sport, Mediotiempo, 24 Horas, PremierLeague.com, NHL.com, Fox Sports, Sports Illustrated",
+ "actualizado": 1797308380887,
+ "fuente": "ESPN, NBA.com, NHL.com, TSN, Infobae, Heraldo de México, Juanfutbol, Steelers Depot, Momento Deportivo RD, NerdSports, VAVEL, RACER, ESPN, CBS Sports, NFL.com, TUDN, Claro Sports, El Desmarque, TV Azteca, Superluchas, Infobae, AP, The Canadian Press, FIFA, PGA Tour, Ministry of Sport, Mediotiempo, 24 Horas, PremierLeague.com, NHL.com, Fox Sports, Sports Illustrated",
  "agenda": [
-  {
-   "f": "2026-12-14",
-   "h": "19:00",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Panthers de Florida vs Flyers de Filadelfia",
-   "lugar": "Filadelfia"
-  },
-  {
-   "f": "2026-12-14",
-   "h": "19:30",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Oilers de Edmonton vs Canadiens de Montreal",
-   "lugar": "Montreal"
-  },
-  {
-   "f": "2026-12-14",
-   "h": "20:00",
-   "dep": "Fútbol femenil",
-   "comp": "Liga MX Femenil · Semifinal vuelta Apertura 2026",
-   "e": "América vs Pumas",
-   "lugar": "Estadio Banorte, Ciudad de México",
-   "tv": "El NUEVE, ViX",
-   "nota": "Ida 2-2; el ganador enfrenta a Rayadas en la final. 19:00 h del centro de México"
-  },
-  {
-   "f": "2026-12-14",
-   "h": "20:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Warriors de Golden State vs Grizzlies de Memphis",
-   "lugar": "Memphis"
-  },
-  {
-   "f": "2026-12-14",
-   "h": "20:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Heat de Miami vs Bulls de Chicago",
-   "lugar": "Chicago"
-  },
-  {
-   "f": "2026-12-14",
-   "h": "20:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Bucks de Milwaukee vs Mavericks de Dallas",
-   "lugar": "Dallas"
-  },
-  {
-   "f": "2026-12-14",
-   "h": "20:15",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 14 (Monday Night Football)",
-   "e": "Steelers de Pittsburgh vs Jaguars de Jacksonville",
-   "lugar": "EverBank Stadium, Jacksonville",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-14",
-   "h": "20:30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Knicks de Nueva York vs Rockets de Houston",
-   "lugar": "Houston"
-  },
-  {
-   "f": "2026-12-14",
-   "h": "22:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Pelicans de Nueva Orleans vs Lakers de Los Ángeles",
-   "lugar": "Los Ángeles"
-  },
   {
    "f": "2026-12-15",
    "h": "",
@@ -166,6 +91,16 @@
    "e": "(9) Indiana vs (8) BYU",
    "lugar": "LaVell Edwards Stadium, Provo, Utah",
    "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-18",
+   "h": "",
+   "dep": "Fútbol femenil",
+   "comp": "Liga MX Femenil · Final ida Apertura 2026",
+   "e": "Rayadas vs América",
+   "lugar": "Estadio BBVA, Monterrey",
+   "tv": "ViX",
+   "nota": "Fecha tentativa, pendiente de confirmación oficial de la liga; la vuelta sería el 22 o 23 de diciembre en el Estadio Banorte"
   },
   {
    "f": "2026-12-19",
@@ -542,6 +477,15 @@
    "nota": "Termina el 30 de mayo; sin jornadas dobles"
   },
   {
+   "f": "2027-01-09",
+   "h": "",
+   "dep": "Rally",
+   "comp": "Rally Dakar 2027",
+   "e": "Arranca el Dakar con el prólogo",
+   "lugar": "Estadio Algarve, Loulé-Faro, Portugal",
+   "nota": "Termina el 23 de enero en Marrakech, Marruecos"
+  },
+  {
    "f": "2027-01-17",
    "h": "",
    "dep": "Tenis",
@@ -596,6 +540,45 @@
   }
  ],
  "resultados": [
+  {
+   "f": "2026-12-14",
+   "dep": "Fútbol femenil",
+   "comp": "Liga MX Femenil · Semifinal vuelta",
+   "e": "América 4-0 Pumas (global 6-2)",
+   "nota": "América enfrentará a Rayadas en la final"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 14 (Monday Night Football)",
+   "e": "Jaguars 27-9 Steelers"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Grizzlies 135-129 Warriors",
+   "nota": "44 puntos de Cedric Coward"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Heat 125-120 Bulls"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Knicks 113-107 Rockets"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Flyers 4-3 Panthers",
+   "nota": "En penales (shootout)"
+  },
   {
    "f": "2026-12-13",
    "dep": "Fútbol",
@@ -808,48 +791,6 @@
    "dep": "Futbol americano",
    "comp": "NCAA · Army-Navy",
    "e": "Army 27-24 Navy"
-  },
-  {
-   "f": "2026-12-12",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Maple Leafs 4-3 Golden Knights",
-   "nota": "Tiempo extra"
-  },
-  {
-   "f": "2026-12-11",
-   "dep": "Box",
-   "comp": "Cardiff, Gales",
-   "e": "Joe Cordina venció a Mauricio \"Bronco\" Lara",
-   "nota": "Decisión unánime (98-90, 98-90, 97-92); Lara derribó a Cordina en el 4.º"
-  },
-  {
-   "f": "2026-12-11",
-   "dep": "Box",
-   "comp": "Cardiff, Gales",
-   "e": "Hayato Tsutsumi venció a Víctor Pasillas",
-   "nota": "Decisión dividida a 12 rounds"
-  },
-  {
-   "f": "2026-12-11",
-   "dep": "Box",
-   "comp": "Peso completo · Cardiff",
-   "e": "Anthony Joshua venció a Tyson Fury",
-   "nota": "Decisión mayoritaria; título AMB (Súper)"
-  },
-  {
-   "f": "2026-12-11",
-   "dep": "Fútbol femenil",
-   "comp": "Liga MX Femenil · Semifinal ida",
-   "e": "Pumas 2-2 América",
-   "nota": "Estadio Olímpico Universitario"
-  },
-  {
-   "f": "2026-12-11",
-   "dep": "Básquetbol",
-   "comp": "NBA Cup · Final",
-   "e": "Celtics de Boston 94-84 Spurs de San Antonio",
-   "nota": "Boston campeón de la Copa NBA en Indianápolis"
   }
  ]
 }
