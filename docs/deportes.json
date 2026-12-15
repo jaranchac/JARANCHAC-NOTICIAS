@@ -1,6 +1,6 @@
 {
- "actualizado": 1797308380887,
- "fuente": "ESPN, NBA.com, NHL.com, TSN, Infobae, Heraldo de México, Juanfutbol, Steelers Depot, Momento Deportivo RD, NerdSports, VAVEL, RACER, ESPN, CBS Sports, NFL.com, TUDN, Claro Sports, El Desmarque, TV Azteca, Superluchas, Infobae, AP, The Canadian Press, FIFA, PGA Tour, Ministry of Sport, Mediotiempo, 24 Horas, PremierLeague.com, NHL.com, Fox Sports, Sports Illustrated",
+ "actualizado": 1797333327522,
+ "fuente": "ESPN, NBA.com, NHL.com, TSN, Infobae, Heraldo de México, Juanfutbol, Steelers Depot, Momento Deportivo RD, NerdSports, VAVEL, RACER, ESPN, CBS Sports, NFL.com, TUDN, Claro Sports, El Desmarque, TV Azteca, Superluchas, Infobae, AP, The Canadian Press, FIFA, PGA Tour, Ministry of Sport, Mediotiempo, 24 Horas, PremierLeague.com, NHL.com, Fox Sports, Sports Illustrated, Livescore, Sky Sports, Football Web Pages, Crónica, Juanfutbol",
  "agenda": [
   {
    "f": "2026-12-15",
@@ -46,6 +46,15 @@
    "e": "Algodoneros de Guasave vs Jaguares de Nayarit",
    "lugar": "",
    "nota": "Inicio de serie, segunda vuelta"
+  },
+  {
+   "f": "2026-12-15",
+   "h": "",
+   "dep": "Dardos",
+   "comp": "Mundial de Dardos PDC 2026/27",
+   "e": "Mundial de Dardos en curso",
+   "lugar": "Alexandra Palace, Londres",
+   "nota": "Del 11 de diciembre al 3 de enero; pausa navideña del 24 al 27 de diciembre"
   },
   {
    "f": "2026-12-16",
@@ -99,8 +108,25 @@
    "comp": "Liga MX Femenil · Final ida Apertura 2026",
    "e": "Rayadas vs América",
    "lugar": "Estadio BBVA, Monterrey",
-   "tv": "ViX",
-   "nota": "Fecha tentativa, pendiente de confirmación oficial de la liga; la vuelta sería el 22 o 23 de diciembre en el Estadio Banorte"
+   "nota": "Fechas y horarios aún sin confirmación oficial: medios reportan la ida entre el 16 y el 18 de diciembre y la vuelta en el Estadio Banorte entre el 19 y el 23"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "07:30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Brentford vs Newcastle",
+   "lugar": "Londres",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "10:00",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Manchester City vs Hull City",
+   "lugar": "Mánchester",
+   "nota": "Hora convertida desde Reino Unido"
   },
   {
    "f": "2026-12-19",
@@ -119,6 +145,15 @@
    "e": "(11) Iowa vs (6) Tennessee",
    "lugar": "Neyland Stadium, Knoxville",
    "tv": "TNT / HBO Max"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "12:30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Liverpool vs Tottenham",
+   "lugar": "Anfield, Liverpool",
+   "nota": "Hora convertida desde Reino Unido"
   },
   {
    "f": "2026-12-19",
@@ -466,6 +501,15 @@
    "e": "(4) Wake Forest vs ganador de primera ronda",
    "lugar": "Rose Bowl, Pasadena, California",
    "tv": "ESPN"
+  },
+  {
+   "f": "2027-01-03",
+   "h": "",
+   "dep": "Dardos",
+   "comp": "Mundial de Dardos PDC 2026/27",
+   "e": "Final del Mundial de Dardos",
+   "lugar": "Alexandra Palace, Londres",
+   "nota": "Primera final en domingo en el Great Hall"
   },
   {
    "f": "2027-01-08",
