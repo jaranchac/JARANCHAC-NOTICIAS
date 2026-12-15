@@ -302,6 +302,14 @@ body.chopen .cbf,body.chopen #bnav{display:none!important}body.chopen{overflow:h
 .mutep{display:none;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:96;align-items:center;gap:8px;border:0;border-radius:99px;padding:12px 20px;background:#17112b;color:#fff;font:700 14px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.35)}
 body.lsn-on .mutep{display:flex}
 @media(min-width:761px){.mutep{bottom:24px}}
+@media(max-width:760px){
+.cb2.o{left:10px!important;right:10px!important;width:auto!important;top:calc(10px + env(safe-area-inset-top,0px))!important;bottom:auto!important;height:calc(var(--vvh,100dvh) - 20px - env(safe-area-inset-top,0px))!important;max-height:720px!important;border-radius:22px!important;border:1px solid var(--line)!important;box-shadow:0 24px 60px rgba(10,5,30,.5)!important;transform:translateY(var(--vvt,0px))}
+.ch{border-radius:22px 22px 0 0;padding:12px 14px!important}
+.cl{padding:14px 12px!important}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sg button{border-radius:14px!important;text-align:left;font-size:14px!important;padding:10px 12px!important;line-height:1.25}
+.cbd{display:none;position:fixed;inset:0;top:0;left:0;right:0;bottom:0;background:rgba(10,5,30,.55);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);z-index:89}
+body.chopen .cbd{display:block}
+}
 </style>
 </head>
 <body>
@@ -314,6 +322,7 @@ body.lsn-on .mutep{display:flex}
 </div></header>
 <div class="tick"><div id="tk"></div></div>
 <div class="wrap"><div class="ed" id="ed"></div><section class="hola" id="hola" style="display:none"></section><div class="hoy" id="hoy" style="display:none" aria-label="Hoy en Cancún"></div><section class="wx" id="wx" aria-live="polite" style="display:none"></section></div>
+<div class="cbd" id="cbd"></div>
 <button class="mutep" id="mute" type="button" aria-label="Silenciar a Chac">🔇 Silenciar a Chac</button>
 <noscript><div style="padding:24px;text-align:center;font-family:sans-serif">Para ver las noticias de Jaranchac Noticias activa JavaScript en tu navegador.</div></noscript>
 <main class="wrap">
@@ -348,6 +357,8 @@ body.lsn-on .mutep{display:flex}
 <div class="modal" id="m"><div class="pane" id="p"></div></div>
 <script>
 document.addEventListener('click',function(e){if(!e.target.closest('#mute'))return;try{if('speechSynthesis'in window)speechSynthesis.cancel()}catch(x){}document.body.classList.remove('lsn-on');document.querySelectorAll('[data-lsn]').forEach(function(x){x.textContent=x.classList.contains('lsn2')?'🎧 Escuchar':'🎧 Escuchar con Chac'})});
+document.addEventListener('click',function(e){if(e.target.id==='cbd'){var b=document.getElementById('cb');if(b)b.classList.remove('o')}});
+(function(){var v=window.visualViewport;if(!v)return;function f(){var r=document.documentElement.style;r.setProperty('--vvh',v.height+'px');r.setProperty('--vvt',v.offsetTop+'px')}v.addEventListener('resize',f);v.addEventListener('scroll',f);f()})();
 function copyLnk(b,t){var ok=function(){b.textContent='¡Enlace copiado!'};try{if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){fb()});return}}catch(e){}fb();function fb(){try{var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var r=document.execCommand('copy');document.body.removeChild(a);if(r){ok();return}}catch(e){}window.prompt('Copia este enlace:',t)}}
 if(!('speechSynthesis' in window)||!window.SpeechSynthesisUtterance)document.documentElement.className+=' nott';
 </script>
