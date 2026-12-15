@@ -27,3 +27,11 @@ Si no hay foto con licencia clara, NO poner `img`: el sitio dibuja una ilustraci
 ## Agenda deportiva (docs/deportes.json)
 Formato: {"actualizado": epoch ms, "fuente": "...", "agenda": [ {"f":"AAAA-MM-DD","h":"HH:MM" (hora de Cancún, o "" si no se sabe),"dep":"Fútbol|Béisbol|Básquetbol|Box|Fórmula 1|Tenis|Futbol americano|Lucha libre|...","comp":"competencia","e":"Equipo A vs Equipo B o evento","lugar":"estadio, ciudad","tv":"canal (opcional)","nota":"dato breve (opcional)"} ], "resultados": [ {"f","dep","comp","e":"Equipo A 2-1 Equipo B","nota"} ] }
 Reglas: solo datos verificados en al menos una fuente confiable; nunca inventar horarios ni marcadores; agenda de hoy a 14 días (más grandes citas próximas); resultados de los últimos 3 días; máximo 80 en agenda y 40 en resultados. Deben aparecer TODOS los deportes con actividad (no solo fútbol); usa en "dep" el nombre del deporte en español (Fútbol, Béisbol, Básquetbol, Futbol americano, Hockey, Box, MMA, Fórmula 1, MotoGP, Tenis, Golf, Ciclismo, Atletismo, Natación, Voleibol, Lucha libre, Esports, Surf, Pesca, etc.).
+
+## Audio de titulares (ElevenLabs)
+
+- No es un agente de Claude: lo hace un proceso de GitHub Actions (`.github/workflows/audio.yml`) con `herramientas/generar_audio.py`.
+- Se ejecuta cada vez que cambia `docs/noticias.json`. Genera el audio SOLO del titular de cada nota y 3 saludos de Chac, y los guarda en `docs/audio/` con un `index.json`.
+- Necesita dos secretos de GitHub (Settings, Secrets and variables, Actions): `ELEVENLABS_API_KEY` y `ELEVENLABS_VOICE_ID`. Nunca se escriben en el codigo ni en el chat.
+- Si faltan los secretos, no hace nada y el sitio usa la voz del navegador.
+- Los agentes de noticias NO deben tocar `docs/audio/`.
