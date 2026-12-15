@@ -1,52 +1,7 @@
 {
- "actualizado": 1797300663730,
- "fuente": "Airportcancun.com (tabla actualizada a las 18:00)",
+ "actualizado": 1797304276690,
+ "fuente": "Airportia.com (salidas, 21:45) y Airportcancun.com (llegadas, 18:00)",
  "llegadas": [
-  {
-   "h": "20:50",
-   "f": "VB7417",
-   "a": "Viva Aerobus",
-   "o": "Ciudad de México",
-   "c": "NLU",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:55",
-   "f": "VB7033",
-   "a": "Viva Aerobus",
-   "o": "Toluca",
-   "c": "TLC",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:55",
-   "f": "VB1020",
-   "a": "Viva Aerobus",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Retrasado 21:50",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:57",
-   "f": "Y4104",
-   "a": "Volaris",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "21:08",
-   "f": "DL1939",
-   "a": "Delta",
-   "o": "Atlanta",
-   "c": "ATL",
-   "e": "Programado",
-   "d": "14 dic"
-  },
   {
    "h": "21:20",
    "f": "VB7413",
@@ -203,93 +158,21 @@
  ],
  "salidas": [
   {
-   "h": "20:46",
-   "f": "AM561",
-   "a": "Aeroméxico",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:50",
-   "f": "AC2187",
-   "a": "Air Canada",
-   "o": "Ottawa",
-   "c": "YOW",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:50",
-   "f": "AC1407",
-   "a": "Air Canada",
-   "o": "Ottawa",
-   "c": "YOW",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "20:50",
-   "f": "VB1373",
-   "a": "Viva Aerobus",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "21:00",
-   "f": "AF651",
-   "a": "Air France",
-   "o": "París",
-   "c": "CDG",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "21:10",
-   "f": "WS2713",
-   "a": "WestJet",
-   "o": "Toronto",
-   "c": "YYZ",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "21:15",
-   "f": "VB2180",
-   "a": "Viva Aerobus",
-   "o": "Monterrey",
-   "c": "MTY",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "21:20",
-   "f": "2W2502",
-   "a": "Multiple Solutions",
-   "o": "Madrid",
-   "c": "MAD",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
    "h": "21:20",
    "f": "TS427",
    "a": "Air Transat",
    "o": "Toronto",
    "c": "YYZ",
-   "e": "Programado",
+   "e": "Salió 21:30",
    "d": "14 dic"
   },
   {
-   "h": "21:30",
-   "f": "AC1815",
-   "a": "Air Canada",
-   "o": "Toronto",
-   "c": "YYZ",
-   "e": "Programado",
+   "h": "21:20",
+   "f": "2W2502",
+   "a": "World2Fly",
+   "o": "Madrid",
+   "c": "MAD",
+   "e": "Salió 21:20",
    "d": "14 dic"
   },
   {
@@ -298,34 +181,43 @@
    "a": "Aeroméxico",
    "o": "Ciudad de México",
    "c": "MEX",
-   "e": "Programado",
+   "e": "Salió 21:43",
+   "d": "14 dic"
+  },
+  {
+   "h": "21:31",
+   "f": "LA7539",
+   "a": "LATAM Airlines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Salió 21:43",
    "d": "14 dic"
   },
   {
    "h": "21:35",
-   "f": "WS2805",
-   "a": "WestJet",
-   "o": "Ottawa",
-   "c": "YOW",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "21:35",
-   "f": "WS2577",
-   "a": "WestJet",
-   "o": "Toronto",
-   "c": "YYZ",
-   "e": "Programado",
-   "d": "14 dic"
-  },
-  {
-   "h": "21:40",
    "f": "VB2288",
    "a": "Viva Aerobus",
    "o": "Ciudad de México",
    "c": "NLU",
-   "e": "Programado",
+   "e": "Salió 21:43",
+   "d": "14 dic"
+  },
+  {
+   "h": "21:45",
+   "f": "VB436",
+   "a": "Viva Aerobus",
+   "o": "Bogotá",
+   "c": "BOG",
+   "e": "Cancelado",
+   "d": "14 dic"
+  },
+  {
+   "h": "21:45",
+   "f": "AV6853",
+   "a": "Avianca",
+   "o": "Bogotá",
+   "c": "BOG",
+   "e": "Cancelado",
    "d": "14 dic"
   },
   {
@@ -339,10 +231,10 @@
   },
   {
    "h": "21:45",
-   "f": "VB436",
-   "a": "Viva Aerobus",
-   "o": "Bogotá",
-   "c": "BOG",
+   "f": "AV6788",
+   "a": "Avianca",
+   "o": "Toluca",
+   "c": "TLC",
    "e": "Programado",
    "d": "14 dic"
   },
@@ -356,12 +248,21 @@
    "d": "14 dic"
   },
   {
+   "h": "21:55",
+   "f": "F96105",
+   "a": "Frontier Airlines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "14 dic"
+  },
+  {
    "h": "22:00",
    "f": "VB1021",
    "a": "Viva Aerobus",
    "o": "Ciudad de México",
    "c": "MEX",
-   "e": "Retrasado 22:50",
+   "e": "Retrasado",
    "d": "14 dic"
   },
   {
@@ -374,16 +275,25 @@
    "d": "14 dic"
   },
   {
+   "h": "22:05",
+   "f": "AV6774",
+   "a": "Avianca",
+   "o": "Guadalajara",
+   "c": "GDL",
+   "e": "Cancelado",
+   "d": "14 dic"
+  },
+  {
    "h": "22:25",
    "f": "E9814",
-   "a": "Iberojet",
+   "a": "Evelop Airlines",
    "o": "Madrid",
    "c": "MAD",
    "e": "Programado",
    "d": "14 dic"
   },
   {
-   "h": "22:37",
+   "h": "22:35",
    "f": "VB2178",
    "a": "Viva Aerobus",
    "o": "Monterrey",
@@ -397,7 +307,7 @@
    "a": "Viva Aerobus",
    "o": "Ciudad de México",
    "c": "MEX",
-   "e": "Retrasado 00:50",
+   "e": "Retrasado",
    "d": "14 dic"
   },
   {
@@ -411,10 +321,10 @@
   },
   {
    "h": "23:55",
-   "f": "Y4111",
-   "a": "Volaris",
-   "o": "Ciudad de México",
-   "c": "MEX",
+   "f": "PD7021",
+   "a": "Porter",
+   "o": "Ottawa",
+   "c": "YOW",
    "e": "Programado",
    "d": "14 dic"
   },
@@ -422,6 +332,24 @@
    "h": "01:10",
    "f": "VB1025",
    "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "01:25",
+   "f": "Y4111",
+   "a": "Volaris",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "01:25",
+   "f": "F96111",
+   "a": "Frontier Airlines",
    "o": "Ciudad de México",
    "c": "MEX",
    "e": "Programado",
