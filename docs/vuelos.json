@@ -1,6 +1,6 @@
 {
- "actualizado": 1797315329008,
- "fuente": "Avionio.com (llegadas del 15 dic); salidas: Airportsboard.live y FlightStats.com (corrida anterior)",
+ "actualizado": 1797318914949,
+ "fuente": "Avionio.com (salidas del 15 dic); llegadas: Avionio.com (corrida anterior, la página devolvió una copia del 14 dic)",
  "llegadas": [
   {
    "h": "01:32",
@@ -230,33 +230,6 @@
  ],
  "salidas": [
   {
-   "h": "21:15",
-   "f": "VB2180",
-   "a": "Viva Aerobus",
-   "o": "Monterrey",
-   "c": "MTY",
-   "e": "Retrasado 23:51",
-   "d": "14 dic"
-  },
-  {
-   "h": "21:30",
-   "f": "RV1815",
-   "a": "Air Canada Rouge",
-   "o": "Toronto",
-   "c": "YYZ",
-   "e": "Retrasado 23:25",
-   "d": "14 dic"
-  },
-  {
-   "h": "21:35",
-   "f": "WS2577",
-   "a": "WestJet",
-   "o": "Toronto",
-   "c": "YYZ",
-   "e": "Retrasado 23:45",
-   "d": "14 dic"
-  },
-  {
    "h": "22:00",
    "f": "VB1021",
    "a": "Viva Aerobus",
@@ -304,7 +277,7 @@
   {
    "h": "06:00",
    "f": "VB2102",
-   "a": "Viva Aerobus",
+   "a": "viva",
    "o": "Veracruz",
    "c": "VER",
    "e": "Programado",
@@ -320,9 +293,45 @@
    "d": "15 dic"
   },
   {
+   "h": "06:04",
+   "f": "AR7378",
+   "a": "Aerolíneas Argentinas",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "06:04",
+   "f": "DL8067",
+   "a": "Delta Air Lines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "06:04",
+   "f": "G33827",
+   "a": "GOL Linhas Aéreas",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
    "h": "06:15",
    "f": "VB1379",
-   "a": "Viva Aerobus",
+   "a": "viva",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "06:15",
+   "f": "IB7464",
+   "a": "Iberia",
    "o": "Ciudad de México",
    "c": "MEX",
    "e": "Programado",
@@ -331,7 +340,7 @@
   {
    "h": "06:20",
    "f": "VB7168",
-   "a": "Viva Aerobus",
+   "a": "viva",
    "o": "Tampico",
    "c": "TAM",
    "e": "Programado",
@@ -339,8 +348,35 @@
   },
   {
    "h": "06:35",
+   "f": "MAW312",
+   "a": "Mustique Airways",
+   "o": "La Habana",
+   "c": "HAV",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "06:35",
+   "f": "Q4312",
+   "a": "euroairlines",
+   "o": "La Habana",
+   "c": "HAV",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "06:35",
    "f": "VB312",
-   "a": "Viva Aerobus",
+   "a": "viva",
+   "o": "La Habana",
+   "c": "HAV",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "06:35",
+   "f": "Q47612",
+   "a": "euroairlines",
    "o": "La Habana",
    "c": "HAV",
    "e": "Programado",
@@ -356,9 +392,27 @@
    "d": "15 dic"
   },
   {
+   "h": "06:54",
+   "f": "AR7380",
+   "a": "Aerolíneas Argentinas",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "06:54",
+   "f": "DL8086",
+   "a": "Delta Air Lines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
    "h": "06:55",
    "f": "VB2196",
-   "a": "Viva Aerobus",
+   "a": "viva",
    "o": "Monterrey",
    "c": "MTY",
    "e": "Programado",
@@ -368,7 +422,16 @@
    "h": "07:00",
    "f": "AA316",
    "a": "American Airlines",
-   "o": "Dallas",
+   "o": "Dallas-Fort Worth",
+   "c": "DFW",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "07:00",
+   "f": "IB8002",
+   "a": "Iberia",
+   "o": "Dallas-Fort Worth",
    "c": "DFW",
    "e": "Programado",
    "d": "15 dic"
@@ -385,7 +448,16 @@
   {
    "h": "07:25",
    "f": "VB2086",
-   "a": "Viva Aerobus",
+   "a": "viva",
+   "o": "Reynosa",
+   "c": "REX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "07:25",
+   "f": "AV6780",
+   "a": "Avianca",
    "o": "Reynosa",
    "c": "REX",
    "e": "Programado",
@@ -401,6 +473,15 @@
    "d": "15 dic"
   },
   {
+   "h": "08:00",
+   "f": "RV1811",
+   "a": "Air Canada rouge",
+   "o": "Toronto",
+   "c": "YYZ",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
    "h": "08:02",
    "f": "AM509",
    "a": "Aeroméxico",
@@ -410,11 +491,11 @@
    "d": "15 dic"
   },
   {
-   "h": "08:15",
-   "f": "DL609",
+   "h": "08:02",
+   "f": "DL8001",
    "a": "Delta Air Lines",
-   "o": "Atlanta",
-   "c": "ATL",
+   "o": "Ciudad de México",
+   "c": "MEX",
    "e": "Programado",
    "d": "15 dic"
   }
