@@ -1,6 +1,6 @@
 {
- "actualizado": 1797333318110,
- "fuente": "Avionio.com",
+ "actualizado": 1797336935039,
+ "fuente": "Avionio.com (salidas 07:09 hora de Cancún; llegadas sin actualizar)",
  "llegadas": [
   {
    "h": "05:50",
@@ -257,156 +257,12 @@
  ],
  "salidas": [
   {
-   "h": "06:00",
-   "f": "VB2102",
-   "a": "Viva Aerobus",
-   "o": "Veracruz",
-   "c": "VER",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:04",
-   "f": "AM501",
-   "a": "Aeroméxico",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:04",
-   "f": "AR7378",
-   "a": "Aerolíneas Argentinas",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:04",
-   "f": "DL8067",
-   "a": "Delta Air Lines",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:04",
-   "f": "G33827",
-   "a": "GOL Linhas Aereas Inteligentes",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:15",
-   "f": "VB1379",
-   "a": "Viva Aerobus",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:15",
-   "f": "IB7464",
-   "a": "Iberia",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:20",
-   "f": "VB7168",
-   "a": "Viva Aerobus",
-   "o": "Tampico",
-   "c": "TAM",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:35",
-   "f": "MAW312",
-   "a": "Mustique Airways",
-   "o": "La Habana",
-   "c": "HAV",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:35",
-   "f": "Q4312",
-   "a": "Euroairlines",
-   "o": "La Habana",
-   "c": "HAV",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:35",
-   "f": "VB312",
-   "a": "Viva Aerobus",
-   "o": "La Habana",
-   "c": "HAV",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:35",
-   "f": "Q47612",
-   "a": "Euroairlines",
-   "o": "La Habana",
-   "c": "HAV",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:54",
-   "f": "AM505",
-   "a": "Aeroméxico",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:54",
-   "f": "AR7380",
-   "a": "Aerolíneas Argentinas",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:54",
-   "f": "DL8086",
-   "a": "Delta Air Lines",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
-   "h": "06:55",
-   "f": "VB2196",
-   "a": "Viva Aerobus",
-   "o": "Monterrey",
-   "c": "MTY",
-   "e": "Programado",
-   "d": "15 dic"
-  },
-  {
    "h": "07:00",
    "f": "AA316",
    "a": "American Airlines",
    "o": "Fort Worth",
    "c": "DFW",
-   "e": "Programado",
+   "e": "Estimado 07:17",
    "d": "15 dic"
   },
   {
@@ -415,7 +271,7 @@
    "a": "Iberia",
    "o": "Fort Worth",
    "c": "DFW",
-   "e": "Programado",
+   "e": "Estimado 07:17",
    "d": "15 dic"
   },
   {
@@ -424,16 +280,16 @@
    "a": "Copa Airlines",
    "o": "Ciudad de Panamá",
    "c": "PTY",
-   "e": "Programado",
+   "e": "Estimado 07:25",
    "d": "15 dic"
   },
   {
    "h": "07:25",
    "f": "VB2086",
-   "a": "Viva Aerobus",
+   "a": "Viva",
    "o": "Reynosa",
    "c": "REX",
-   "e": "Programado",
+   "e": "Estimado 07:31",
    "d": "15 dic"
   },
   {
@@ -442,7 +298,7 @@
    "a": "Avianca",
    "o": "Reynosa",
    "c": "REX",
-   "e": "Programado",
+   "e": "Estimado 07:31",
    "d": "15 dic"
   },
   {
@@ -460,7 +316,7 @@
    "a": "Air Canada Rouge",
    "o": "Toronto",
    "c": "YYZ",
-   "e": "Programado",
+   "e": "Cancelado",
    "d": "15 dic"
   },
   {
@@ -484,7 +340,7 @@
   {
    "h": "08:02",
    "f": "LA7573",
-   "a": "LATAM Airlines Chile",
+   "a": "LATAM Airlines",
    "o": "Ciudad de México",
    "c": "MEX",
    "e": "Programado",
@@ -520,10 +376,109 @@
   {
    "h": "08:15",
    "f": "KL5332",
-   "a": "KLM Royal Dutch Airlines",
+   "a": "KLM",
    "o": "Atlanta",
    "c": "ATL",
    "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "08:15",
+   "f": "VS4950",
+   "a": "Virgin Atlantic",
+   "o": "Atlanta",
+   "c": "ATL",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "08:20",
+   "f": "WN328",
+   "a": "Southwest Airlines",
+   "o": "Houston",
+   "c": "HOU",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "08:23",
+   "f": "UA1988",
+   "a": "United Airlines",
+   "o": "Nueva York",
+   "c": "EWR",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "08:39",
+   "f": "UA1059",
+   "a": "United Airlines",
+   "o": "Houston",
+   "c": "IAH",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "08:39",
+   "f": "NZ9929",
+   "a": "Air New Zealand",
+   "o": "Houston",
+   "c": "IAH",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "08:50",
+   "f": "F82811",
+   "a": "Flair Airlines",
+   "o": "Vancouver",
+   "c": "YVR",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "09:24",
+   "f": "AM515",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "09:24",
+   "f": "DL8016",
+   "a": "Delta Air Lines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "09:24",
+   "f": "LA7518",
+   "a": "LATAM Airlines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "09:30",
+   "f": "VB2152",
+   "a": "Viva",
+   "o": "Tampico",
+   "c": "TAM",
+   "e": "Programado",
+   "d": "15 dic"
+  },
+  {
+   "h": "10:15",
+   "f": "VB2164",
+   "a": "Viva",
+   "o": "Monterrey",
+   "c": "MTY",
+   "e": "Cancelado",
    "d": "15 dic"
   }
  ]
