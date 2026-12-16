@@ -1,6 +1,6 @@
 {
- "actualizado": 1797398193815,
- "fuente": "AirportCancun.com, Airportia.com y FlightStats.com",
+ "actualizado": 1797401785502,
+ "fuente": "AirportCancun.com, Airportia.com, Trip.com y FlightStats.com",
  "llegadas": [
   {
    "h": "20:55",
@@ -18,33 +18,6 @@
    "o": "Ciudad de México",
    "c": "NLU",
    "e": "Retrasado 03:20",
-   "d": "15 dic"
-  },
-  {
-   "h": "22:45",
-   "f": "AC1884",
-   "a": "Air Canada",
-   "o": "Montreal",
-   "c": "YUL",
-   "e": "Aterrizó 23:30",
-   "d": "15 dic"
-  },
-  {
-   "h": "22:45",
-   "f": "TS652",
-   "a": "Air Transat",
-   "o": "Quebec",
-   "c": "YQB",
-   "e": "Aterrizó 23:38",
-   "d": "15 dic"
-  },
-  {
-   "h": "23:30",
-   "f": "AC1814",
-   "a": "Air Canada",
-   "o": "Toronto",
-   "c": "YYZ",
-   "e": "Aterrizó 23:40",
    "d": "15 dic"
   },
   {
@@ -174,34 +147,160 @@
    "d": "16 dic"
   },
   {
-   "h": "15:00",
-   "f": "BY204",
-   "a": "TUI Airways",
-   "o": "Birmingham",
-   "c": "BHX",
+   "h": "09:08",
+   "f": "B6113",
+   "a": "JetBlue",
+   "o": "Orlando",
+   "c": "MCO",
    "e": "Programado",
    "d": "16 dic"
   },
   {
-   "h": "16:10",
-   "f": "4Y10",
-   "a": "Eurowings Discover",
-   "o": "Fráncfort",
-   "c": "FRA",
+   "h": "09:10",
+   "f": "VB1028",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "MEX",
    "e": "Programado",
    "d": "16 dic"
   },
   {
-   "h": "16:55",
-   "f": "DE2116",
-   "a": "Condor",
-   "o": "Fráncfort",
-   "c": "FRA",
+   "h": "09:20",
+   "f": "VB2281",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "NLU",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "09:20",
+   "f": "VB2015",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "TLC",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "09:22",
+   "f": "Y4100",
+   "a": "Volaris",
+   "o": "Ciudad de México",
+   "c": "",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "09:25",
+   "f": "VB2163",
+   "a": "Viva Aerobus",
+   "o": "Monterrey",
+   "c": "MTY",
+   "e": "Cancelado",
+   "d": "16 dic"
+  },
+  {
+   "h": "09:41",
+   "f": "Y41052",
+   "a": "Volaris",
+   "o": "Guadalajara",
+   "c": "GDL",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "09:45",
+   "f": "AM500",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "09:47",
+   "f": "Y43483",
+   "a": "Volaris",
+   "o": "Ciudad de México",
+   "c": "TLC",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "09:55",
+   "f": "VB2175",
+   "a": "Viva Aerobus",
+   "o": "Monterrey",
+   "c": "MTY",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "10:00",
+   "f": "CM293",
+   "a": "Copa Airlines",
+   "o": "Ciudad de Panamá",
+   "c": "PTY",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "10:05",
+   "f": "VB1016",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "10:10",
+   "f": "B6151",
+   "a": "JetBlue",
+   "o": "Nueva York",
+   "c": "",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "10:15",
+   "f": "AM504",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "10:18",
+   "f": "Y43589",
+   "a": "Volaris",
+   "o": "San Luis Potosí",
+   "c": "",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "10:20",
+   "f": "TS650",
+   "a": "Air Transat",
+   "o": "Quebec",
+   "c": "YQB",
    "e": "Programado",
    "d": "16 dic"
   }
  ],
  "salidas": [
+  {
+   "h": "21:40",
+   "f": "VB2288",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "NLU",
+   "e": "Salió 22:40",
+   "d": "15 dic"
+  },
   {
    "h": "22:00",
    "f": "VB1021",
@@ -209,15 +308,6 @@
    "o": "Ciudad de México",
    "c": "MEX",
    "e": "Retrasado 00:33",
-   "d": "15 dic"
-  },
-  {
-   "h": "22:05",
-   "f": "VB2140",
-   "a": "Viva Aerobus",
-   "o": "Guadalajara",
-   "c": "GDL",
-   "e": "Salió 22:35",
    "d": "15 dic"
   },
   {
