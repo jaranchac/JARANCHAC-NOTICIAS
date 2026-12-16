@@ -1,5 +1,95 @@
 [
  {
+  "r": "(licencia).*(manejar|conducir|estados unidos|eeuu|extranjer)|(manejar|conducir).*(mexico|cancun|licencia)",
+  "a": "🚗 Sí: una licencia de conducir de Estados Unidos vigente es válida en México; llévala siempre contigo. El seguro de tu país normalmente no basta: necesitas seguro de responsabilidad civil de una aseguradora mexicana (al rentar, pregúntalo). Evita manejar entre ciudades de noche.",
+  "t": "manejar en México",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "^(?=.*cancun)(?=.*(nueva york|new york|\\bnyc\\b|\\bjfk\\b))(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
+  "a": "✈️ Sí, hay vuelos sin escalas de Nueva York (JFK) a Cancún: American, Delta y JetBlue figuran en la ruta, con un vuelo de alrededor de 4 horas. Frecuencias y tarifas cambian, así que confirma con la aerolínea.",
+  "t": "vuelos desde Nueva York",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "^(?=.*cancun)(?=.*vancouver)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
+  "a": "✈️ Sí, hay vuelos directos de Vancouver (YVR) a Cancún: Air Canada, WestJet y Flair figuran en la ruta, con unas 6 horas de vuelo. Las frecuencias cambian por temporada, así que confirma con la aerolínea.",
+  "t": "vuelos desde Vancouver",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "(como (llego|llegar|ir|voy)|transporte|\\bado\\b|taxi).*aeropuerto (internacional )?de tulum",
+  "a": "🚌 Del aeropuerto de Tulum al pueblo: el autobús ADO tarda unos 50 minutos hasta la terminal del centro y tiene pocas salidas al día. En taxi o auto es más directo, pero pregunta la tarifa antes de subir. Para la zona hotelera se necesita otro traslado. Confirma horarios y precios en ADO.",
+  "t": "aeropuerto de Tulum",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "(horario|a que hora|abren|cierran).*\\bbancos?\\b|\\bbancos?\\b.*(horario|abren|cierran)",
+  "a": "🏦 En México la mayoría de las sucursales bancarias atiende de lunes a viernes de 9:00 a 16:00; algunas también abren sábado, y varía según banco y sucursal. Los cajeros suelen estar disponibles fuera de ese horario. Confirma en la app o sitio de tu banco, sobre todo en días festivos.",
+  "t": "horario de bancos",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "\\bvape(s|ar|o)?\\b|vapeador|vaporizador|cigarro electronico|cigarrillo electronico",
+  "a": "🚭 No lleves vapeador a México: su comercio está prohibido y la aduana puede retenerlo, incluidos líquidos y accesorios, con posibles sanciones. Confirma las reglas vigentes en Aduanas (ANAM) antes de viajar.",
+  "t": "vapeadores en México",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "(menor(es)?( de edad)?|\\bninos?\\b|\\bhijos?\\b).*(documentos?|pasaporte|permiso|requisitos?|formato).*(viajar|entrar|salir|mexico|cancun)|(documentos?|permiso|requisitos?).*(menor(es)?\\b|\\bhijos?\\b).*(viajar|entrar|salir|mexico|cancun)",
+  "a": "🧒 Menor extranjero que llega como turista: pasaporte vigente; Migración no pide permiso de los padres, pero con un tercero hoteles o servicios pueden exigir autorización notariada. Menores mexicanos o residentes que salgan sin sus padres necesitan formato SAM o permiso notarial. Confirma con el INM, tu consulado y la aerolínea.",
+  "t": "menores que viajan",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "(patinar|pista de hielo|villa navidena|luces (de navidad|navidenas)|adornos navidenos)",
+  "a": "⛸️ En Cancún, las Villas Navideñas del Malecón Tajamar tienen pista de patinaje, trenecito y luces, con entrada gratis, hasta el 6 de enero de 2027, de 16:00 a 23:00 (algunos juegos cobran). En la Zona Hotelera está Magia en Arena (km 5). Confirma horarios antes de ir.",
+  "t": "luces y pista en Cancún",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "\\bfitur\\b",
+  "a": "🌍 FITUR 2027, la feria internacional de turismo, es del 20 al 24 de enero de 2027 en IFEMA Madrid. Del 20 al 22 es para profesionales y el 23 y 24 abre al público. Confirma detalles en ifema.es/fitur.",
+  "t": "FITUR 2027",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "carnaval.*(cancun|cozumel)|(cancun|cozumel).*carnaval",
+  "a": "🎭 Carnaval 2027: en Cancún se anunció del 5 al 9 de febrero, con elección de reyes el 9 y 10 de enero en el Parque de las Palapas. En Cozumel se prevé del 6 al 10 de febrero. Confirma el programa oficial, porque puede cambiar.",
+  "t": "Carnaval 2027",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "(que (hacer|puedo hacer|hago|hay|ver)|actividades|eventos|planes?).*cancun.*\\benero\\b|\\benero\\b.*(que hacer|actividades|eventos).*cancun",
+  "a": "📅 En enero en Cancún: playa y paseos en temporada seca (con algún frente frío), Villas Navideñas en Tajamar y Rosca de Reyes hasta el 6, y elección de reyes del Carnaval el 9 y 10 en el Parque de las Palapas. Confirma fechas antes de ir.",
+  "t": "Cancún en enero",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "\\bbacalar\\b",
+  "a": "🛶 En Bacalar, al sur de Quintana Roo, cerca de Chetumal: nada o haz kayak en la Laguna de los Siete Colores, conoce el Cenote Azul y el Fuerte de San Felipe, y pasea por el pueblo. Cuida la laguna: usa solo operadores responsables y no pises los estromatolitos.",
+  "t": "qué hacer en Bacalar",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "(que (hacer|puedo hacer|hago|ver)|actividades|lugares).*cozumel",
+  "a": "🤿 En Cozumel: bucea o haz snorkel en arrecifes como Palancar, visita el Parque Punta Sur (faro y manglares), Chankanaab, la zona maya de San Gervasio y el malecón de San Miguel. Confirma horarios, precios y estado del mar antes de ir.",
+  "t": "qué hacer en Cozumel",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "(pelea|peleas|funcion|cartelera).*(box|boxeo)|(box|boxeo).*(este mes|pelea|cartelera|diciembre)",
+  "a": "🥊 Box en diciembre 2026: el 19 están programadas Devin Haney vs Liam Paro, Anthony Cacace vs Nick Ball y José \"Azulito\" Ramírez vs José López; el 24, Jake Paul vs Cédric Doumbé en Dubái. Confirma horarios y transmisión; mira la agenda deportiva del sitio.",
+  "t": "box de diciembre",
+  "v": "2026-12-16"
+ },
+ {
+  "r": "(receta|como (hacer|preparar|hago|preparo|se hace)).*bacalao|bacalao.*(receta|navideno|a la vizcaina)",
+  "a": "🐟 Bacalao navideño (8 porciones): desala 500 g de bacalao 24 h en frío, cambiando el agua varias veces; cuécelo y desmenúzalo. Sofríe cebolla y ajo en aceite de oliva, agrega 1.5 kg de jitomate molido y reduce. Añade bacalao, papitas, aceitunas, alcaparras y chiles güeros; cocina 20 min.",
+  "t": "receta de bacalao",
+  "v": "2026-12-16"
+ },
+ {
   "r": "^(?!.*(femenil|femenino|2027|2030|sub))(?=.*mundial)(?=.*(2026|ultimo))(?=.*(gano|campeon|final|quien))",
   "a": "🏆 España es campeona del Mundial 2026: venció 1-0 a Argentina en la final, tras tiempo extra, el 19 de julio de 2026 en el estadio de Nueva York/Nueva Jersey. Fue su segundo título mundial. El torneo se jugó en México, EE.UU. y Canadá.",
   "t": "Mundial 2026 campeón",
