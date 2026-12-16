@@ -1,16 +1,7 @@
 {
- "actualizado": 1797394603578,
- "fuente": "ESPN, CBS Sports, NBA.com, NHL.com, TUDN, Infobae, Sky Sports, Football Web Pages, DFB, MilanNews, La Razón, TV Azteca, Momento Deportivo RD, Scores24, USA Gametime, NFL.com, Mediotiempo, Juanfutbol, PremierLeague.com, FIFA, PGA Tour, Superluchas",
+ "actualizado": 1797420013779,
+ "fuente": "ESPN, CBS Sports, NBA.com, NHL.com, TUDN, Infobae, Sky Sports, Football Web Pages, DFB, MilanNews, La Razón, TV Azteca, Momento Deportivo RD, Scores24, USA Gametime, NFL.com, Mediotiempo, Juanfutbol, PremierLeague.com, FIFA, PGA Tour, Superluchas, 365Scores, VAVEL, Por Esto",
  "agenda": [
-  {
-   "f": "2026-12-15",
-   "h": "",
-   "dep": "Dardos",
-   "comp": "Mundial de Dardos PDC 2026/27",
-   "e": "Mundial de Dardos en curso",
-   "lugar": "Alexandra Palace, Londres",
-   "nota": "Del 11 de diciembre al 3 de enero; pausa navideña del 24 al 27 de diciembre"
-  },
   {
    "f": "2026-12-16",
    "h": "14:00",
@@ -59,6 +50,15 @@
   {
    "f": "2026-12-16",
    "h": "",
+   "dep": "Dardos",
+   "comp": "Mundial de Dardos PDC 2026/27",
+   "e": "Mundial de Dardos en curso",
+   "lugar": "Alexandra Palace, Londres",
+   "nota": "Del 11 de diciembre al 3 de enero; pausa navideña del 24 al 27 de diciembre"
+  },
+  {
+   "f": "2026-12-16",
+   "h": "",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
    "e": "Águilas de Mexicali vs Tomateros de Culiacán",
@@ -84,6 +84,24 @@
    "nota": "Segundo juego de la serie"
   },
   {
+   "f": "2026-12-16",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Algodoneros de Guasave vs Jaguares de Nayarit",
+   "lugar": "",
+   "nota": "Segundo juego de la serie"
+  },
+  {
+   "f": "2026-12-16",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Cañeros de Los Mochis vs Venados de Mazatlán",
+   "lugar": "",
+   "nota": "Segundo juego de la serie"
+  },
+  {
    "f": "2026-12-17",
    "h": "14:00",
    "dep": "Fútbol",
@@ -91,24 +109,6 @@
    "e": "Real Ávila vs Real Madrid",
    "lugar": "",
    "nota": "21:00 h de España"
-  },
-  {
-   "f": "2026-12-17",
-   "h": "14:00",
-   "dep": "Fútbol",
-   "comp": "Copa del Rey · Dieciseisavos",
-   "e": "Granada vs Athletic Club",
-   "lugar": "",
-   "nota": "21:00 h de España"
-  },
-  {
-   "f": "2026-12-17",
-   "h": "15:00",
-   "dep": "Fútbol",
-   "comp": "Copa de la Liga inglesa (Carabao Cup) · Cuartos de final",
-   "e": "Fleetwood Town vs Everton",
-   "lugar": "",
-   "nota": "Hora convertida desde Reino Unido"
   },
   {
    "f": "2026-12-17",
@@ -720,6 +720,44 @@
  "resultados": [
   {
    "f": "2026-12-15",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Spurs 117-113 Cavaliers",
+   "nota": "39 puntos de Victor Wembanyama"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Nuggets 120-111 Trail Blazers",
+   "nota": "30 puntos de Nikola Jokic"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Bruins 4-3 Panthers"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Hurricanes 8-2 Blue Jackets"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Capitals 3-1 Stars"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Kraken 8-2 Predators"
+  },
+  {
+   "f": "2026-12-15",
    "dep": "Fútbol",
    "comp": "Copa del Rey · Dieciseisavos",
    "e": "Europa 1-0 Málaga"
@@ -761,7 +799,8 @@
    "f": "2026-12-15",
    "dep": "Hockey",
    "comp": "NHL",
-   "e": "Rangers 3-2 Devils"
+   "e": "Rangers 3-2 Devils",
+   "nota": "Los Rangers cortaron la racha de 10 triunfos de los Devils"
   },
   {
    "f": "2026-12-15",
@@ -886,18 +925,6 @@
   },
   {
    "f": "2026-12-13",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Mayos de Navojoa 3-2 Venados de Mazatlán"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Cañeros de Los Mochis 15-5 Águilas de Mexicali"
-  },
-  {
-   "f": "2026-12-13",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 14",
    "e": "Colts 27-0 Eagles"
@@ -913,18 +940,6 @@
    "dep": "Futbol americano",
    "comp": "NFL · Semana 14",
    "e": "Buccaneers 33-32 Ravens"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 14",
-   "e": "Panthers 52-35 Saints"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 14",
-   "e": "Lions 31-24 Titans"
   },
   {
    "f": "2026-12-13",
@@ -948,12 +963,6 @@
   {
    "f": "2026-12-13",
    "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Crystal Palace 2-1 Manchester United"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Fútbol",
    "comp": "Serie A",
    "e": "Napoli 1-1 Milan"
   },
@@ -963,13 +972,6 @@
    "comp": "Mundial Sub-17 Catar 2026 · Final",
    "e": "Italia 3-1 España",
    "nota": "Italia, campeón por primera vez"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Fútbol",
-   "comp": "Liga de Croacia",
-   "e": "Osijek 2-1 Varaždin",
-   "nota": "Doblete del mexicano Armando León"
   }
  ]
 }
