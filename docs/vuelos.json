@@ -1,6 +1,6 @@
 {
- "actualizado": 1797412263553,
- "fuente": "Avionio.com (salidas); AirportCancun.com y Trip.com (llegadas)",
+ "actualizado": 1797415883261,
+ "fuente": "Avionio.com; AirportCancun.com y Trip.com (complemento)",
  "llegadas": [
   {
    "h": "00:32",
@@ -71,7 +71,7 @@
    "a": "Air Canada",
    "o": "Vancouver",
    "c": "YVR",
-   "e": "Programado",
+   "e": "Estimado",
    "d": "16 dic"
   },
   {
@@ -80,7 +80,7 @@
    "a": "United Airlines",
    "o": "San Francisco",
    "c": "SFO",
-   "e": "Programado",
+   "e": "Estimado",
    "d": "16 dic"
   },
   {
@@ -89,7 +89,7 @@
    "a": "Flair Airlines",
    "o": "Vancouver",
    "c": "YVR",
-   "e": "Programado",
+   "e": "Estimado",
    "d": "16 dic"
   },
   {
@@ -98,7 +98,7 @@
    "a": "United Airlines",
    "o": "Los Ángeles",
    "c": "LAX",
-   "e": "Programado",
+   "e": "Estimado",
    "d": "16 dic"
   },
   {
@@ -120,24 +120,6 @@
    "d": "16 dic"
   },
   {
-   "h": "09:20",
-   "f": "VB2015",
-   "a": "Viva Aerobus",
-   "o": "Toluca",
-   "c": "TLC",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "09:20",
-   "f": "VB2281",
-   "a": "Viva Aerobus",
-   "o": "Ciudad de México",
-   "c": "NLU",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
    "h": "09:22",
    "f": "Y4100",
    "a": "Volaris",
@@ -153,6 +135,24 @@
    "o": "Monterrey",
    "c": "MTY",
    "e": "Cancelado",
+   "d": "16 dic"
+  },
+  {
+   "h": "09:30",
+   "f": "VB2281",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "NLU",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "09:35",
+   "f": "VB2015",
+   "a": "Viva Aerobus",
+   "o": "Toluca",
+   "c": "TLC",
+   "e": "Programado",
    "d": "16 dic"
   },
   {
@@ -187,7 +187,7 @@
    "f": "VB2175",
    "a": "Viva Aerobus",
    "o": "Monterrey",
-   "c": "",
+   "c": "MTY",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -196,7 +196,16 @@
    "f": "CM293",
    "a": "Copa Airlines",
    "o": "Ciudad de Panamá",
-   "c": "",
+   "c": "PTY",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "10:00",
+   "f": "MAW313",
+   "a": "Mustique Airways",
+   "o": "La Habana",
+   "c": "HAV",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -205,7 +214,7 @@
    "f": "VB1016",
    "a": "Viva Aerobus",
    "o": "Ciudad de México",
-   "c": "",
+   "c": "MEX",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -223,7 +232,7 @@
    "f": "AM504",
    "a": "Aeroméxico",
    "o": "Ciudad de México",
-   "c": "",
+   "c": "MEX",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -232,7 +241,7 @@
    "f": "Y43589",
    "a": "Volaris",
    "o": "San Luis Potosí",
-   "c": "",
+   "c": "SLP",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -241,7 +250,7 @@
    "f": "TS650",
    "a": "Air Transat",
    "o": "Quebec",
-   "c": "",
+   "c": "YQB",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -250,7 +259,7 @@
    "f": "Q4313",
    "a": "Euroairlines",
    "o": "La Habana",
-   "c": "",
+   "c": "HAV",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -259,21 +268,57 @@
    "f": "VB313",
    "a": "Viva Aerobus",
    "o": "La Habana",
-   "c": "",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "10:28",
-   "f": "F9086",
-   "a": "Frontier Airlines",
-   "o": "San Luis (Misuri)",
-   "c": "",
+   "c": "HAV",
    "e": "Programado",
    "d": "16 dic"
   }
  ],
  "salidas": [
+  {
+   "h": "22:00",
+   "f": "VB1021",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Salió 01:13",
+   "d": "15 dic"
+  },
+  {
+   "h": "23:25",
+   "f": "VB1039",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Salió 23:35",
+   "d": "15 dic"
+  },
+  {
+   "h": "23:55",
+   "f": "TS653",
+   "a": "Air Transat",
+   "o": "Quebec",
+   "c": "YQB",
+   "e": "Retrasado 01:53",
+   "d": "15 dic"
+  },
+  {
+   "h": "01:10",
+   "f": "VB1025",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Cancelado",
+   "d": "16 dic"
+  },
+  {
+   "h": "01:25",
+   "f": "Y4111",
+   "a": "Volaris",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Salió 01:20",
+   "d": "16 dic"
+  },
   {
    "h": "06:00",
    "f": "VB2102",
@@ -293,15 +338,6 @@
    "d": "16 dic"
   },
   {
-   "h": "06:00",
-   "f": "Q47686",
-   "a": "Euroairlines",
-   "o": "Camagüey",
-   "c": "CMW",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
    "h": "06:04",
    "f": "AM501",
    "a": "Aeroméxico",
@@ -311,38 +347,11 @@
    "d": "16 dic"
   },
   {
-   "h": "06:04",
-   "f": "AR7378",
-   "a": "Aerolíneas Argentinas",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "06:04",
-   "f": "DL8067",
-   "a": "Delta Air Lines",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "06:04",
-   "f": "G33827",
-   "a": "GOL",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
    "h": "06:10",
-   "f": "MAW386",
-   "a": "Mustique Airways",
-   "o": "Camagüey",
-   "c": "CMW",
+   "f": "VB2272",
+   "a": "Viva Aerobus",
+   "o": "Ciudad de México",
+   "c": "NLU",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -365,36 +374,9 @@
    "d": "16 dic"
   },
   {
-   "h": "06:15",
-   "f": "IB7464",
-   "a": "Iberia",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
    "h": "06:35",
    "f": "VB312",
    "a": "Viva Aerobus",
-   "o": "La Habana",
-   "c": "HAV",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "06:35",
-   "f": "Q47612",
-   "a": "Euroairlines",
-   "o": "La Habana",
-   "c": "HAV",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "06:45",
-   "f": "MAW312",
-   "a": "Mustique Airways",
    "o": "La Habana",
    "c": "HAV",
    "e": "Programado",
@@ -413,24 +395,6 @@
    "h": "06:49",
    "f": "AM505",
    "a": "Aeroméxico",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "06:49",
-   "f": "AR7380",
-   "a": "Aerolíneas Argentinas",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "06:49",
-   "f": "DL8086",
-   "a": "Delta Air Lines",
    "o": "Ciudad de México",
    "c": "MEX",
    "e": "Programado",
@@ -491,11 +455,74 @@
    "d": "16 dic"
   },
   {
-   "h": "08:00",
-   "f": "RV1811",
-   "a": "Air Canada Rouge",
-   "o": "Toronto",
-   "c": "YYZ",
+   "h": "08:02",
+   "f": "AM509",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "08:15",
+   "f": "DL609",
+   "a": "Delta Air Lines",
+   "o": "Atlanta",
+   "c": "ATL",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "08:20",
+   "f": "WN328",
+   "a": "Southwest Airlines",
+   "o": "Houston",
+   "c": "HOU",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "08:23",
+   "f": "UA1988",
+   "a": "United Airlines",
+   "o": "Newark",
+   "c": "EWR",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "08:39",
+   "f": "UA1059",
+   "a": "United Airlines",
+   "o": "Houston",
+   "c": "IAH",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "08:45",
+   "f": "F82715",
+   "a": "Flair Airlines",
+   "o": "Edmonton",
+   "c": "YEG",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "08:50",
+   "f": "F82811",
+   "a": "Flair Airlines",
+   "o": "Vancouver",
+   "c": "YVR",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "09:24",
+   "f": "AM515",
+   "a": "Aeroméxico",
+   "o": "Ciudad de México",
+   "c": "MEX",
    "e": "Programado",
    "d": "16 dic"
   }
