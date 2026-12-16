@@ -1,52 +1,7 @@
 {
- "actualizado": 1797333327522,
- "fuente": "ESPN, NBA.com, NHL.com, TSN, Infobae, Heraldo de México, Juanfutbol, Steelers Depot, Momento Deportivo RD, NerdSports, VAVEL, RACER, ESPN, CBS Sports, NFL.com, TUDN, Claro Sports, El Desmarque, TV Azteca, Superluchas, Infobae, AP, The Canadian Press, FIFA, PGA Tour, Ministry of Sport, Mediotiempo, 24 Horas, PremierLeague.com, NHL.com, Fox Sports, Sports Illustrated, Livescore, Sky Sports, Football Web Pages, Crónica, Juanfutbol",
+ "actualizado": 1797394603578,
+ "fuente": "ESPN, CBS Sports, NBA.com, NHL.com, TUDN, Infobae, Sky Sports, Football Web Pages, DFB, MilanNews, La Razón, TV Azteca, Momento Deportivo RD, Scores24, USA Gametime, NFL.com, Mediotiempo, Juanfutbol, PremierLeague.com, FIFA, PGA Tour, Superluchas",
  "agenda": [
-  {
-   "f": "2026-12-15",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Tomateros de Culiacán vs Águilas de Mexicali",
-   "lugar": "",
-   "nota": "Inicio de serie, segunda vuelta"
-  },
-  {
-   "f": "2026-12-15",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Yaquis de Obregón vs Naranjeros de Hermosillo",
-   "lugar": "",
-   "nota": "Inicio de serie, segunda vuelta"
-  },
-  {
-   "f": "2026-12-15",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Cañeros de Los Mochis vs Venados de Mazatlán",
-   "lugar": "",
-   "nota": "Inicio de serie, segunda vuelta"
-  },
-  {
-   "f": "2026-12-15",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Mayos de Navojoa vs Charros de Jalisco",
-   "lugar": "",
-   "nota": "Inicio de serie, segunda vuelta"
-  },
-  {
-   "f": "2026-12-15",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Algodoneros de Guasave vs Jaguares de Nayarit",
-   "lugar": "",
-   "nota": "Inicio de serie, segunda vuelta"
-  },
   {
    "f": "2026-12-15",
    "h": "",
@@ -58,12 +13,102 @@
   },
   {
    "f": "2026-12-16",
+   "h": "14:00",
+   "dep": "Fútbol",
+   "comp": "Copa del Rey · Dieciseisavos",
+   "e": "Sant Andreu vs Valencia",
+   "lugar": "",
+   "nota": "Valencia de Javier Aguirre; 21:00 h de España"
+  },
+  {
+   "f": "2026-12-16",
+   "h": "14:00",
+   "dep": "Fútbol",
+   "comp": "Copa del Rey · Dieciseisavos",
+   "e": "Arosa vs Atlético de Madrid",
+   "lugar": "",
+   "nota": "21:00 h de España"
+  },
+  {
+   "f": "2026-12-16",
+   "h": "14:30",
+   "dep": "Fútbol",
+   "comp": "Copa de la Liga inglesa (Carabao Cup) · Cuartos de final",
+   "e": "Crystal Palace vs Sunderland",
+   "lugar": "",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-16",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "Copa de la Liga inglesa (Carabao Cup) · Cuartos de final",
+   "e": "Liverpool vs Bournemouth",
+   "lugar": "",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-16",
    "h": "19:30",
    "dep": "Futbol americano",
    "comp": "NCAA · TransPerfect San Juan Bowl",
    "e": "South Alabama vs Fresno State",
    "lugar": "Estadio Hiram Bithorn, San Juan, Puerto Rico",
    "tv": "CBS Sports Network"
+  },
+  {
+   "f": "2026-12-16",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Águilas de Mexicali vs Tomateros de Culiacán",
+   "lugar": "",
+   "nota": "Segundo juego de la serie"
+  },
+  {
+   "f": "2026-12-16",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Naranjeros de Hermosillo vs Yaquis de Obregón",
+   "lugar": "",
+   "nota": "Segundo juego de la serie"
+  },
+  {
+   "f": "2026-12-16",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Charros de Jalisco vs Mayos de Navojoa",
+   "lugar": "",
+   "nota": "Segundo juego de la serie"
+  },
+  {
+   "f": "2026-12-17",
+   "h": "14:00",
+   "dep": "Fútbol",
+   "comp": "Copa del Rey · Dieciseisavos",
+   "e": "Real Ávila vs Real Madrid",
+   "lugar": "",
+   "nota": "21:00 h de España"
+  },
+  {
+   "f": "2026-12-17",
+   "h": "14:00",
+   "dep": "Fútbol",
+   "comp": "Copa del Rey · Dieciseisavos",
+   "e": "Granada vs Athletic Club",
+   "lugar": "",
+   "nota": "21:00 h de España"
+  },
+  {
+   "f": "2026-12-17",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "Copa de la Liga inglesa (Carabao Cup) · Cuartos de final",
+   "e": "Fleetwood Town vs Everton",
+   "lugar": "",
+   "nota": "Hora convertida desde Reino Unido"
   },
   {
    "f": "2026-12-17",
@@ -94,30 +139,57 @@
   },
   {
    "f": "2026-12-18",
+   "h": "14:30",
+   "dep": "Fútbol",
+   "comp": "Bundesliga · Jornada 14",
+   "e": "Bayern Múnich vs Werder Bremen",
+   "lugar": "Múnich",
+   "nota": "20:30 h de Alemania"
+  },
+  {
+   "f": "2026-12-18",
+   "h": "14:45",
+   "dep": "Fútbol",
+   "comp": "Serie A · Jornada 16",
+   "e": "Lecce vs Inter",
+   "lugar": "Lecce",
+   "nota": "20:45 h de Italia"
+  },
+  {
+   "f": "2026-12-18",
+   "h": "19:00",
+   "dep": "Fútbol femenil",
+   "comp": "Liga MX Femenil · Final ida Apertura 2026",
+   "e": "Rayadas vs América",
+   "lugar": "Estadio BBVA, Monterrey",
+   "nota": "20:00 h del centro de México"
+  },
+  {
+   "f": "2026-12-18",
+   "h": "19:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Clippers de Los Ángeles vs Heat de Miami",
+   "lugar": "Miami",
+   "tv": "Prime Video"
+  },
+  {
+   "f": "2026-12-18",
+   "h": "19:30",
+   "dep": "Lucha libre",
+   "comp": "CMLL · Viernes Espectacular",
+   "e": "Reencuentro del Sky Team: Místico, Volador Jr. y Andrade El Ídolo en la lucha estelar",
+   "lugar": "Arena México, Ciudad de México",
+   "nota": "20:30 h del centro de México"
+  },
+  {
+   "f": "2026-12-18",
    "h": "20:00",
    "dep": "Futbol americano",
    "comp": "NCAA · College Football Playoff, primera ronda",
    "e": "(9) Indiana vs (8) BYU",
    "lugar": "LaVell Edwards Stadium, Provo, Utah",
    "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-18",
-   "h": "",
-   "dep": "Fútbol femenil",
-   "comp": "Liga MX Femenil · Final ida Apertura 2026",
-   "e": "Rayadas vs América",
-   "lugar": "Estadio BBVA, Monterrey",
-   "nota": "Fechas y horarios aún sin confirmación oficial: medios reportan la ida entre el 16 y el 18 de diciembre y la vuelta en el Estadio Banorte entre el 19 y el 23"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "07:30",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Brentford vs Newcastle",
-   "lugar": "Londres",
-   "nota": "Hora convertida desde Reino Unido"
   },
   {
    "f": "2026-12-19",
@@ -148,12 +220,39 @@
   },
   {
    "f": "2026-12-19",
+   "h": "12:00",
+   "dep": "Fútbol",
+   "comp": "Serie A · Jornada 16",
+   "e": "Milan vs Como",
+   "lugar": "San Siro, Milán",
+   "nota": "18:00 h de Italia"
+  },
+  {
+   "f": "2026-12-19",
    "h": "12:30",
    "dep": "Fútbol",
    "comp": "Premier League",
    "e": "Liverpool vs Tottenham",
    "lugar": "Anfield, Liverpool",
    "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "12:30",
+   "dep": "Fútbol",
+   "comp": "Bundesliga · Jornada 14",
+   "e": "RB Leipzig vs Borussia Dortmund",
+   "lugar": "Leipzig",
+   "nota": "18:30 h de Alemania"
+  },
+  {
+   "f": "2026-12-19",
+   "h": "14:45",
+   "dep": "Fútbol",
+   "comp": "Serie A · Jornada 16",
+   "e": "Roma vs Juventus",
+   "lugar": "Estadio Olímpico, Roma",
+   "nota": "20:45 h de Italia"
   },
   {
    "f": "2026-12-19",
@@ -236,6 +335,14 @@
    "lugar": "Belfast, Irlanda del Norte"
   },
   {
+   "f": "2026-12-19",
+   "h": "",
+   "dep": "MMA",
+   "comp": "PFL Lyon",
+   "e": "Taylor Lapilus vs Mitch McKee",
+   "lugar": "Lyon, Francia"
+  },
+  {
    "f": "2026-12-20",
    "h": "08:00",
    "dep": "Hockey",
@@ -270,6 +377,15 @@
    "e": "Bengals de Cincinnati vs Panthers de Carolina",
    "lugar": "Bank of America Stadium, Charlotte",
    "tv": "FOX"
+  },
+  {
+   "f": "2026-12-20",
+   "h": "14:45",
+   "dep": "Fútbol",
+   "comp": "Serie A · Jornada 16",
+   "e": "Atalanta vs Napoli",
+   "lugar": "Bérgamo",
+   "nota": "20:45 h de Italia"
   },
   {
    "f": "2026-12-20",
@@ -325,6 +441,15 @@
   },
   {
    "f": "2026-12-21",
+   "h": "19:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Knicks de Nueva York vs Cavaliers de Cleveland",
+   "lugar": "Cleveland",
+   "tv": "Peacock"
+  },
+  {
+   "f": "2026-12-21",
    "h": "20:15",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 15 (Monday Night Football)",
@@ -343,21 +468,30 @@
   },
   {
    "f": "2026-12-22",
-   "h": "13:30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Puerto Rico Bowl",
-   "e": "Delaware vs Miami (Ohio)",
-   "lugar": "Estadio Juan Ramón Loubriel, Bayamón, Puerto Rico",
-   "tv": "ESPN"
+   "h": "19:00",
+   "dep": "Fútbol femenil",
+   "comp": "Liga MX Femenil · Final vuelta Apertura 2026",
+   "e": "América vs Rayadas",
+   "lugar": "Estadio Banorte, Ciudad de México",
+   "nota": "20:00 h del centro de México"
   },
   {
    "f": "2026-12-22",
-   "h": "20:30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Independence Bowl",
-   "e": "Arizona State vs Washington",
-   "lugar": "Independence Stadium, Shreveport",
-   "tv": "ESPN"
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Pistons de Detroit vs Thunder de Oklahoma City",
+   "lugar": "Oklahoma City",
+   "tv": "NBC / Peacock"
+  },
+  {
+   "f": "2026-12-22",
+   "h": "22:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Mavericks de Dallas vs Warriors de Golden State",
+   "lugar": "San Francisco",
+   "tv": "NBC / Peacock"
   },
   {
    "f": "2026-12-24",
@@ -366,6 +500,15 @@
    "comp": "Dubái",
    "e": "Jake Paul vs Cédric Doumbé",
    "lugar": "Dubái, Emiratos Árabes Unidos"
+  },
+  {
+   "f": "2026-12-24",
+   "h": "",
+   "dep": "Box",
+   "comp": "Dubái",
+   "e": "Chantelle Cameron vs Mikaela Mayer",
+   "lugar": "Dubái, Emiratos Árabes Unidos",
+   "nota": "Misma velada de Jake Paul vs Cédric Doumbé"
   },
   {
    "f": "2026-12-25",
@@ -441,24 +584,6 @@
   },
   {
    "f": "2026-12-26",
-   "h": "07:30",
-   "dep": "Fútbol",
-   "comp": "Premier League · Boxing Day",
-   "e": "Aston Villa vs Leeds United",
-   "lugar": "Villa Park, Birmingham",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-26",
-   "h": "12:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Pinstripe Bowl",
-   "e": "Virginia vs Northwestern",
-   "lugar": "Yankee Stadium, Nueva York",
-   "tv": "ABC"
-  },
-  {
-   "f": "2026-12-26",
    "h": "12:30",
    "dep": "Fútbol",
    "comp": "Premier League · Boxing Day",
@@ -492,6 +617,15 @@
    "e": "Cierre de la temporada regular 2026-27",
    "lugar": "",
    "nota": "Avanzan a playoffs los 8 mejores por puntos de ambas vueltas"
+  },
+  {
+   "f": "2026-12-31",
+   "h": "",
+   "dep": "Hockey",
+   "comp": "NHL · Winter Classic 2027",
+   "e": "Avalanche de Colorado vs Mammoth de Utah",
+   "lugar": "Rice-Eccles Stadium, Salt Lake City",
+   "nota": "Al aire libre, en Nochevieja; hora por confirmar (tarde-noche)"
   },
   {
    "f": "2027-01-01",
@@ -585,6 +719,107 @@
  ],
  "resultados": [
   {
+   "f": "2026-12-15",
+   "dep": "Fútbol",
+   "comp": "Copa del Rey · Dieciseisavos",
+   "e": "Europa 1-0 Málaga"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Fútbol",
+   "comp": "Copa del Rey · Dieciseisavos",
+   "e": "Zamora 0-3 Betis"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Fútbol",
+   "comp": "Copa del Rey · Dieciseisavos",
+   "e": "Zaragoza 0-3 Barcelona"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Fútbol",
+   "comp": "Copa del Rey · Dieciseisavos",
+   "e": "Antequera 1-1 Villarreal",
+   "nota": "Antequera avanza 4-2 en penales"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Fútbol",
+   "comp": "Copa del Rey · Dieciseisavos",
+   "e": "Cartagena 1-1 Sevilla",
+   "nota": "Sevilla avanza 2-0 en penales"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Fútbol",
+   "comp": "Carabao Cup · Cuartos de final",
+   "e": "Manchester City 5-0 Bradford City",
+   "nota": "City a semifinales"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Rangers 3-2 Devils"
+  },
+  {
+   "f": "2026-12-15",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Penguins 6-2 Lightning"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Celtics 134-103 Wizards"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Lakers 111-103 Pelicans"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Magic 133-101 76ers"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Timberwolves 119-115 Jazz"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Canadiens 4-1 Oilers"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Sabres 4-3 Senators",
+   "nota": "Tiempo extra"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Mammoth 3-2 Avalanche",
+   "nota": "Tiempo extra"
+  },
+  {
+   "f": "2026-12-14",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Sharks 5-2 Canucks"
+  },
+  {
    "f": "2026-12-14",
    "dep": "Fútbol femenil",
    "comp": "Liga MX Femenil · Semifinal vuelta",
@@ -665,30 +900,6 @@
    "f": "2026-12-13",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 14",
-   "e": "Bills 40-37 Packers"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 14",
-   "e": "49ers 27-12 Rams"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 14",
-   "e": "Seahawks 38-10 Giants"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 14",
-   "e": "Chargers 41-18 Raiders"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 14",
    "e": "Colts 27-0 Eagles"
   },
   {
@@ -714,37 +925,6 @@
    "dep": "Futbol americano",
    "comp": "NFL · Semana 14",
    "e": "Lions 31-24 Titans"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Thunder 116-110 Raptors"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Spurs 111-106 Clippers",
-   "nota": "Tiempo extra"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Bulls 115-107 Rockets"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Ducks 4-3 Maple Leafs"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Hurricanes 4-1 Bruins"
   },
   {
    "f": "2026-12-13",
@@ -790,51 +970,6 @@
    "comp": "Liga de Croacia",
    "e": "Osijek 2-1 Varaždin",
    "nota": "Doblete del mexicano Armando León"
-  },
-  {
-   "f": "2026-12-12",
-   "dep": "MMA",
-   "comp": "UFC 335 · Las Vegas",
-   "e": "Brandon Moreno venció a Charles Johnson",
-   "nota": "Decisión unánime; en la estelar Diego Lopes noqueó a Charles Oliveira en 58 segundos"
-  },
-  {
-   "f": "2026-12-12",
-   "dep": "Fútbol femenil",
-   "comp": "Liga MX Femenil · Semifinal vuelta",
-   "e": "Rayadas 1-0 Chivas (global 2-1)",
-   "nota": "Rayadas a la final"
-  },
-  {
-   "f": "2026-12-12",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Algodoneros de Guasave 8-7 Naranjeros de Hermosillo"
-  },
-  {
-   "f": "2026-12-12",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Tomateros de Culiacán 7-3 Jaguares de Nayarit"
-  },
-  {
-   "f": "2026-12-12",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Águilas de Mexicali 8-5 Cañeros de Los Mochis"
-  },
-  {
-   "f": "2026-12-12",
-   "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 16",
-   "e": "Betis 1-1 Racing de Santander",
-   "nota": "Álvaro Fidalgo entró al minuto 79"
-  },
-  {
-   "f": "2026-12-12",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Army-Navy",
-   "e": "Army 27-24 Navy"
   }
  ]
 }
