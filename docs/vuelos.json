@@ -1,6 +1,6 @@
 {
- "actualizado": 1797405079245,
- "fuente": "AirportCancun.com",
+ "actualizado": 1797408741241,
+ "fuente": "Avionio.com (salidas) y AirportCancun.com (llegadas)",
  "llegadas": [
   {
    "h": "20:55",
@@ -212,56 +212,20 @@
  ],
  "salidas": [
   {
-   "h": "22:00",
-   "f": "VB1021",
-   "a": "Viva Aerobus",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Salió 01:13",
-   "d": "15 dic"
-  },
-  {
-   "h": "23:25",
-   "f": "VB1039",
-   "a": "Viva Aerobus",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Salió 23:35",
-   "d": "15 dic"
-  },
-  {
-   "h": "23:55",
-   "f": "TS653",
-   "a": "Air Transat",
-   "o": "Quebec",
-   "c": "YQB",
-   "e": "Retrasado 01:53",
-   "d": "15 dic"
-  },
-  {
-   "h": "01:10",
-   "f": "VB1025",
-   "a": "Viva Aerobus",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Cancelado",
-   "d": "16 dic"
-  },
-  {
-   "h": "01:25",
-   "f": "Y4111",
-   "a": "Volaris",
-   "o": "Ciudad de México",
-   "c": "MEX",
-   "e": "Salió 01:20",
-   "d": "16 dic"
-  },
-  {
    "h": "06:00",
    "f": "VB2102",
    "a": "Viva Aerobus",
    "o": "Veracruz",
    "c": "VER",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
+   "h": "06:00",
+   "f": "VB386",
+   "a": "Viva Aerobus",
+   "o": "Camagüey",
+   "c": "CMW",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -275,29 +239,11 @@
    "d": "16 dic"
   },
   {
-   "h": "06:05",
-   "f": "VB386",
-   "a": "Viva Aerobus",
+   "h": "06:10",
+   "f": "MAW386",
+   "a": "Mustique Airways",
    "o": "Camagüey",
    "c": "CMW",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "06:10",
-   "f": "Q4386",
-   "a": "Euroairlines",
-   "o": "Camagüey",
-   "c": "CMW",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "06:10",
-   "f": "VB2272",
-   "a": "Viva Aerobus",
-   "o": "Ciudad de México",
-   "c": "NLU",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -321,8 +267,8 @@
   },
   {
    "h": "06:45",
-   "f": "Q4312",
-   "a": "Euroairlines",
+   "f": "MAW312",
+   "a": "Mustique Airways",
    "o": "La Habana",
    "c": "HAV",
    "e": "Programado",
@@ -338,20 +284,20 @@
    "d": "16 dic"
   },
   {
+   "h": "06:55",
+   "f": "VB2196",
+   "a": "Viva Aerobus",
+   "o": "Monterrey",
+   "c": "MTY",
+   "e": "Programado",
+   "d": "16 dic"
+  },
+  {
    "h": "06:56",
    "f": "VB7314",
    "a": "Viva Aerobus",
    "o": "Ciudad de México",
    "c": "NLU",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "07:00",
-   "f": "VB2196",
-   "a": "Viva Aerobus",
-   "o": "Monterrey",
-   "c": "MTY",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -375,19 +321,19 @@
   },
   {
    "h": "08:00",
-   "f": "AC2129",
+   "f": "AC1811",
    "a": "Air Canada",
-   "o": "Vancouver",
-   "c": "YVR",
+   "o": "Toronto",
+   "c": "YYZ",
    "e": "Programado",
    "d": "16 dic"
   },
   {
    "h": "08:00",
-   "f": "AC1811",
+   "f": "AC2129",
    "a": "Air Canada",
-   "o": "Toronto",
-   "c": "YYZ",
+   "o": "Vancouver",
+   "c": "YVR",
    "e": "Programado",
    "d": "16 dic"
   },
@@ -406,60 +352,6 @@
    "a": "Delta Air Lines",
    "o": "Atlanta",
    "c": "ATL",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "08:20",
-   "f": "WN328",
-   "a": "Southwest Airlines",
-   "o": "Houston",
-   "c": "HOU",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "08:23",
-   "f": "UA1988",
-   "a": "United Airlines",
-   "o": "Newark",
-   "c": "EWR",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "08:39",
-   "f": "UA1059",
-   "a": "United Airlines",
-   "o": "Houston",
-   "c": "IAH",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "08:45",
-   "f": "F82715",
-   "a": "Flair Airlines",
-   "o": "Edmonton",
-   "c": "YEG",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "08:50",
-   "f": "F82811",
-   "a": "Flair Airlines",
-   "o": "Vancouver",
-   "c": "YVR",
-   "e": "Programado",
-   "d": "16 dic"
-  },
-  {
-   "h": "09:24",
-   "f": "AM515",
-   "a": "Aeroméxico",
-   "o": "Ciudad de México",
-   "c": "MEX",
    "e": "Programado",
    "d": "16 dic"
   }
