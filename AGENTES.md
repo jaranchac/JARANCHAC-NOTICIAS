@@ -35,3 +35,6 @@ Reglas: solo datos verificados en al menos una fuente confiable; nunca inventar 
 - Necesita dos secretos de GitHub (Settings, Secrets and variables, Actions): `ELEVENLABS_API_KEY` y `ELEVENLABS_VOICE_ID`. Nunca se escriben en el codigo ni en el chat.
 - Si faltan los secretos, no hace nada y el sitio usa la voz del navegador.
 - Los agentes de noticias NO deben tocar `docs/audio/`.
+
+## Paginas para compartir (Facebook y WhatsApp)
+`herramientas/generar_paginas.py` crea `docs/n/<id>.html` por noticia (imagen, titular y resumen en etiquetas Open Graph) para que Facebook y WhatsApp muestren vista previa. Lo ejecuta el workflow `paginas.yml` cada vez que cambia `docs/noticias.json`; los agentes de noticias NO deben tocar `docs/n/`. La pagina `docs/compartir.html` lista las notas con botones de WhatsApp, Facebook y copiar.
