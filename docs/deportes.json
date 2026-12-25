@@ -1,514 +1,24 @@
 {
- "actualizado": 1797420013779,
- "fuente": "ESPN, CBS Sports, NBA.com, NHL.com, TUDN, Infobae, Sky Sports, Football Web Pages, DFB, MilanNews, La Razón, TV Azteca, Momento Deportivo RD, Scores24, USA Gametime, NFL.com, Mediotiempo, Juanfutbol, PremierLeague.com, FIFA, PGA Tour, Superluchas, 365Scores, VAVEL, Por Esto",
+ "actualizado": 1798172559042,
+ "fuente": "NFL.com, FBSchedules, NCAA.com, NBA.com, MLB.com (LMP), Premier League vía Sports Illustrated, LaLiga vía BetBrothers, Juventus.com, Planoinformativo, La Jornada, Tiempo, The Score, Fox Sports, BoxingNews, Daily Faceoff, LiveScore, Tennis Tour Calendar, UFCalendar, El Imparcial",
  "agenda": [
   {
-   "f": "2026-12-16",
-   "h": "14:00",
-   "dep": "Fútbol",
-   "comp": "Copa del Rey · Dieciseisavos",
-   "e": "Sant Andreu vs Valencia",
-   "lugar": "",
-   "nota": "Valencia de Javier Aguirre; 21:00 h de España"
-  },
-  {
-   "f": "2026-12-16",
-   "h": "14:00",
-   "dep": "Fútbol",
-   "comp": "Copa del Rey · Dieciseisavos",
-   "e": "Arosa vs Atlético de Madrid",
-   "lugar": "",
-   "nota": "21:00 h de España"
-  },
-  {
-   "f": "2026-12-16",
-   "h": "14:30",
-   "dep": "Fútbol",
-   "comp": "Copa de la Liga inglesa (Carabao Cup) · Cuartos de final",
-   "e": "Crystal Palace vs Sunderland",
-   "lugar": "",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-16",
-   "h": "15:00",
-   "dep": "Fútbol",
-   "comp": "Copa de la Liga inglesa (Carabao Cup) · Cuartos de final",
-   "e": "Liverpool vs Bournemouth",
-   "lugar": "",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-16",
-   "h": "19:30",
+   "f": "2026-12-24",
+   "h": "19:00",
    "dep": "Futbol americano",
-   "comp": "NCAA · TransPerfect San Juan Bowl",
-   "e": "South Alabama vs Fresno State",
-   "lugar": "Estadio Hiram Bithorn, San Juan, Puerto Rico",
-   "tv": "CBS Sports Network"
-  },
-  {
-   "f": "2026-12-16",
-   "h": "",
-   "dep": "Dardos",
-   "comp": "Mundial de Dardos PDC 2026/27",
-   "e": "Mundial de Dardos en curso",
-   "lugar": "Alexandra Palace, Londres",
-   "nota": "Del 11 de diciembre al 3 de enero; pausa navideña del 24 al 27 de diciembre"
-  },
-  {
-   "f": "2026-12-16",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Águilas de Mexicali vs Tomateros de Culiacán",
-   "lugar": "",
-   "nota": "Segundo juego de la serie"
-  },
-  {
-   "f": "2026-12-16",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Naranjeros de Hermosillo vs Yaquis de Obregón",
-   "lugar": "",
-   "nota": "Segundo juego de la serie"
-  },
-  {
-   "f": "2026-12-16",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Charros de Jalisco vs Mayos de Navojoa",
-   "lugar": "",
-   "nota": "Segundo juego de la serie"
-  },
-  {
-   "f": "2026-12-16",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Algodoneros de Guasave vs Jaguares de Nayarit",
-   "lugar": "",
-   "nota": "Segundo juego de la serie"
-  },
-  {
-   "f": "2026-12-16",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Cañeros de Los Mochis vs Venados de Mazatlán",
-   "lugar": "",
-   "nota": "Segundo juego de la serie"
-  },
-  {
-   "f": "2026-12-17",
-   "h": "14:00",
-   "dep": "Fútbol",
-   "comp": "Copa del Rey · Dieciseisavos",
-   "e": "Real Ávila vs Real Madrid",
-   "lugar": "",
-   "nota": "21:00 h de España"
-  },
-  {
-   "f": "2026-12-17",
-   "h": "20:15",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 15",
-   "e": "49ers de San Francisco vs Chargers de Los Ángeles",
-   "lugar": "SoFi Stadium, Inglewood",
-   "tv": "Prime Video"
-  },
-  {
-   "f": "2026-12-18",
-   "h": "13:00",
-   "dep": "Hockey",
-   "comp": "NHL · Global Series Alemania",
-   "e": "Blackhawks de Chicago vs Senators de Ottawa",
-   "lugar": "PSD Bank Dome, Düsseldorf, Alemania",
-   "nota": "19:00 h de Alemania"
-  },
-  {
-   "f": "2026-12-18",
-   "h": "14:30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Gasparilla Bowl",
-   "e": "Cincinnati vs Alabama",
-   "lugar": "Raymond James Stadium, Tampa",
+   "comp": "NCAA · Hawai'i Bowl",
+   "e": "UNLV vs San Diego State",
+   "lugar": "Honolulu, Hawái",
    "tv": "ESPN"
   },
   {
-   "f": "2026-12-18",
-   "h": "14:30",
-   "dep": "Fútbol",
-   "comp": "Bundesliga · Jornada 14",
-   "e": "Bayern Múnich vs Werder Bremen",
-   "lugar": "Múnich",
-   "nota": "20:30 h de Alemania"
-  },
-  {
-   "f": "2026-12-18",
-   "h": "14:45",
-   "dep": "Fútbol",
-   "comp": "Serie A · Jornada 16",
-   "e": "Lecce vs Inter",
-   "lugar": "Lecce",
-   "nota": "20:45 h de Italia"
-  },
-  {
-   "f": "2026-12-18",
-   "h": "19:00",
-   "dep": "Fútbol femenil",
-   "comp": "Liga MX Femenil · Final ida Apertura 2026",
-   "e": "Rayadas vs América",
-   "lugar": "Estadio BBVA, Monterrey",
-   "nota": "20:00 h del centro de México"
-  },
-  {
-   "f": "2026-12-18",
-   "h": "19:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Clippers de Los Ángeles vs Heat de Miami",
-   "lugar": "Miami",
-   "tv": "Prime Video"
-  },
-  {
-   "f": "2026-12-18",
-   "h": "19:30",
-   "dep": "Lucha libre",
-   "comp": "CMLL · Viernes Espectacular",
-   "e": "Reencuentro del Sky Team: Místico, Volador Jr. y Andrade El Ídolo en la lucha estelar",
-   "lugar": "Arena México, Ciudad de México",
-   "nota": "20:30 h del centro de México"
-  },
-  {
-   "f": "2026-12-18",
-   "h": "20:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · College Football Playoff, primera ronda",
-   "e": "(9) Indiana vs (8) BYU",
-   "lugar": "LaVell Edwards Stadium, Provo, Utah",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "10:00",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Manchester City vs Hull City",
-   "lugar": "Mánchester",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "10:15",
-   "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 17",
-   "e": "Valencia vs Espanyol",
-   "lugar": "Mestalla, Valencia",
-   "nota": "Valencia dirigido por Javier Aguirre; 16:15 h de España"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "12:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · College Football Playoff, primera ronda",
-   "e": "(11) Iowa vs (6) Tennessee",
-   "lugar": "Neyland Stadium, Knoxville",
-   "tv": "TNT / HBO Max"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "12:00",
-   "dep": "Fútbol",
-   "comp": "Serie A · Jornada 16",
-   "e": "Milan vs Como",
-   "lugar": "San Siro, Milán",
-   "nota": "18:00 h de Italia"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "12:30",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Liverpool vs Tottenham",
-   "lugar": "Anfield, Liverpool",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "12:30",
-   "dep": "Fútbol",
-   "comp": "Bundesliga · Jornada 14",
-   "e": "RB Leipzig vs Borussia Dortmund",
-   "lugar": "Leipzig",
-   "nota": "18:30 h de Alemania"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "14:45",
-   "dep": "Fútbol",
-   "comp": "Serie A · Jornada 16",
-   "e": "Roma vs Juventus",
-   "lugar": "Estadio Olímpico, Roma",
-   "nota": "20:45 h de Italia"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "15:00",
-   "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 17",
-   "e": "Barcelona vs Real Sociedad",
-   "lugar": "Spotify Camp Nou, Barcelona",
-   "nota": "21:00 h de España"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "15:30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · College Football Playoff, primera ronda",
-   "e": "(12) Boise State vs (5) Texas",
-   "lugar": "Royal-Texas Memorial Stadium, Austin",
-   "tv": "ABC / ESPN"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "17:00",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 15",
-   "e": "Seahawks de Seattle vs Eagles de Filadelfia",
-   "lugar": "Lincoln Financial Field, Filadelfia",
-   "tv": "FOX"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "19:30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · College Football Playoff, primera ronda",
-   "e": "(10) Texas Tech vs (7) Miami",
-   "lugar": "Hard Rock Stadium, Miami Gardens",
-   "tv": "TNT / HBO Max"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "20:20",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 15",
-   "e": "Bears de Chicago vs Bills de Buffalo",
-   "lugar": "Highmark Stadium, Orchard Park"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "",
-   "dep": "Box",
-   "comp": "Box Azteca",
-   "e": "José \"Azulito\" Ramírez vs José López",
-   "lugar": "Durango, Dgo.",
-   "tv": "TV Azteca"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "",
-   "dep": "Lucha libre",
-   "comp": "Lucha Libre AAA",
-   "e": "El Grande Americano vs Dominik Mysterio (Megacampeonato AAA)",
-   "lugar": "Arena Guadalajara, Jalisco",
-   "nota": "También Fatal 4 Way por contendiente al Campeonato Crucero AAA"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "",
-   "dep": "Box",
-   "comp": "Peso welter · Unificación OMB/FIB",
-   "e": "Devin Haney vs Liam Paro",
-   "lugar": "Chase Center, San Francisco",
-   "tv": "DAZN",
-   "nota": "En la cartelera: Brian Norman Jr. vs Abel Ramos"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "",
-   "dep": "Box",
-   "comp": "Superpluma · Título AMB",
-   "e": "Anthony Cacace vs Nick Ball",
-   "lugar": "Belfast, Irlanda del Norte"
-  },
-  {
-   "f": "2026-12-19",
-   "h": "",
-   "dep": "MMA",
-   "comp": "PFL Lyon",
-   "e": "Taylor Lapilus vs Mitch McKee",
-   "lugar": "Lyon, Francia"
-  },
-  {
-   "f": "2026-12-20",
-   "h": "08:00",
-   "dep": "Hockey",
-   "comp": "NHL · Global Series Alemania",
-   "e": "Blackhawks de Chicago vs Senators de Ottawa",
-   "lugar": "PSD Bank Dome, Düsseldorf, Alemania",
-   "nota": "Segundo juego; 14:00 h de Alemania"
-  },
-  {
-   "f": "2026-12-20",
-   "h": "10:15",
-   "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 17",
-   "e": "Celta de Vigo vs Atlético de Madrid",
-   "lugar": "Balaídos, Vigo",
-   "nota": "16:15 h de España"
-  },
-  {
-   "f": "2026-12-20",
-   "h": "13:00",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 15",
-   "e": "Dolphins de Miami vs Packers de Green Bay",
-   "lugar": "Lambeau Field, Green Bay",
-   "tv": "FOX"
-  },
-  {
-   "f": "2026-12-20",
-   "h": "13:00",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 15",
-   "e": "Bengals de Cincinnati vs Panthers de Carolina",
-   "lugar": "Bank of America Stadium, Charlotte",
-   "tv": "FOX"
-  },
-  {
-   "f": "2026-12-20",
-   "h": "14:45",
-   "dep": "Fútbol",
-   "comp": "Serie A · Jornada 16",
-   "e": "Atalanta vs Napoli",
-   "lugar": "Bérgamo",
-   "nota": "20:45 h de Italia"
-  },
-  {
-   "f": "2026-12-20",
-   "h": "15:00",
-   "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 17",
-   "e": "Deportivo La Coruña vs Real Madrid",
-   "lugar": "Riazor, La Coruña",
-   "nota": "21:00 h de España"
-  },
-  {
-   "f": "2026-12-20",
-   "h": "16:25",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 15",
-   "e": "Cowboys de Dallas vs Rams de Los Ángeles",
-   "lugar": "SoFi Stadium, Inglewood"
-  },
-  {
-   "f": "2026-12-20",
-   "h": "16:25",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 15",
-   "e": "Broncos de Denver vs Raiders de Las Vegas",
-   "lugar": "Allegiant Stadium, Las Vegas"
-  },
-  {
-   "f": "2026-12-20",
-   "h": "20:20",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 15 (Sunday Night Football)",
-   "e": "Lions de Detroit vs Vikings de Minnesota",
-   "lugar": "U.S. Bank Stadium, Minneapolis",
-   "tv": "NBC"
-  },
-  {
-   "f": "2026-12-20",
-   "h": "",
-   "dep": "Golf",
-   "comp": "PGA Tour Champions · PNC Championship",
-   "e": "PNC Championship (torneo de padres e hijos)",
-   "lugar": "Ritz-Carlton Golf Club, Orlando, Florida",
-   "nota": "Semana del torneo: 14 al 20 de diciembre"
-  },
-  {
-   "f": "2026-12-21",
-   "h": "15:00",
-   "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 17",
-   "e": "Athletic Club vs Betis",
-   "lugar": "San Mamés, Bilbao",
-   "nota": "Betis de Álvaro Fidalgo; 21:00 h de España"
-  },
-  {
-   "f": "2026-12-21",
-   "h": "19:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Knicks de Nueva York vs Cavaliers de Cleveland",
-   "lugar": "Cleveland",
-   "tv": "Peacock"
-  },
-  {
-   "f": "2026-12-21",
+   "f": "2026-12-24",
    "h": "20:15",
    "dep": "Futbol americano",
-   "comp": "NFL · Semana 15 (Monday Night Football)",
-   "e": "Patriots de Nueva Inglaterra vs Chiefs de Kansas City",
-   "lugar": "Arrowhead Stadium, Kansas City",
-   "tv": "ABC"
-  },
-  {
-   "f": "2026-12-21",
-   "h": "",
-   "dep": "Fútbol",
-   "comp": "Concacaf Champions Cup 2027",
-   "e": "Sorteo del torneo",
-   "lugar": "",
-   "nota": "Nueve clubes mexicanos: América, Chivas, Cruz Azul, Toluca, Monterrey, Tigres, Pumas, Pachuca y León"
-  },
-  {
-   "f": "2026-12-22",
-   "h": "19:00",
-   "dep": "Fútbol femenil",
-   "comp": "Liga MX Femenil · Final vuelta Apertura 2026",
-   "e": "América vs Rayadas",
-   "lugar": "Estadio Banorte, Ciudad de México",
-   "nota": "20:00 h del centro de México"
-  },
-  {
-   "f": "2026-12-22",
-   "h": "20:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Pistons de Detroit vs Thunder de Oklahoma City",
-   "lugar": "Oklahoma City",
-   "tv": "NBC / Peacock"
-  },
-  {
-   "f": "2026-12-22",
-   "h": "22:30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Mavericks de Dallas vs Warriors de Golden State",
-   "lugar": "San Francisco",
-   "tv": "NBC / Peacock"
-  },
-  {
-   "f": "2026-12-24",
-   "h": "",
-   "dep": "Box",
-   "comp": "Dubái",
-   "e": "Jake Paul vs Cédric Doumbé",
-   "lugar": "Dubái, Emiratos Árabes Unidos"
-  },
-  {
-   "f": "2026-12-24",
-   "h": "",
-   "dep": "Box",
-   "comp": "Dubái",
-   "e": "Chantelle Cameron vs Mikaela Mayer",
-   "lugar": "Dubái, Emiratos Árabes Unidos",
-   "nota": "Misma velada de Jake Paul vs Cédric Doumbé"
+   "comp": "NFL · Semana 16 (Nochebuena)",
+   "e": "Texans de Houston vs Eagles de Filadelfia",
+   "lugar": "Filadelfia",
+   "tv": "Prime Video"
   },
   {
    "f": "2026-12-25",
@@ -516,16 +26,16 @@
    "dep": "Básquetbol",
    "comp": "NBA · Juegos de Navidad",
    "e": "Spurs de San Antonio vs Knicks de Nueva York",
-   "lugar": "Nueva York",
-   "tv": "ABC"
+   "lugar": "",
+   "tv": "ABC/ESPN"
   },
   {
    "f": "2026-12-25",
    "h": "13:00",
    "dep": "Futbol americano",
-   "comp": "NFL · Navidad",
+   "comp": "NFL · Semana 16 (Navidad)",
    "e": "Packers de Green Bay vs Bears de Chicago",
-   "lugar": "Soldier Field, Chicago",
+   "lugar": "Chicago",
    "tv": "Netflix"
   },
   {
@@ -534,16 +44,16 @@
    "dep": "Básquetbol",
    "comp": "NBA · Juegos de Navidad",
    "e": "Heat de Miami vs Celtics de Boston",
-   "lugar": "Boston",
-   "tv": "ABC"
+   "lugar": "",
+   "tv": "ABC/ESPN"
   },
   {
    "f": "2026-12-25",
    "h": "16:30",
    "dep": "Futbol americano",
-   "comp": "NFL · Navidad",
+   "comp": "NFL · Semana 16 (Navidad)",
    "e": "Bills de Buffalo vs Broncos de Denver",
-   "lugar": "Empower Field at Mile High, Denver",
+   "lugar": "Denver",
    "tv": "Netflix"
   },
   {
@@ -552,8 +62,26 @@
    "dep": "Básquetbol",
    "comp": "NBA · Juegos de Navidad",
    "e": "76ers de Filadelfia vs Lakers de Los Ángeles",
-   "lugar": "Los Ángeles",
-   "tv": "ABC"
+   "lugar": "",
+   "tv": "ABC/ESPN"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "19:00",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Algodoneros de Guasave vs Venados de Mazatlán",
+   "lugar": "",
+   "nota": "Hora del Este según MLB.com (igual a Cancún)"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "19:00",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Yaquis de Obregón vs Águilas de Mexicali",
+   "lugar": "",
+   "nota": "Hora del Este según MLB.com (igual a Cancún)"
   },
   {
    "f": "2026-12-25",
@@ -561,17 +89,44 @@
    "dep": "Básquetbol",
    "comp": "NBA · Juegos de Navidad",
    "e": "Thunder de Oklahoma City vs Timberwolves de Minnesota",
-   "lugar": "Minneapolis",
-   "tv": "ABC"
+   "lugar": "",
+   "tv": "ABC/ESPN"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "20:00",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Tomateros de Culiacán vs Cañeros de Los Mochis",
+   "lugar": "",
+   "nota": "Hora del Este según MLB.com (igual a Cancún)"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "20:00",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Charros de Jalisco vs Jaguares de Nayarit",
+   "lugar": "",
+   "nota": "Hora del Este según MLB.com (igual a Cancún)"
   },
   {
    "f": "2026-12-25",
    "h": "20:15",
    "dep": "Futbol americano",
-   "comp": "NFL · Navidad",
+   "comp": "NFL · Semana 16 (Navidad)",
    "e": "Rams de Los Ángeles vs Seahawks de Seattle",
-   "lugar": "Lumen Field, Seattle",
+   "lugar": "Seattle",
    "tv": "FOX"
+  },
+  {
+   "f": "2026-12-25",
+   "h": "21:00",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Naranjeros de Hermosillo vs Mayos de Navojoa",
+   "lugar": "",
+   "nota": "Hora del Este según MLB.com (igual a Cancún)"
   },
   {
    "f": "2026-12-25",
@@ -579,7 +134,34 @@
    "dep": "Básquetbol",
    "comp": "NBA · Juegos de Navidad",
    "e": "Nuggets de Denver vs Warriors de Golden State",
-   "lugar": "San Francisco",
+   "lugar": "",
+   "tv": "ABC/ESPN"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "07:30",
+   "dep": "Fútbol",
+   "comp": "Premier League · Boxing Day",
+   "e": "Aston Villa vs Leeds United",
+   "lugar": "Birmingham",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "10:00",
+   "dep": "Fútbol",
+   "comp": "Premier League · Boxing Day",
+   "e": "Tottenham vs Bournemouth",
+   "lugar": "Londres",
+   "nota": "Hora convertida desde Reino Unido; mismo horario: Everton-Sunderland, Fulham-Brighton, Ipswich-Brentford"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "12:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Pinstripe Bowl",
+   "e": "Virginia vs Northwestern",
+   "lugar": "Nueva York",
    "tv": "ABC"
   },
   {
@@ -588,7 +170,7 @@
    "dep": "Fútbol",
    "comp": "Premier League · Boxing Day",
    "e": "Hull City vs Liverpool",
-   "lugar": "MKM Stadium, Hull",
+   "lugar": "Hull",
    "nota": "Hora convertida desde Reino Unido"
   },
   {
@@ -597,17 +179,204 @@
    "dep": "Fútbol",
    "comp": "Premier League · Boxing Day",
    "e": "Newcastle vs Manchester City",
-   "lugar": "St James' Park, Newcastle",
+   "lugar": "Newcastle",
    "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "15:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Duke's Mayo Bowl",
+   "e": "North Carolina vs Illinois",
+   "lugar": "Charlotte",
+   "tv": "ABC"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "16:30",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Bengals de Cincinnati vs Colts de Indianápolis",
+   "lugar": "Indianápolis",
+   "tv": "NFL Network"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "18:00",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Lightning de Tampa Bay vs Panthers de Florida",
+   "lugar": ""
+  },
+  {
+   "f": "2026-12-26",
+   "h": "19:00",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Maple Leafs de Toronto vs Canadiens de Montreal",
+   "lugar": "",
+   "nota": "Otros 9 juegos en la jornada"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "20:00",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Commanders de Washington vs Vikings de Minnesota",
+   "lugar": "Minneapolis",
+   "tv": "NFL Network"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Serie de fin de semana: Guasave-Mazatlán, Hermosillo-Navojoa, Culiacán-Los Mochis, Jalisco-Nayarit, Obregón-Mexicali",
+   "lugar": ""
+  },
+  {
+   "f": "2026-12-27",
+   "h": "09:00",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Coventry City vs Chelsea",
+   "lugar": "Coventry",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-27",
+   "h": "11:30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Manchester United vs Nottingham Forest",
+   "lugar": "Mánchester",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-27",
+   "h": "13:00",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Patriots de Nueva Inglaterra vs Jets de Nueva York",
+   "lugar": "East Rutherford",
+   "tv": "CBS"
   },
   {
    "f": "2026-12-27",
    "h": "14:00",
    "dep": "Fútbol",
-   "comp": "Premier League · Boxing Day",
+   "comp": "Premier League",
    "e": "Crystal Palace vs Arsenal",
-   "lugar": "Selhurst Park, Londres",
+   "lugar": "Londres",
    "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-27",
+   "h": "16:25",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "49ers de San Francisco vs Chiefs de Kansas City",
+   "lugar": "Kansas City",
+   "tv": "CBS"
+  },
+  {
+   "f": "2026-12-27",
+   "h": "20:20",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16 (Sunday Night Football)",
+   "e": "Jaguars de Jacksonville vs Cowboys de Dallas",
+   "lugar": "Arlington",
+   "tv": "NBC/Peacock"
+  },
+  {
+   "f": "2026-12-27",
+   "h": "",
+   "dep": "Dardos",
+   "comp": "Mundial de Dardos PDC 2026/27",
+   "e": "Se reanuda el Mundial tras la pausa navideña",
+   "lugar": "Alexandra Palace, Londres",
+   "nota": "Final el 3 de enero"
+  },
+  {
+   "f": "2026-12-28",
+   "h": "14:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Military Bowl",
+   "e": "Virginia Tech vs Army",
+   "lugar": "Annapolis",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-28",
+   "h": "17:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Holiday Bowl",
+   "e": "Duke vs (16) Arizona",
+   "lugar": "San Diego",
+   "tv": "CW"
+  },
+  {
+   "f": "2026-12-28",
+   "h": "20:15",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16 (Monday Night Football)",
+   "e": "Giants de Nueva York vs Lions de Detroit",
+   "lugar": "Detroit",
+   "tv": "ESPN/ABC"
+  },
+  {
+   "f": "2026-12-28",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Mexicali vs Jalisco, Navojoa vs Culiacán, Mazatlán vs Obregón, Los Mochis vs Guasave, Nayarit vs Hermosillo",
+   "lugar": "",
+   "nota": "Última semana de la temporada regular"
+  },
+  {
+   "f": "2026-12-29",
+   "h": "15:15",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Everton vs Manchester City",
+   "lugar": "Liverpool",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-29",
+   "h": "21:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Alamo Bowl",
+   "e": "(18) Houston vs (17) Oregon",
+   "lugar": "San Antonio",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-30",
+   "h": "14:30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Fulham vs Arsenal",
+   "lugar": "Londres",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-30",
+   "h": "15:15",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Aston Villa vs Liverpool",
+   "lugar": "Birmingham",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-30",
+   "h": "19:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · College Football Playoff, cuartos de final (Fiesta Bowl)",
+   "e": "(2) Utah vs (7) Miami",
+   "lugar": "Glendale, Arizona",
+   "tv": "TNT/truTV/HBO Max"
   },
   {
    "f": "2026-12-30",
@@ -616,7 +385,16 @@
    "comp": "Liga Mexicana del Pacífico",
    "e": "Cierre de la temporada regular 2026-27",
    "lugar": "",
-   "nota": "Avanzan a playoffs los 8 mejores por puntos de ambas vueltas"
+   "nota": "Playoffs al mejor de 7 juegos; calendario por confirmar"
+  },
+  {
+   "f": "2026-12-31",
+   "h": "20:15",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 17",
+   "e": "Ravens de Baltimore vs Bengals de Cincinnati",
+   "lugar": "Cincinnati",
+   "tv": "Prime Video"
   },
   {
    "f": "2026-12-31",
@@ -624,17 +402,158 @@
    "dep": "Hockey",
    "comp": "NHL · Winter Classic 2027",
    "e": "Avalanche de Colorado vs Mammoth de Utah",
-   "lugar": "Rice-Eccles Stadium, Salt Lake City",
-   "nota": "Al aire libre, en Nochevieja; hora por confirmar (tarde-noche)"
+   "lugar": "",
+   "nota": "Al aire libre, en Nochevieja; hora por confirmar"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "12:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · CFP cuartos de final (Cotton Bowl)",
+   "e": "(3) Notre Dame vs (11) Iowa",
+   "lugar": "Arlington, Texas"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Leeds United vs Everton",
+   "lugar": "Leeds",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "16:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · CFP cuartos de final (Peach Bowl)",
+   "e": "(1) Georgia vs (8) BYU",
+   "lugar": "Atlanta"
   },
   {
    "f": "2027-01-01",
    "h": "20:00",
    "dep": "Futbol americano",
-   "comp": "NCAA · College Football Playoff, cuartos de final (Rose Bowl)",
-   "e": "(4) Wake Forest vs ganador de primera ronda",
-   "lugar": "Rose Bowl, Pasadena, California",
-   "tv": "ESPN"
+   "comp": "NCAA · CFP cuartos de final (Rose Bowl)",
+   "e": "(4) Wake Forest vs (5) Texas",
+   "lugar": "Pasadena"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "",
+   "dep": "Tenis",
+   "comp": "United Cup 2027",
+   "e": "Arranca la United Cup (equipos mixtos ATP/WTA)",
+   "lugar": "Perth y Sídney, Australia",
+   "nota": "Del 1 al 10 de enero"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "07:00",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 18",
+   "e": "Rayo Vallecano vs Atlético de Madrid",
+   "lugar": "Madrid",
+   "nota": "Hora convertida desde España"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "09:15",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 18",
+   "e": "Levante vs Valencia",
+   "lugar": "Valencia",
+   "nota": "Valencia de Javier Aguirre; Hora convertida desde España"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "10:00",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Liverpool vs Coventry City",
+   "lugar": "Liverpool",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "14:00",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 18",
+   "e": "Espanyol vs Barcelona",
+   "lugar": "Barcelona",
+   "nota": "Hora convertida desde España"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "16:30",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 17",
+   "e": "Commanders de Washington vs Jaguars de Jacksonville",
+   "lugar": "Jacksonville",
+   "tv": "NBC/Peacock"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "20:00",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 17",
+   "e": "Chiefs de Kansas City vs Chargers de Los Ángeles",
+   "lugar": "Inglewood",
+   "tv": "Peacock"
+  },
+  {
+   "f": "2027-01-03",
+   "h": "09:15",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 18",
+   "e": "Real Madrid vs Getafe",
+   "lugar": "Madrid",
+   "nota": "Hora convertida desde España"
+  },
+  {
+   "f": "2027-01-03",
+   "h": "11:30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Manchester City vs Tottenham",
+   "lugar": "Mánchester",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2027-01-03",
+   "h": "13:45",
+   "dep": "Fútbol",
+   "comp": "Serie A · Jornada 17",
+   "e": "Bologna vs Juventus",
+   "lugar": "Bolonia",
+   "nota": "20:45 h de Italia"
+  },
+  {
+   "f": "2027-01-03",
+   "h": "16:25",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 17",
+   "e": "Eagles de Filadelfia vs 49ers de San Francisco",
+   "lugar": "Santa Clara",
+   "tv": "FOX"
+  },
+  {
+   "f": "2027-01-03",
+   "h": "16:25",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 17",
+   "e": "Lions de Detroit vs Bears de Chicago",
+   "lugar": "Chicago",
+   "tv": "FOX"
+  },
+  {
+   "f": "2027-01-03",
+   "h": "20:20",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 17 (Sunday Night Football)",
+   "e": "Broncos de Denver vs Patriots de Nueva Inglaterra",
+   "lugar": "Foxborough",
+   "tv": "NBC/Peacock"
   },
   {
    "f": "2027-01-03",
@@ -646,13 +565,85 @@
    "nota": "Primera final en domingo en el Great Hall"
   },
   {
+   "f": "2027-01-03",
+   "h": "",
+   "dep": "Tenis",
+   "comp": "ATP 250 / WTA 500 Brisbane",
+   "e": "Arranca el Brisbane International",
+   "lugar": "Brisbane, Australia",
+   "nota": "Del 3 al 10 de enero"
+  },
+  {
+   "f": "2027-01-04",
+   "h": "14:00",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 18",
+   "e": "Betis vs Alavés",
+   "lugar": "Sevilla",
+   "nota": "Hora convertida desde España"
+  },
+  {
+   "f": "2027-01-04",
+   "h": "20:15",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 17 (Monday Night Football)",
+   "e": "Texans de Houston vs Packers de Green Bay",
+   "lugar": "Green Bay",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2027-01-04",
+   "h": "",
+   "dep": "Tenis",
+   "comp": "ATP 250 Hong Kong / WTA 250 Auckland",
+   "e": "Arrancan el Abierto de Hong Kong y el ASB Classic femenil",
+   "lugar": "Hong Kong / Auckland",
+   "nota": "Del 4 al 10 de enero"
+  },
+  {
+   "f": "2027-01-05",
+   "h": "14:30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Sunderland vs Liverpool",
+   "lugar": "Sunderland",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2027-01-06",
+   "h": "05:30",
+   "dep": "Fútbol",
+   "comp": "Serie A · Jornada 18",
+   "e": "Juventus vs Torino",
+   "lugar": "Turín",
+   "nota": "12:30 h de Italia"
+  },
+  {
+   "f": "2027-01-06",
+   "h": "15:15",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Leeds United vs Manchester City",
+   "lugar": "Leeds",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2027-01-07",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Manchester United vs Newcastle",
+   "lugar": "Mánchester",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
    "f": "2027-01-08",
    "h": "",
    "dep": "Fútbol",
-   "comp": "Liga MX · Clausura 2027",
-   "e": "Arranca el Clausura 2027",
+   "comp": "Liga MX · Clausura 2027, Jornada 1",
+   "e": "Arranca el Clausura 2027: Atlante vs Querétaro, Atlas vs León y FC Juárez vs Cruz Azul",
    "lugar": "",
-   "nota": "Termina el 30 de mayo; sin jornadas dobles"
+   "nota": "América vs Necaxa y Tijuana vs Chivas el sábado 9"
   },
   {
    "f": "2027-01-09",
@@ -660,8 +651,16 @@
    "dep": "Rally",
    "comp": "Rally Dakar 2027",
    "e": "Arranca el Dakar con el prólogo",
-   "lugar": "Estadio Algarve, Loulé-Faro, Portugal",
+   "lugar": "",
    "nota": "Termina el 23 de enero en Marrakech, Marruecos"
+  },
+  {
+   "f": "2027-01-16",
+   "h": "",
+   "dep": "MMA",
+   "comp": "UFC Dallas",
+   "e": "Yair Rodríguez vs Steve Garcia",
+   "lugar": "American Airlines Center, Dallas"
   },
   {
    "f": "2027-01-17",
@@ -669,8 +668,8 @@
    "dep": "Tenis",
    "comp": "Abierto de Australia 2027",
    "e": "Arranca el cuadro principal",
-   "lugar": "Melbourne Park, Melbourne",
-   "nota": "Del 17 al 31 de enero; finales 30 y 31"
+   "lugar": "Melbourne",
+   "nota": "Del 17 al 31 de enero"
   },
   {
    "f": "2027-01-31",
@@ -678,7 +677,7 @@
    "dep": "Fútbol",
    "comp": "Amistoso internacional",
    "e": "México vs Guatemala",
-   "lugar": "Q2 Stadium, Austin, Texas",
+   "lugar": "",
    "nota": "Primer partido del Tri en 2027"
   },
   {
@@ -687,8 +686,8 @@
    "dep": "Béisbol",
    "comp": "Serie del Caribe Hermosillo 2027",
    "e": "Inicia la Serie del Caribe",
-   "lugar": "Estadio Fernando Valenzuela, Hermosillo",
-   "nota": "Del 1 al 7 de febrero; final el 7"
+   "lugar": "Hermosillo, Sonora",
+   "nota": "Del 1 al 7 de febrero"
   },
   {
    "f": "2027-02-14",
@@ -696,7 +695,7 @@
    "dep": "Futbol americano",
    "comp": "NFL · Super Bowl LXI",
    "e": "Super Bowl LXI",
-   "lugar": "SoFi Stadium, Inglewood, California"
+   "lugar": ""
   },
   {
    "f": "2027-03-14",
@@ -704,274 +703,182 @@
    "dep": "Fórmula 1",
    "comp": "Temporada 2027",
    "e": "Gran Premio de Bahréin",
-   "lugar": "Bahréin",
-   "nota": "Primera carrera de 2027 (12 al 14 de marzo)"
-  },
-  {
-   "f": "2027-06-28",
-   "h": "18:00",
-   "dep": "Fútbol femenil",
-   "comp": "Mundial Femenil Brasil 2027 · Grupo G",
-   "e": "Japón vs México",
-   "lugar": "Brasil (sede por confirmar: Belo Horizonte o Fortaleza)",
-   "nota": "17:00 h del centro de México"
+   "lugar": "Sakhir",
+   "nota": "Primera carrera de 2027"
   }
  ],
  "resultados": [
   {
-   "f": "2026-12-15",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Spurs 117-113 Cavaliers",
-   "nota": "39 puntos de Victor Wembanyama"
+   "f": "2026-12-24",
+   "dep": "Box",
+   "comp": "Peso crucero · Dubái",
+   "e": "Cédric Doumbé venció a Jake Paul por TKO en el 6.º asalto",
+   "nota": "Coca-Cola Arena, Dubái"
   },
   {
-   "f": "2026-12-15",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Nuggets 120-111 Trail Blazers",
-   "nota": "30 puntos de Nikola Jokic"
+   "f": "2026-12-23",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Charros 7-6 Venados"
   },
   {
-   "f": "2026-12-15",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Bruins 4-3 Panthers"
+   "f": "2026-12-23",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Tomateros 7-1 Jaguares"
   },
   {
-   "f": "2026-12-15",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Hurricanes 8-2 Blue Jackets"
+   "f": "2026-12-23",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Yaquis 5-1 Cañeros"
   },
   {
-   "f": "2026-12-15",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Capitals 3-1 Stars"
+   "f": "2026-12-23",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Naranjeros 5-1 Águilas"
   },
   {
-   "f": "2026-12-15",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Kraken 8-2 Predators"
+   "f": "2026-12-23",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Algodoneros 4-3 Mayos"
   },
   {
-   "f": "2026-12-15",
-   "dep": "Fútbol",
-   "comp": "Copa del Rey · Dieciseisavos",
-   "e": "Europa 1-0 Málaga"
+   "f": "2026-12-23",
+   "dep": "Futbol americano",
+   "comp": "NCAA · New Orleans Bowl",
+   "e": "Louisiana 31-25 Jacksonville State"
   },
   {
-   "f": "2026-12-15",
-   "dep": "Fútbol",
-   "comp": "Copa del Rey · Dieciseisavos",
-   "e": "Zamora 0-3 Betis"
+   "f": "2026-12-23",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Armed Forces Bowl",
+   "e": "Air Force 31-7 UTSA"
   },
   {
-   "f": "2026-12-15",
-   "dep": "Fútbol",
-   "comp": "Copa del Rey · Dieciseisavos",
-   "e": "Zaragoza 0-3 Barcelona"
+   "f": "2026-12-23",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Poinsettia Bowl",
+   "e": "Stanford 50-35 Oregon State"
   },
   {
-   "f": "2026-12-15",
-   "dep": "Fútbol",
-   "comp": "Copa del Rey · Dieciseisavos",
-   "e": "Antequera 1-1 Villarreal",
-   "nota": "Antequera avanza 4-2 en penales"
+   "f": "2026-12-23",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Frisco Bowl",
+   "e": "New Mexico 34-20 Liberty"
   },
   {
-   "f": "2026-12-15",
-   "dep": "Fútbol",
-   "comp": "Copa del Rey · Dieciseisavos",
-   "e": "Cartagena 1-1 Sevilla",
-   "nota": "Sevilla avanza 2-0 en penales"
-  },
-  {
-   "f": "2026-12-15",
-   "dep": "Fútbol",
-   "comp": "Carabao Cup · Cuartos de final",
-   "e": "Manchester City 5-0 Bradford City",
-   "nota": "City a semifinales"
-  },
-  {
-   "f": "2026-12-15",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Rangers 3-2 Devils",
-   "nota": "Los Rangers cortaron la racha de 10 triunfos de los Devils"
-  },
-  {
-   "f": "2026-12-15",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Penguins 6-2 Lightning"
-  },
-  {
-   "f": "2026-12-14",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Celtics 134-103 Wizards"
-  },
-  {
-   "f": "2026-12-14",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Lakers 111-103 Pelicans"
-  },
-  {
-   "f": "2026-12-14",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Magic 133-101 76ers"
-  },
-  {
-   "f": "2026-12-14",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Timberwolves 119-115 Jazz"
-  },
-  {
-   "f": "2026-12-14",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Canadiens 4-1 Oilers"
-  },
-  {
-   "f": "2026-12-14",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Sabres 4-3 Senators",
-   "nota": "Tiempo extra"
-  },
-  {
-   "f": "2026-12-14",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Mammoth 3-2 Avalanche",
-   "nota": "Tiempo extra"
-  },
-  {
-   "f": "2026-12-14",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Sharks 5-2 Canucks"
-  },
-  {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "dep": "Fútbol femenil",
-   "comp": "Liga MX Femenil · Semifinal vuelta",
-   "e": "América 4-0 Pumas (global 6-2)",
-   "nota": "América enfrentará a Rayadas en la final"
+   "comp": "Liga MX Femenil · Final vuelta Apertura 2026",
+   "e": "América 3-3 Rayadas",
+   "nota": "América, bicampeón con global de 7-5"
   },
   {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "dep": "Futbol americano",
-   "comp": "NFL · Semana 14 (Monday Night Football)",
-   "e": "Jaguars 27-9 Steelers"
+   "comp": "NCAA · Puerto Rico Bowl",
+   "e": "Miami (Ohio) 28-9 Delaware"
   },
   {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Cure Bowl",
+   "e": "Georgia Southern 21-13 Toledo"
+  },
+  {
+   "f": "2026-12-22",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Independence Bowl",
+   "e": "Washington 41-23 Arizona State"
+  },
+  {
+   "f": "2026-12-21",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 15 (Monday Night Football)",
+   "e": "Patriots 23-20 Chiefs",
+   "nota": "Pase de anotación de Tommy DeVito a Hunter Henry a 8 segundos del final"
+  },
+  {
+   "f": "2026-12-21",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Myrtle Beach Bowl",
+   "e": "Appalachian State 45-10 Middle Tennessee"
+  },
+  {
+   "f": "2026-12-21",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Famous Idaho Potato Bowl",
+   "e": "Texas State 65-17 Western Michigan"
+  },
+  {
+   "f": "2026-12-21",
    "dep": "Básquetbol",
    "comp": "NBA",
-   "e": "Grizzlies 135-129 Warriors",
-   "nota": "44 puntos de Cedric Coward"
+   "e": "Heat 128-122 Bulls",
+   "nota": "Klay Thompson llegó a 3,000 triples; 40 puntos de Norman Powell"
   },
   {
-   "f": "2026-12-14",
+   "f": "2026-12-21",
    "dep": "Básquetbol",
    "comp": "NBA",
-   "e": "Heat 125-120 Bulls"
+   "e": "Suns 119-113 Timberwolves",
+   "nota": "40 puntos de Devin Booker"
   },
   {
-   "f": "2026-12-14",
+   "f": "2026-12-21",
    "dep": "Básquetbol",
    "comp": "NBA",
-   "e": "Knicks 113-107 Rockets"
+   "e": "Lakers 109-108 Pacers",
+   "nota": "39 puntos de Luka Dončić"
   },
   {
-   "f": "2026-12-14",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Flyers 4-3 Panthers",
-   "nota": "En penales (shootout)"
+   "f": "2026-12-21",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Spurs 118-103 Bucks",
+   "nota": "30 puntos de Dylan Harper"
   },
   {
-   "f": "2026-12-13",
-   "dep": "Fútbol",
-   "comp": "Liga MX · Final vuelta Apertura 2026",
-   "e": "Chivas 2-1 Cruz Azul (global 3-3)",
-   "nota": "Cruz Azul bicampeón: ganó 5-4 en penales en el Estadio Akron"
+   "f": "2026-12-21",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Cavaliers 107-100 Knicks",
+   "nota": "26 puntos de Sam Merrill"
   },
   {
-   "f": "2026-12-13",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Yaquis de Obregón 14-8 Charros de Jalisco",
-   "nota": "En el Estadio Panamericano"
+   "f": "2026-12-21",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Nuggets 126-88 Clippers",
+   "nota": "23 puntos de Rui Hachimura"
   },
   {
-   "f": "2026-12-13",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Tomateros de Culiacán 12-3 Jaguares de Nayarit"
+   "f": "2026-12-21",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Hornets 107-96 76ers"
   },
   {
-   "f": "2026-12-13",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Algodoneros de Guasave 6-4 Naranjeros de Hermosillo"
+   "f": "2026-12-21",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Grizzlies 102-90 Pelicans"
   },
   {
-   "f": "2026-12-13",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 14",
-   "e": "Colts 27-0 Eagles"
+   "f": "2026-12-21",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Magic 136-103 Kings",
+   "nota": "30 puntos de Desmond Bane"
   },
   {
-   "f": "2026-12-13",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 14",
-   "e": "Bengals 30-20 Chiefs"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 14",
-   "e": "Buccaneers 33-32 Ravens"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 16",
-   "e": "Real Madrid 5-0 Osasuna"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 16",
-   "e": "Atlético de Madrid 2-2 Valencia",
-   "nota": "Valencia dirigido por Javier Aguirre"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Arsenal 4-1 Bournemouth"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Fútbol",
-   "comp": "Serie A",
-   "e": "Napoli 1-1 Milan"
-  },
-  {
-   "f": "2026-12-13",
-   "dep": "Fútbol",
-   "comp": "Mundial Sub-17 Catar 2026 · Final",
-   "e": "Italia 3-1 España",
-   "nota": "Italia, campeón por primera vez"
+   "f": "2026-12-21",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Nets 112-95 Trail Blazers"
   }
  ]
 }
