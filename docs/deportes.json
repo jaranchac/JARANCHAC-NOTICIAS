@@ -1,25 +1,7 @@
 {
- "actualizado": 1798172559042,
- "fuente": "NFL.com, FBSchedules, NCAA.com, NBA.com, MLB.com (LMP), Premier League vía Sports Illustrated, LaLiga vía BetBrothers, Juventus.com, Planoinformativo, La Jornada, Tiempo, The Score, Fox Sports, BoxingNews, Daily Faceoff, LiveScore, Tennis Tour Calendar, UFCalendar, El Imparcial",
+ "actualizado": 1798197605079,
+ "fuente": "NFL.com, ESPN, CBS Sports, Philadelphia Eagles, NBC Sports Philadelphia, Sports Illustrated, NBA.com, Basketball-Reference, Sports.ws, FBSchedules, NCAA.com, MLB.com (LMP), LMP.mx, Premier League vía Sports Illustrated, LaLiga, Juventus.com, Publimetro, La Jornada, Fox Sports, BoxingNews, Daily Faceoff, Tennis Tour Calendar, UFCalendar, El Imparcial",
  "agenda": [
-  {
-   "f": "2026-12-24",
-   "h": "19:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Hawai'i Bowl",
-   "e": "UNLV vs San Diego State",
-   "lugar": "Honolulu, Hawái",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-24",
-   "h": "20:15",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Nochebuena)",
-   "e": "Texans de Houston vs Eagles de Filadelfia",
-   "lugar": "Filadelfia",
-   "tv": "Prime Video"
-  },
   {
    "f": "2026-12-25",
    "h": "12:00",
@@ -663,6 +645,14 @@
    "lugar": "American Airlines Center, Dallas"
   },
   {
+   "f": "2027-01-16",
+   "h": "",
+   "dep": "Fórmula E",
+   "comp": "Mexico City E-Prix 2027",
+   "e": "E-Prix de la Ciudad de México",
+   "lugar": "Autódromo Hermanos Rodríguez, Ciudad de México"
+  },
+  {
    "f": "2027-01-17",
    "h": "",
    "dep": "Tenis",
@@ -698,6 +688,15 @@
    "lugar": ""
   },
   {
+   "f": "2027-02-20",
+   "h": "",
+   "dep": "Tenis",
+   "comp": "Abierto Mexicano de Tenis 2027",
+   "e": "Abierto Mexicano Telcel",
+   "lugar": "Arena GNP Seguros, Acapulco",
+   "nota": "Del 20 al 27 de febrero"
+  },
+  {
    "f": "2027-03-14",
    "h": "",
    "dep": "Fórmula 1",
@@ -710,10 +709,115 @@
  "resultados": [
   {
    "f": "2026-12-24",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16 (Nochebuena)",
+   "e": "Texans 17-13 Eagles",
+   "nota": "Pase de anotación de C.J. Stroud a Marvin Harrison Jr. en los minutos finales, bajo la lluvia en Filadelfia"
+  },
+  {
+   "f": "2026-12-24",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Hawai'i Bowl",
+   "e": "UNLV 47-25 San Diego State",
+   "nota": "UNLV anotó los últimos 33 puntos"
+  },
+  {
+   "f": "2026-12-24",
    "dep": "Box",
    "comp": "Peso crucero · Dubái",
    "e": "Cédric Doumbé venció a Jake Paul por TKO en el 6.º asalto",
    "nota": "Coca-Cola Arena, Dubái"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Hawks 129-102 Pistons"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Hornets 129-114 Magic"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Cavaliers 125-112 Wizards"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Celtics 107-104 Trail Blazers",
+   "nota": "Tiempo extra"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Spurs 94-90 Nets"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Bulls 143-110 Heat"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Jazz 127-114 Knicks"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Rockets 124-97 76ers"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Grizzlies 141-104 Raptors"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Timberwolves 104-96 Bucks"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Thunder 108-98 Pelicans"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Pacers 111-82 Suns"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Nuggets 132-110 Lakers"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Mavericks 117-111 Kings"
+  },
+  {
+   "f": "2026-12-23",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Clippers 114-109 Warriors"
   },
   {
    "f": "2026-12-23",
@@ -771,6 +875,24 @@
   },
   {
    "f": "2026-12-22",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Wizards 109-102 Raptors"
+  },
+  {
+   "f": "2026-12-22",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Mavericks 128-118 Warriors"
+  },
+  {
+   "f": "2026-12-22",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Pistons 127-117 Thunder"
+  },
+  {
+   "f": "2026-12-22",
    "dep": "Fútbol femenil",
    "comp": "Liga MX Femenil · Final vuelta Apertura 2026",
    "e": "América 3-3 Rayadas",
@@ -793,92 +915,6 @@
    "dep": "Futbol americano",
    "comp": "NCAA · Independence Bowl",
    "e": "Washington 41-23 Arizona State"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 15 (Monday Night Football)",
-   "e": "Patriots 23-20 Chiefs",
-   "nota": "Pase de anotación de Tommy DeVito a Hunter Henry a 8 segundos del final"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Myrtle Beach Bowl",
-   "e": "Appalachian State 45-10 Middle Tennessee"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Famous Idaho Potato Bowl",
-   "e": "Texas State 65-17 Western Michigan"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Heat 128-122 Bulls",
-   "nota": "Klay Thompson llegó a 3,000 triples; 40 puntos de Norman Powell"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Suns 119-113 Timberwolves",
-   "nota": "40 puntos de Devin Booker"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Lakers 109-108 Pacers",
-   "nota": "39 puntos de Luka Dončić"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Spurs 118-103 Bucks",
-   "nota": "30 puntos de Dylan Harper"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Cavaliers 107-100 Knicks",
-   "nota": "26 puntos de Sam Merrill"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Nuggets 126-88 Clippers",
-   "nota": "23 puntos de Rui Hachimura"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Hornets 107-96 76ers"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Grizzlies 102-90 Pelicans"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Magic 136-103 Kings",
-   "nota": "30 puntos de Desmond Bane"
-  },
-  {
-   "f": "2026-12-21",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Nets 112-95 Trail Blazers"
   }
  ]
 }
