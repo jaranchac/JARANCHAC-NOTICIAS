@@ -1,124 +1,7 @@
 {
- "actualizado": 1798197605079,
- "fuente": "NFL.com, ESPN, CBS Sports, Philadelphia Eagles, NBC Sports Philadelphia, Sports Illustrated, NBA.com, Basketball-Reference, Sports.ws, FBSchedules, NCAA.com, MLB.com (LMP), LMP.mx, Premier League vía Sports Illustrated, LaLiga, Juventus.com, Publimetro, La Jornada, Fox Sports, BoxingNews, Daily Faceoff, Tennis Tour Calendar, UFCalendar, El Imparcial",
+ "actualizado": 1798258622723,
+ "fuente": "NBA.com, CBS Sports, NFL.com, Yahoo Sports, Mile High Report, Momento Deportivo RD, Los Noticieristas, Luz Noticias, Elite Prospects, Superluchas, Récord, ESPN, Plano Informativo, Yardbarker (UFC), Izquierdazo, Sport-Flash, TickPick, Freshcalendars, MLB.com (LMP), Premier League, LaLiga, Juventus.com, Fox Sports, Daily Faceoff, Tennis Tour Calendar",
  "agenda": [
-  {
-   "f": "2026-12-25",
-   "h": "12:00",
-   "dep": "Básquetbol",
-   "comp": "NBA · Juegos de Navidad",
-   "e": "Spurs de San Antonio vs Knicks de Nueva York",
-   "lugar": "",
-   "tv": "ABC/ESPN"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "13:00",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Navidad)",
-   "e": "Packers de Green Bay vs Bears de Chicago",
-   "lugar": "Chicago",
-   "tv": "Netflix"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "14:30",
-   "dep": "Básquetbol",
-   "comp": "NBA · Juegos de Navidad",
-   "e": "Heat de Miami vs Celtics de Boston",
-   "lugar": "",
-   "tv": "ABC/ESPN"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "16:30",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Navidad)",
-   "e": "Bills de Buffalo vs Broncos de Denver",
-   "lugar": "Denver",
-   "tv": "Netflix"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "17:00",
-   "dep": "Básquetbol",
-   "comp": "NBA · Juegos de Navidad",
-   "e": "76ers de Filadelfia vs Lakers de Los Ángeles",
-   "lugar": "",
-   "tv": "ABC/ESPN"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "19:00",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Algodoneros de Guasave vs Venados de Mazatlán",
-   "lugar": "",
-   "nota": "Hora del Este según MLB.com (igual a Cancún)"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "19:00",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Yaquis de Obregón vs Águilas de Mexicali",
-   "lugar": "",
-   "nota": "Hora del Este según MLB.com (igual a Cancún)"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "20:00",
-   "dep": "Básquetbol",
-   "comp": "NBA · Juegos de Navidad",
-   "e": "Thunder de Oklahoma City vs Timberwolves de Minnesota",
-   "lugar": "",
-   "tv": "ABC/ESPN"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "20:00",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Tomateros de Culiacán vs Cañeros de Los Mochis",
-   "lugar": "",
-   "nota": "Hora del Este según MLB.com (igual a Cancún)"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "20:00",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Charros de Jalisco vs Jaguares de Nayarit",
-   "lugar": "",
-   "nota": "Hora del Este según MLB.com (igual a Cancún)"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "20:15",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Navidad)",
-   "e": "Rams de Los Ángeles vs Seahawks de Seattle",
-   "lugar": "Seattle",
-   "tv": "FOX"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "21:00",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Naranjeros de Hermosillo vs Mayos de Navojoa",
-   "lugar": "",
-   "nota": "Hora del Este según MLB.com (igual a Cancún)"
-  },
-  {
-   "f": "2026-12-25",
-   "h": "22:30",
-   "dep": "Básquetbol",
-   "comp": "NBA · Juegos de Navidad",
-   "e": "Nuggets de Denver vs Warriors de Golden State",
-   "lugar": "",
-   "tv": "ABC/ESPN"
-  },
   {
    "f": "2026-12-26",
    "h": "07:30",
@@ -175,6 +58,15 @@
   },
   {
    "f": "2026-12-26",
+   "h": "15:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Hawks de Atlanta vs Hornets de Charlotte",
+   "lugar": "",
+   "nota": "Hora convertida desde UTC"
+  },
+  {
+   "f": "2026-12-26",
    "h": "16:30",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 16",
@@ -201,6 +93,15 @@
   },
   {
    "f": "2026-12-26",
+   "h": "19:00",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Canadá vs Suiza",
+   "lugar": "Rogers Place, Edmonton",
+   "nota": "Debut de Canadá; 17:00 h de Alberta"
+  },
+  {
+   "f": "2026-12-26",
    "h": "20:00",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 16",
@@ -210,11 +111,39 @@
   },
   {
    "f": "2026-12-26",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Mavericks de Dallas vs Suns de Phoenix",
+   "lugar": "",
+   "nota": "Hora convertida desde UTC; misma hora: Bulls vs Pistons"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "21:30",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Estados Unidos vs Alemania",
+   "lugar": "Marchant Crane Centrium, Red Deer",
+   "nota": "19:30 h de Alberta"
+  },
+  {
+   "f": "2026-12-26",
+   "h": "22:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Clippers de Los Ángeles vs Grizzlies de Memphis",
+   "lugar": "",
+   "nota": "Hora convertida desde UTC"
+  },
+  {
+   "f": "2026-12-26",
    "h": "",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
-   "e": "Serie de fin de semana: Guasave-Mazatlán, Hermosillo-Navojoa, Culiacán-Los Mochis, Jalisco-Nayarit, Obregón-Mexicali",
-   "lugar": ""
+   "e": "Serie final de temporada regular: Guasave-Mazatlán, Hermosillo-Navojoa, Culiacán-Los Mochis, Jalisco-Nayarit; Obregón visita a Mexicali en doble cartelera",
+   "lugar": "",
+   "nota": "Temporada regular termina el 30 de diciembre; avanzan 8 de 10 equipos"
   },
   {
    "f": "2026-12-27",
@@ -254,12 +183,39 @@
   },
   {
    "f": "2026-12-27",
+   "h": "15:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Thunder de Oklahoma City vs Rockets de Houston",
+   "lugar": "Toyota Center, Houston",
+   "nota": "14:30 h de Houston"
+  },
+  {
+   "f": "2026-12-27",
    "h": "16:25",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 16",
    "e": "49ers de San Francisco vs Chiefs de Kansas City",
    "lugar": "Kansas City",
    "tv": "CBS"
+  },
+  {
+   "f": "2026-12-27",
+   "h": "18:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Nets de Brooklyn vs Knicks de Nueva York",
+   "lugar": "Madison Square Garden, Nueva York",
+   "nota": "Hora convertida desde UTC"
+  },
+  {
+   "f": "2026-12-27",
+   "h": "19:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Hawks de Atlanta vs Spurs de San Antonio",
+   "lugar": "Frost Bank Center, San Antonio",
+   "nota": "Hora convertida desde UTC"
   },
   {
    "f": "2026-12-27",
@@ -272,6 +228,24 @@
   },
   {
    "f": "2026-12-27",
+   "h": "20:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Timberwolves de Minnesota vs Warriors de Golden State",
+   "lugar": "Chase Center, San Francisco",
+   "nota": "Hora convertida desde UTC"
+  },
+  {
+   "f": "2026-12-27",
+   "h": "21:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Grizzlies de Memphis vs Lakers de Los Ángeles",
+   "lugar": "Crypto.com Arena, Los Ángeles",
+   "nota": "Hora convertida desde UTC; misma hora: 76ers vs Clippers"
+  },
+  {
+   "f": "2026-12-27",
    "h": "",
    "dep": "Dardos",
    "comp": "Mundial de Dardos PDC 2026/27",
@@ -281,21 +255,21 @@
   },
   {
    "f": "2026-12-28",
-   "h": "14:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Military Bowl",
-   "e": "Virginia Tech vs Army",
-   "lugar": "Annapolis",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-28",
    "h": "17:00",
    "dep": "Futbol americano",
    "comp": "NCAA · Holiday Bowl",
    "e": "Duke vs (16) Arizona",
    "lugar": "San Diego",
    "tv": "CW"
+  },
+  {
+   "f": "2026-12-28",
+   "h": "19:00",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Canadá vs Letonia",
+   "lugar": "Rogers Place, Edmonton",
+   "nota": "17:00 h de Alberta"
   },
   {
    "f": "2026-12-28",
@@ -323,6 +297,15 @@
    "e": "Everton vs Manchester City",
    "lugar": "Liverpool",
    "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-29",
+   "h": "19:00",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Noruega vs Canadá",
+   "lugar": "Rogers Place, Edmonton",
+   "nota": "17:00 h de Alberta"
   },
   {
    "f": "2026-12-29",
@@ -371,6 +354,15 @@
   },
   {
    "f": "2026-12-31",
+   "h": "19:00",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Chequia vs Canadá",
+   "lugar": "Rogers Place, Edmonton",
+   "nota": "17:00 h de Alberta; misma noche: EU vs Suecia a las 21:30"
+  },
+  {
+   "f": "2026-12-31",
    "h": "20:15",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 17",
@@ -397,20 +389,20 @@
   },
   {
    "f": "2027-01-01",
-   "h": "15:00",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Leeds United vs Everton",
-   "lugar": "Leeds",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2027-01-01",
    "h": "16:00",
    "dep": "Futbol americano",
    "comp": "NCAA · CFP cuartos de final (Peach Bowl)",
    "e": "(1) Georgia vs (8) BYU",
    "lugar": "Atlanta"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "18:00",
+   "dep": "Lucha libre",
+   "comp": "CMLL · Sin Salida 2027",
+   "e": "Jaula con 12 luchadores: 8 máscaras y 4 cabelleras en juego",
+   "lugar": "Arena México, Ciudad de México",
+   "nota": "17:00 h del centro de México"
   },
   {
    "f": "2027-01-01",
@@ -428,15 +420,6 @@
    "e": "Arranca la United Cup (equipos mixtos ATP/WTA)",
    "lugar": "Perth y Sídney, Australia",
    "nota": "Del 1 al 10 de enero"
-  },
-  {
-   "f": "2027-01-02",
-   "h": "07:00",
-   "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 18",
-   "e": "Rayo Vallecano vs Atlético de Madrid",
-   "lugar": "Madrid",
-   "nota": "Hora convertida desde España"
   },
   {
    "f": "2027-01-02",
@@ -482,6 +465,14 @@
    "e": "Chiefs de Kansas City vs Chargers de Los Ángeles",
    "lugar": "Inglewood",
    "tv": "Peacock"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "",
+   "dep": "Lucha libre",
+   "comp": "AAA · Función especial",
+   "e": "Rey Mysterio, Dominik Mysterio, El Grande Americano, Omos y más",
+   "lugar": "Arena GNP Seguros, Acapulco"
   },
   {
    "f": "2027-01-03",
@@ -557,15 +548,6 @@
   },
   {
    "f": "2027-01-04",
-   "h": "14:00",
-   "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 18",
-   "e": "Betis vs Alavés",
-   "lugar": "Sevilla",
-   "nota": "Hora convertida desde España"
-  },
-  {
-   "f": "2027-01-04",
    "h": "20:15",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 17 (Monday Night Football)",
@@ -584,12 +566,12 @@
   },
   {
    "f": "2027-01-05",
-   "h": "14:30",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Sunderland vs Liverpool",
-   "lugar": "Sunderland",
-   "nota": "Hora convertida desde Reino Unido"
+   "h": "21:30",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Final por la medalla de oro",
+   "lugar": "Rogers Place, Edmonton",
+   "nota": "Bronce a las 17:30"
   },
   {
    "f": "2027-01-06",
@@ -599,24 +581,6 @@
    "e": "Juventus vs Torino",
    "lugar": "Turín",
    "nota": "12:30 h de Italia"
-  },
-  {
-   "f": "2027-01-06",
-   "h": "15:15",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Leeds United vs Manchester City",
-   "lugar": "Leeds",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2027-01-07",
-   "h": "15:00",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Manchester United vs Newcastle",
-   "lugar": "Mánchester",
-   "nota": "Hora convertida desde Reino Unido"
   },
   {
    "f": "2027-01-08",
@@ -629,6 +593,15 @@
   },
   {
    "f": "2027-01-09",
+   "h": "20:00",
+   "dep": "Fútbol",
+   "comp": "Liga MX Femenil · Clausura 2027, Jornada 1",
+   "e": "Atlas vs FC Juárez",
+   "lugar": "Estadio Jalisco, Guadalajara",
+   "nota": "Arranca el torneo; 19:00 h del centro de México"
+  },
+  {
+   "f": "2027-01-09",
    "h": "",
    "dep": "Rally",
    "comp": "Rally Dakar 2027",
@@ -637,12 +610,39 @@
    "nota": "Termina el 23 de enero en Marrakech, Marruecos"
   },
   {
-   "f": "2027-01-16",
+   "f": "2027-01-09",
    "h": "",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Clausura 2027, Jornada 1",
+   "e": "América vs Necaxa",
+   "lugar": "Estadio Banorte, Ciudad de México",
+   "nota": "Programado a las 19:00 h (horario publicado sin zona); también Tigres vs Santos y Tijuana vs Chivas"
+  },
+  {
+   "f": "2027-01-09",
+   "h": "",
+   "dep": "Box",
+   "comp": "Peso mosca",
+   "e": "Amanda Serrano vs Skye Falzon",
+   "lugar": "San Juan, Puerto Rico"
+  },
+  {
+   "f": "2027-01-10",
+   "h": "",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Clausura 2027, Jornada 1",
+   "e": "Pachuca vs Rayados",
+   "lugar": "Estadio Hidalgo, Pachuca",
+   "nota": "Programado a las 20:00 h (horario publicado sin zona); antes, Toluca vs Puebla"
+  },
+  {
+   "f": "2027-01-16",
+   "h": "20:00",
    "dep": "MMA",
    "comp": "UFC Dallas",
    "e": "Yair Rodríguez vs Steve Garcia",
-   "lugar": "American Airlines Center, Dallas"
+   "lugar": "American Airlines Center, Dallas",
+   "nota": "Cartelera principal; preliminares a las 17:00"
   },
   {
    "f": "2027-01-16",
@@ -660,6 +660,15 @@
    "e": "Arranca el cuadro principal",
    "lugar": "Melbourne",
    "nota": "Del 17 al 31 de enero"
+  },
+  {
+   "f": "2027-01-21",
+   "h": "",
+   "dep": "Golf",
+   "comp": "PGA Tour 2027",
+   "e": "Arranca la temporada en PGA West (The American Express)",
+   "lugar": "La Quinta, California",
+   "nota": "Por primera vez en décadas no hay gira en Hawái"
   },
   {
    "f": "2027-01-31",
@@ -707,6 +716,69 @@
   }
  ],
  "resultados": [
+  {
+   "f": "2026-12-25",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16 (Navidad)",
+   "e": "Bears 21-19 Packers",
+   "nota": "Chicago amarró su boleto a playoffs; D'Andre Swift y Kyle Monangai corrieron 117 yardas en la segunda mitad"
+  },
+  {
+   "f": "2026-12-25",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16 (Navidad)",
+   "e": "Bills 24-20 Broncos",
+   "nota": "Pase de anotación de Josh Allen a DJ Moore para el triunfo; Buffalo mantiene el 1.er lugar de la AFC"
+  },
+  {
+   "f": "2026-12-25",
+   "dep": "Básquetbol",
+   "comp": "NBA · Juegos de Navidad",
+   "e": "Spurs 93-91 Knicks",
+   "nota": "Victor Wembanyama, 41 puntos y 13 rebotes"
+  },
+  {
+   "f": "2026-12-25",
+   "dep": "Básquetbol",
+   "comp": "NBA · Juegos de Navidad",
+   "e": "Celtics 131-85 Heat",
+   "nota": "Jayson Tatum: 30 puntos y 10 asistencias"
+  },
+  {
+   "f": "2026-12-25",
+   "dep": "Básquetbol",
+   "comp": "NBA · Juegos de Navidad",
+   "e": "76ers 126-104 Lakers",
+   "nota": "Tyrese Maxey, 29 puntos"
+  },
+  {
+   "f": "2026-12-25",
+   "dep": "Básquetbol",
+   "comp": "NBA · Juegos de Navidad",
+   "e": "Thunder 114-107 Timberwolves",
+   "nota": "Shai Gilgeous-Alexander, 38 puntos"
+  },
+  {
+   "f": "2026-12-25",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Charros 4-0 Jaguares",
+   "nota": "Jonrón de José Ángel Cecena en Tepic"
+  },
+  {
+   "f": "2026-12-25",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Venados 7-2 Algodoneros",
+   "nota": ""
+  },
+  {
+   "f": "2026-12-25",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Mayos 2-0 Naranjeros",
+   "nota": "Jonrones de Carlos De La Cruz y Ramón Mendoza en la 7.ª"
+  },
   {
    "f": "2026-12-24",
    "dep": "Futbol americano",
@@ -872,49 +944,6 @@
    "dep": "Futbol americano",
    "comp": "NCAA · Frisco Bowl",
    "e": "New Mexico 34-20 Liberty"
-  },
-  {
-   "f": "2026-12-22",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Wizards 109-102 Raptors"
-  },
-  {
-   "f": "2026-12-22",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Mavericks 128-118 Warriors"
-  },
-  {
-   "f": "2026-12-22",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Pistons 127-117 Thunder"
-  },
-  {
-   "f": "2026-12-22",
-   "dep": "Fútbol femenil",
-   "comp": "Liga MX Femenil · Final vuelta Apertura 2026",
-   "e": "América 3-3 Rayadas",
-   "nota": "América, bicampeón con global de 7-5"
-  },
-  {
-   "f": "2026-12-22",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Puerto Rico Bowl",
-   "e": "Miami (Ohio) 28-9 Delaware"
-  },
-  {
-   "f": "2026-12-22",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Cure Bowl",
-   "e": "Georgia Southern 21-13 Toledo"
-  },
-  {
-   "f": "2026-12-22",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Independence Bowl",
-   "e": "Washington 41-23 Arizona State"
   }
  ]
 }
