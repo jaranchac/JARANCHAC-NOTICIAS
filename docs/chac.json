@@ -1,5 +1,41 @@
 [
 {
+"t": "Clausura 2027 Liga MX",
+"v": "2026-12-26",
+"r": "clausura 2027|clasico (nacional|mexicano)|chivas.*america|america.*chivas|cuando (empieza|inicia|arranca).*(liga mx|clausura)",
+"a": "⚽ El Clausura 2027 de la Liga MX arranca el viernes 8 de enero de 2027 con Atlante vs Querétaro (19:00, Estadio Banorte). El Clásico Nacional Chivas vs América está en la jornada 13, el 10 de abril, y la final se juega el 27 y 30 de mayo. Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
+},
+{
+"t": "Día de Reyes",
+"v": "2026-12-26",
+"r": "^(?!.*(receta|como (hacer|preparar|se hace))).*(dia de reyes|reyes magos)",
+"a": "👑 El Día de Reyes es el 6 de enero: los niños reciben regalos de los Reyes Magos y la familia parte la Rosca de Reyes con chocolate caliente o atole. Quien encuentra el muñequito en su rebanada invita los tamales el 2 de febrero, Día de la Candelaria."
+},
+{
+"t": "taxi aeropuerto Cancún",
+"v": "2026-12-26",
+"r": "^(?!.*uber)(?=.*(taxi|traslado))(?=.*aeropuerto)(?=.*(cuanto|precio|costo|tarifa|zona hotelera|centro|hotel))",
+"a": "🚕 Del aeropuerto de Cancún hay taxi oficial (cooperativa, en mostradores dentro de la terminal), traslado privado reservado, o autobús ADO a la zona hotelera y al centro. Las tarifas del taxi dependen de la zona y cambian: pregunta y confirma el precio ANTES de subir, y evita ofertas de gente que te aborda en la sala."
+},
+{
+"t": "capital de Francia",
+"v": "2026-12-26",
+"r": "capital (de |del )?(francia|francesa)",
+"a": "🗼 La capital de Francia es París, a orillas del río Sena. Es famosa por la Torre Eiffel, el Louvre, Notre-Dame y su gastronomía."
+},
+{
+"t": "capitales del mundo",
+"v": "2026-12-26",
+"r": "capital (de |del )?(espana|italia|alemania|canada|estados unidos|eeuu|brasil|argentina|colombia|reino unido|inglaterra|australia|peru|chile|cuba)",
+"a": "🌍 Algunas capitales: España, Madrid; Italia, Roma; Alemania, Berlín; Canadá, Ottawa; Estados Unidos, Washington D.C.; Brasil, Brasilia; Argentina, Buenos Aires; Colombia, Bogotá; Reino Unido, Londres; Australia, Canberra; Perú, Lima; Chile, Santiago; Cuba, La Habana. ¿De cuál país quieres saber más?"
+},
+{
+"t": "Mundial 2030",
+"v": "2026-12-26",
+"r": "mundial.*2030|2030.*mundial",
+"a": "🏆 El Mundial 2030 tendrá como sedes principales a España, Portugal y Marruecos; además, para el centenario del torneo, habrá partidos inaugurales en Uruguay, Argentina y Paraguay. Se espera de nuevo un formato de 48 selecciones. Fechas y sedes exactas: confírmalas en fifa.com."
+},
+{
 "r": "(que hacer|que ver|que visitar|plan).*merida|merida.*(que hacer|que ver|turismo)",
 "a": "🏛️ En Mérida, Yucatán: camina el Paseo de Montejo, la Plaza Grande con la Catedral y el Palacio de Gobierno, prueba cochinita y sopa de lima, y visita el mercado Lucas de Gálvez. Desde ahí hay paseos a Uxmal, Celestún y haciendas. Confirma horarios de museos y zonas arqueológicas.",
 "t": "qué hacer en Mérida",
