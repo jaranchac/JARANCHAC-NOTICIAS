@@ -1,6 +1,6 @@
 {
- "actualizado": 1798258622723,
- "fuente": "NBA.com, CBS Sports, NFL.com, Yahoo Sports, Mile High Report, Momento Deportivo RD, Los Noticieristas, Luz Noticias, Elite Prospects, Superluchas, Récord, ESPN, Plano Informativo, Yardbarker (UFC), Izquierdazo, Sport-Flash, TickPick, Freshcalendars, MLB.com (LMP), Premier League, LaLiga, Juventus.com, Fox Sports, Daily Faceoff, Tennis Tour Calendar",
+ "actualizado": 1798283688368,
+ "fuente": "NBA.com, CBS Sports, NFL.com, Yahoo Sports, Mile High Report, Momento Deportivo RD, Los Noticieristas, Luz Noticias, Elite Prospects, Superluchas, Récord, ESPN, Plano Informativo, Yardbarker (UFC), Izquierdazo, Sport-Flash, TickPick, Freshcalendars, MLB.com (LMP), Premier League, LaLiga, Juventus.com, Fox Sports, Daily Faceoff, Tennis Tour Calendar, ESPN (NBA), iHeart/NFL.com, 365Scores (LMP)",
  "agenda": [
   {
    "f": "2026-12-26",
@@ -716,6 +716,19 @@
   }
  ],
  "resultados": [
+  {
+   "f": "2026-12-25",
+   "dep": "Básquetbol",
+   "comp": "NBA · Juegos de Navidad",
+   "e": "Nuggets 116-108 Warriors",
+   "nota": "Triple-doble de Nikola Jokic"
+  },
+  {
+   "f": "2026-12-25",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16 (Navidad)",
+   "e": "Seahawks 20-13 Rams"
+  },
   {
    "f": "2026-12-25",
    "dep": "Futbol americano",
