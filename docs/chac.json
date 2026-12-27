@@ -1,5 +1,65 @@
 [
 {
+"t": "Sargazo estado",
+"v": "2026-12-27",
+"r": "sargazo",
+"a": "🌿 Sargazo: a finales de diciembre de 2026 los frentes fríos mantienen las playas del norte de Quintana Roo (Cancún, Isla Mujeres, Puerto Morelos) en niveles bajos, según monitoreos reportados por medios locales. La temporada fuerte suele ser de primavera a verano y para 2027 se prevé alta presencia; revisa el semáforo del sargazo antes de viajar."
+},
+{
+"t": "América Liga MX",
+"v": "2026-12-27",
+"r": "^(?=.*america)(?!.*(chivas|clasico|femenil|sudamerica|latina|norte|centro)).*(cuando|juega|partido|debut|calendario|jornada)",
+"a": "⚽ En el Clausura 2027 el América debuta el sábado 9 de enero a las 19:00 vs. Necaxa (local), luego visita a Tijuana el 15 de enero (21:00) y recibe a León el 23 de enero (19:00). Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
+},
+{
+"t": "Valladolid transporte",
+"v": "2026-12-27",
+"r": "^(?=.*valladolid)(?=.*(llego|llegar|ir de|ruta|autobus|ado|distancia|cuanto (tarda|dura|se hace)|como voy))",
+"a": "🚌 De Cancún a Valladolid, Yucatán, hay unos 160 km por la carretera 180D: en auto son cerca de 2 horas y también hay autobuses (ADO y otras líneas). Es buena base para visitar Chichén Itzá (a unos 40 km) y Ek Balam. Horarios y tarifas cambian: confírmalos con la línea."
+},
+{
+"t": "Valladolid qué hacer",
+"v": "2026-12-27",
+"r": "valladolid",
+"a": "🏛️ En Valladolid, Yucatán, visita el cenote Zací en el centro, el Convento de San Bernardino de Siena, la Calzada de los Frailes y el parque central. Cerca están Ek Balam, Chichén Itzá y los cenotes de la zona. Es un pueblo mágico con buena comida yucateca."
+},
+{
+"t": "Candelaria tamales",
+"v": "2026-12-27",
+"r": "candelaria|2 de febrero.*tamales",
+"a": "🫔 El Día de la Candelaria es el 2 de febrero: quien encontró un muñequito del Niño Dios en la Rosca de Reyes (6 de enero) invita tamales y atole. También se acostumbra llevar a bendecir al Niño Dios a misa y vestirlo."
+},
+{
+"t": "Receta mole poblano",
+"v": "2026-12-27",
+"r": "^(?=.*\\bmole\\b)(?=.*(poblano|receta|como (hacer|preparar|se hace)))",
+"a": "🍫 Mole poblano (8 porciones): tuesta y fríe 6 chiles (mulato, ancho y pasilla), ajonjolí, almendras, cacahuates, pasas, canela, clavo, pimienta, 1 plátano y 1 tortilla. Licúa con jitomate y 40 g de chocolate de mesa, fríe la pasta, diluye con 1.5 L de caldo de pollo y cuece 40 min a fuego bajo con sal y azúcar. Sirve sobre pollo cocido."
+},
+{
+"t": "Puerto Morelos",
+"v": "2026-12-27",
+"r": "puerto morelos",
+"a": "🐠 Puerto Morelos es un pueblo tranquilo unos 35 km al sur de Cancún, famoso por su arrecife (parte del Sistema Arrecifal Mesoamericano) para hacer snorkel, su plaza frente al mar, el Jardín Botánico Dr. Alfredo Barrera y el ferry a Cozumel. Se llega en colectivo o auto por la carretera 307."
+},
+{
+"t": "Flamencos Yucatán",
+"v": "2026-12-27",
+"r": "flamenco|rio lagartos|celestun",
+"a": "🦩 Para ver flamencos en Yucatán ve a Río Lagartos (unas 3 a 4 horas de Cancún) o a Celestún (cerca de Mérida), con paseos en lancha. Hay flamencos casi todo el año; los meses secos suelen ser buenos. Reserva con un guía local y confirma horarios."
+},
+{
+"t": "Cancún a Chetumal",
+"v": "2026-12-27",
+"r": "^(?=.*chetumal)(?=.*(llego|llegar|ir de|autobus|ado|distancia|cuanto (tarda|dura|se hace)|como voy))",
+"a": "🚌 De Cancún a Chetumal hay unos 380 km por la carretera 307: en autobús ADO o en auto son aproximadamente 5 a 6 horas. Desde Chetumal puedes seguir a Bacalar (unos 40 minutos). Confirma horarios y tarifas en la línea de autobuses."
+},
+{
+"t": "Isla Contoy",
+"v": "2026-12-27",
+"r": "contoy",
+"a": "🦜 Isla Contoy es parque nacional y reserva de aves al norte de Isla Mujeres. Se visita solo en tours autorizados desde Cancún o Isla Mujeres, con límite diario de visitantes (en 2023 se reportó un tope de 200), así que reserva con anticipación. Lleva bloqueador biodegradable; hay reglas para proteger la isla."
+},
+{
 "t": "Clausura 2027 Liga MX",
 "v": "2026-12-26",
 "r": "clausura 2027|clasico (nacional|mexicano)|chivas.*america|america.*chivas|cuando (empieza|inicia|arranca).*(liga mx|clausura)",
