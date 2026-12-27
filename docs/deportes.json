@@ -1,6 +1,6 @@
 {
- "actualizado": 1798344947808,
- "fuente": "ESPN, theScore, CBS Sports, NBA.com, Daily Herald, NU Sports, CTV News, Goal, The Bay Area Brief, Momento Deportivo RD, PSN, NBA.com, CBS Sports, NFL.com, Yahoo Sports, Mile High Report, Momento Deportivo RD, Los Noticieristas, Luz Noticias, Elite Prospects, Superluchas, Récord, ESPN, Plano Informativo, Yardbarker (UFC), Izquierdazo, Sport-Flash, TickPick, Freshcalendars, MLB.com (LMP), Premier League, LaLiga, Juventus.com, Fox Sports, Daily Faceoff, Tennis Tour Calendar, ESPN (NBA), iHeart/NFL.com, 365Scores (LMP)",
+ "actualizado": 1798370175790,
+ "fuente": "ESPN, CBS Sports, NCAA.com, Yahoo Sports, VAVEL, NewsBreak/AP, Legz (NHL), Luz Noticias, PSN, Momento Deportivo RD, Los Noticieristas, 365Scores (LMP), Sports Illustrated (Premier League), Premier League, LaLiga, Juventus.com, NFL.com, NBA.com, Récord, Superluchas, Daily Faceoff, Tennis Tour Calendar, Fox Sports",
  "agenda": [
   {
    "f": "2026-12-27",
@@ -111,6 +111,24 @@
    "nota": "Final el 3 de enero"
   },
   {
+   "f": "2026-12-27",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Yaquis vs Águilas (juego decisivo de la serie), Algodoneros vs Venados, Tomateros vs Cañeros, Naranjeros vs Mayos, Charros vs Jaguares",
+   "lugar": "",
+   "nota": "Cierre de series de fin de semana"
+  },
+  {
+   "f": "2026-12-28",
+   "h": "14:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Military Bowl",
+   "e": "Virginia Tech vs Army",
+   "lugar": "Annapolis, Maryland",
+   "tv": "ESPN"
+  },
+  {
    "f": "2026-12-28",
    "h": "17:00",
    "dep": "Futbol americano",
@@ -148,12 +166,30 @@
   },
   {
    "f": "2026-12-29",
+   "h": "14:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Birmingham Bowl",
+   "e": "East Carolina vs South Carolina",
+   "lugar": "Birmingham, Alabama",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-29",
    "h": "15:15",
    "dep": "Fútbol",
    "comp": "Premier League",
    "e": "Everton vs Manchester City",
    "lugar": "Liverpool",
    "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-29",
+   "h": "17:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Pop-Tarts Bowl",
+   "e": "Clemson vs Oklahoma State",
+   "lugar": "Orlando, Florida",
+   "tv": "ESPN"
   },
   {
    "f": "2026-12-29",
@@ -175,6 +211,15 @@
   },
   {
    "f": "2026-12-30",
+   "h": "11:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Gator Bowl",
+   "e": "Louisville vs (23) Auburn",
+   "lugar": "Jacksonville, Florida",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-30",
    "h": "14:30",
    "dep": "Fútbol",
    "comp": "Premier League",
@@ -184,11 +229,38 @@
   },
   {
    "f": "2026-12-30",
+   "h": "14:30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Manchester United vs Sunderland",
+   "lugar": "Mánchester",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-30",
+   "h": "15:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Music City Bowl",
+   "e": "Penn State vs (24) Kentucky",
+   "lugar": "Nashville",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-30",
    "h": "15:15",
    "dep": "Fútbol",
    "comp": "Premier League",
    "e": "Aston Villa vs Liverpool",
    "lugar": "Birmingham",
+   "nota": "Hora convertida desde Reino Unido"
+  },
+  {
+   "f": "2026-12-30",
+   "h": "15:15",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Ipswich Town vs Chelsea",
+   "lugar": "Ipswich",
    "nota": "Hora convertida desde Reino Unido"
   },
   {
@@ -211,12 +283,48 @@
   },
   {
    "f": "2026-12-31",
+   "h": "12:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · ReliaQuest Bowl",
+   "e": "(19) Florida vs Nebraska",
+   "lugar": "Tampa, Florida",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-31",
+   "h": "14:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Sun Bowl",
+   "e": "SMU vs (15) UCLA",
+   "lugar": "El Paso, Texas",
+   "tv": "CBS"
+  },
+  {
+   "f": "2026-12-31",
+   "h": "15:45",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Las Vegas Bowl",
+   "e": "(12) USC vs (21) Ole Miss",
+   "lugar": "Las Vegas",
+   "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-31",
    "h": "19:00",
    "dep": "Hockey",
    "comp": "Mundial Juvenil IIHF Sub-20 2027",
    "e": "Chequia vs Canadá",
    "lugar": "Rogers Place, Edmonton",
    "nota": "17:00 h de Alberta; misma noche: EU vs Suecia a las 21:30"
+  },
+  {
+   "f": "2026-12-31",
+   "h": "19:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Texas Bowl",
+   "e": "Baylor vs Missouri",
+   "lugar": "Houston",
+   "tv": "ESPN"
   },
   {
    "f": "2026-12-31",
@@ -575,6 +683,97 @@
  "resultados": [
   {
    "f": "2026-12-26",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Pistons 115-106 Bulls"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Nets 113-110 Pelicans"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Pacers 118-114 Jazz"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Magic 94-84 Raptors",
+   "nota": "Orlando remontó"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Hurricanes 8-2 Penguins"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Capitals 6-4 Blue Jackets"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Sharks 4-3 Golden Knights",
+   "nota": "En tanda de penales"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Kings 4-0 Mammoth"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Mayos 4-0 Naranjeros",
+   "nota": "Segunda blanqueada seguida de Navojoa; jonrones de Alexis Wilson y José Carlos Ureña"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Charros 6-5 Jaguares",
+   "nota": "Jonrón 11 de Julián Ornelas empató en la 8.ª; Charros asegura la serie en Tepic"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Yaquis 2-1 Águilas",
+   "nota": "Juego 1 de doble cartelera en Mexicali; Águilas ganó el segundo y la serie se define el domingo"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Fenway Bowl",
+   "e": "James Madison 31-17 Pittsburgh"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Futbol americano",
+   "comp": "NCAA · 68 Ventures Bowl",
+   "e": "Marshall 41-24 Central Michigan",
+   "nota": "TJ Lester encabezó a Marshall"
+  },
+  {
+   "f": "2026-12-26",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Cactus Bowl",
+   "e": "UCF 24-3 Minnesota",
+   "nota": "UCF cortó la racha de 9 bowls ganados de Minnesota"
+  },
+  {
+   "f": "2026-12-26",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 16",
    "e": "Commanders 17-10 Vikings",
@@ -748,36 +947,8 @@
    "f": "2026-12-25",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
-   "e": "Venados 7-2 Algodoneros",
-   "nota": ""
-  },
-  {
-   "f": "2026-12-25",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
    "e": "Mayos 2-0 Naranjeros",
    "nota": "Jonrones de Carlos De La Cruz y Ramón Mendoza en la 7.ª"
-  },
-  {
-   "f": "2026-12-24",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Nochebuena)",
-   "e": "Texans 17-13 Eagles",
-   "nota": "Pase de anotación de C.J. Stroud a Marvin Harrison Jr. en los minutos finales, bajo la lluvia en Filadelfia"
-  },
-  {
-   "f": "2026-12-24",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Hawai'i Bowl",
-   "e": "UNLV 47-25 San Diego State",
-   "nota": "UNLV anotó los últimos 33 puntos"
-  },
-  {
-   "f": "2026-12-24",
-   "dep": "Box",
-   "comp": "Peso crucero · Dubái",
-   "e": "Cédric Doumbé venció a Jake Paul por TKO en el 6.º asalto",
-   "nota": "Coca-Cola Arena, Dubái"
   }
  ]
 }
