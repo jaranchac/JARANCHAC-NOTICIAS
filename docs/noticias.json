@@ -83,7 +83,12 @@
     "s": "mexico",
     "src": "Excélsior, Publimetro, Yucatán Ahora, El Siglo de Torreón (registro interno)",
     "url": "https://www.publimetro.com.mx/noticias/2026/12/16/tepjf-avala-reparto-de-diputaciones-plurinominales-para-las-elecciones-de-2027/",
-    "ts": 1798365396983
+    "ts": 1798365396983,
+    "img": "https://images.pexels.com/photos/5926283/pexels-photo-5926283.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "cr": "Sora Shimazaki, licencia Pexels",
+    "cu": "https://www.pexels.com/photo/a-white-ballot-box-5926283/",
+    "cp": "Pexels",
+    "ar": true
   },
   {
     "id": "n20261227m3",
@@ -110,7 +115,12 @@
     "s": "mexico",
     "src": "La Jornada, Publimetro (registro interno)",
     "url": "https://www.jornada.com.mx/ultimasnoticias/",
-    "ts": 1798365394983
+    "ts": 1798365394983,
+    "img": "https://images.pexels.com/photos/5926283/pexels-photo-5926283.jpeg?auto=compress&cs=tinysrgb&w=1280",
+    "cr": "Sora Shimazaki, licencia Pexels",
+    "cu": "https://www.pexels.com/photo/a-white-ballot-box-5926283/",
+    "cp": "Pexels",
+    "ar": true
   },
   {
     "id": "n20261227i1",
