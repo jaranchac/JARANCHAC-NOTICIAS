@@ -1,6 +1,6 @@
 {
- "actualizado": 1798431681449,
- "fuente": "ESPN, NFL.com, Bleacher Report, NBC Sports, Sky Sports, RTÉ, NHL.com, Boston Globe, VAVEL, Luz Noticias, PSN, El Sureste, Claro Sports, CBS Sports, Premier League, LaLiga, NBA.com, Récord, Superluchas, Tennis Tour Calendar, Fox Sports",
+ "actualizado": 1798456862067,
+ "fuente": "ESPN, NFL.com, Bleacher Report, NBC Sports, Sky Sports, RTÉ, NHL.com, Boston Globe, VAVEL, Luz Noticias, PSN, El Sureste, Claro Sports, CBS Sports, Premier League, LaLiga, NBA.com, Récord, Superluchas, Tennis Tour Calendar, Fox Sports, Yahoo Sports, Hockey.com, CHL, LMP, Los Noticieristas, Hoops Nightly, SportBusy, footballdb, Football Web Pages",
  "agenda": [
   {
    "f": "2026-12-28",
@@ -10,6 +10,15 @@
    "e": "Virginia Tech vs Army",
    "lugar": "Annapolis, Maryland",
    "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-28",
+   "h": "16:30",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Eslovaquia vs Estados Unidos",
+   "lugar": "Alberta, Canadá",
+   "nota": "14:30 h de Alberta"
   },
   {
    "f": "2026-12-28",
@@ -31,6 +40,14 @@
   },
   {
    "f": "2026-12-28",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Cavaliers vs Celtics",
+   "lugar": "TD Garden, Boston"
+  },
+  {
+   "f": "2026-12-28",
    "h": "20:15",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 16 (Monday Night Football)",
@@ -40,10 +57,19 @@
   },
   {
    "f": "2026-12-28",
+   "h": "22:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Timberwolves vs Nuggets",
+   "lugar": "Ball Arena, Denver",
+   "tv": "NBC y Peacock (EU)"
+  },
+  {
+   "f": "2026-12-28",
    "h": "",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
-   "e": "Mexicali vs Jalisco, Navojoa vs Culiacán, Mazatlán vs Obregón, Los Mochis vs Guasave, Nayarit vs Hermosillo",
+   "e": "Los Mochis en Guasave, Nayarit en Hermosillo, Mazatlán en Obregón, Navojoa en Culiacán y Mexicali en Jalisco",
    "lugar": "",
    "nota": "Última semana de la temporada regular"
   },
@@ -67,6 +93,15 @@
   },
   {
    "f": "2026-12-29",
+   "h": "16:30",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Finlandia vs Estados Unidos",
+   "lugar": "Alberta, Canadá",
+   "nota": "14:30 h de Alberta"
+  },
+  {
+   "f": "2026-12-29",
    "h": "17:30",
    "dep": "Futbol americano",
    "comp": "NCAA · Pop-Tarts Bowl",
@@ -85,12 +120,28 @@
   },
   {
    "f": "2026-12-29",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Heat vs Mavericks",
+   "lugar": "Dallas"
+  },
+  {
+   "f": "2026-12-29",
    "h": "21:00",
    "dep": "Futbol americano",
    "comp": "NCAA · Alamo Bowl",
    "e": "(18) Houston vs (17) Oregon",
    "lugar": "San Antonio",
    "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-29",
+   "h": "22:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Rockets vs Lakers",
+   "lugar": "Los Ángeles"
   },
   {
    "f": "2026-12-30",
@@ -157,6 +208,14 @@
   },
   {
    "f": "2026-12-30",
+   "h": "22:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Rockets vs Warriors",
+   "lugar": "San Francisco"
+  },
+  {
+   "f": "2026-12-30",
    "h": "",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
@@ -208,6 +267,14 @@
    "e": "Baylor vs Missouri",
    "lugar": "Houston",
    "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-31",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Lakers vs Pelicans",
+   "lugar": "Nueva Orleans"
   },
   {
    "f": "2026-12-31",
@@ -536,6 +603,14 @@
    "nota": "Por primera vez en décadas no hay gira en Hawái"
   },
   {
+   "f": "2027-01-23",
+   "h": "",
+   "dep": "Box",
+   "comp": "Título supermediano OMB (vacante)",
+   "e": "Jacob Bank vs Zhanibek Alimkhanuly",
+   "lugar": "Horsens, Dinamarca"
+  },
+  {
    "f": "2027-01-30",
    "h": "",
    "dep": "Box",
@@ -676,12 +751,6 @@
    "f": "2026-12-27",
    "dep": "Básquetbol",
    "comp": "NBA",
-   "e": "Knicks 115-106 Nets"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Básquetbol",
-   "comp": "NBA",
    "e": "Spurs 132-96 Hawks",
    "nota": "Sin Victor Wembanyama (esguince de tobillo)"
   },
@@ -707,37 +776,107 @@
    "nota": "Jonrón de dos carreras de Moisés Gutiérrez; Mexicali gana la serie 2-1"
   },
   {
-   "f": "2026-12-26",
+   "f": "2026-12-27",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16 (Sunday Night Football)",
+   "e": "Jaguars 30-24 Cowboys",
+   "nota": "Jacksonville llega a 11-4; Dallas suma cuatro derrotas seguidas"
+  },
+  {
+   "f": "2026-12-27",
    "dep": "Básquetbol",
    "comp": "NBA",
-   "e": "Pistons 115-106 Bulls"
+   "e": "Warriors 105-104 Timberwolves"
   },
   {
-   "f": "2026-12-26",
+   "f": "2026-12-27",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Lakers 110-98 Grizzlies"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "76ers 119-117 Clippers"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Nuggets 125-102 Pacers"
+  },
+  {
+   "f": "2026-12-27",
    "dep": "Hockey",
    "comp": "NHL",
-   "e": "Hurricanes 8-2 Penguins"
+   "e": "Oilers 4-3 Blue Jackets",
+   "nota": "En tiempo extra; gol de Connor McDavid"
   },
   {
-   "f": "2026-12-26",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Mayos 4-0 Naranjeros",
-   "nota": "Segunda blanqueada seguida de Navojoa; jonrones de Alexis Wilson y José Carlos Ureña"
+   "f": "2026-12-27",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Canadiens 3-2 Stars",
+   "nota": "En tiempo extra"
   },
   {
-   "f": "2026-12-26",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Charros 6-5 Jaguares",
-   "nota": "Jonrón 11 de Julián Ornelas empató en la 8.ª; Charros asegura la serie en Tepic"
+   "f": "2026-12-27",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Rangers 4-2 Blues"
   },
   {
-   "f": "2026-12-26",
+   "f": "2026-12-27",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Ducks 4-3 Avalanche"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Finlandia 5-2 Alemania"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Suecia 5-2 Eslovaquia"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Suiza 3-2 Noruega",
+   "nota": "En tiempo extra"
+  },
+  {
+   "f": "2026-12-27",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
-   "e": "Yaquis 2-1 Águilas",
-   "nota": "Juego 1 de doble cartelera en Mexicali; Águilas ganó el segundo y la serie se define el domingo"
+   "e": "Charros 26-6 Jaguares",
+   "nota": "Récord de carreras de la franquicia; 9 jonrones"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Naranjeros 16-1 Mayos"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Tomateros 5-4 Cañeros",
+   "nota": "Dos jonrones de Joey Meneses; Culiacán recupera el liderato"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Venados 4-3 Algodoneros",
+   "nota": "Mazatlán barre la serie"
   },
   {
    "f": "2026-12-26",
@@ -793,60 +932,6 @@
    "comp": "Premier League · Boxing Day",
    "e": "Hull City 1-1 Liverpool",
    "nota": "Mac Allister abrió el marcador; John Egan empató"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Fútbol",
-   "comp": "Premier League · Boxing Day",
-   "e": "Aston Villa 2-0 Leeds United",
-   "nota": "Villa suma 13 partidos sin perder"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Fútbol",
-   "comp": "Premier League · Boxing Day",
-   "e": "Tottenham 1-0 Bournemouth",
-   "nota": "Gol de James Maddison"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Canadá 7-3 Suiza",
-   "nota": "Triplete de Braeden Cootes en Edmonton"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Canadiens 3-2 Maple Leafs",
-   "nota": "Tiempo extra, gol de Zack Bolduc; Toronto suma 7 derrotas seguidas"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Panthers 4-1 Lightning"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Cañeros 3-2 Tomateros",
-   "nota": "Jonrón de dos carreras de Ramón Urías; Los Mochis, líder con 37-27"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Águilas 9-1 Yaquis",
-   "nota": "Juego 2 de la doble cartelera en Mexicali"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Venados 7-4 Algodoneros"
   }
  ]
 }
