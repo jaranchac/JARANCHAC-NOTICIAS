@@ -1,1 +1,458 @@
-{"actualizado": 1798478197376, "fuente": "Avionio.com", "llegadas": [{"h": "12:00", "f": "AM427", "a": "Aeroméxico", "o": "Miami", "c": "MIA", "e": "Estimado 10:40", "d": "28 dic"}, {"h": "12:00", "f": "DL7953", "a": "Delta Air Lines", "o": "Miami", "c": "MIA", "e": "Estimado 10:40", "d": "28 dic"}, {"h": "12:00", "f": "SK9543", "a": "SAS", "o": "Miami", "c": "MIA", "e": "Estimado 10:40", "d": "28 dic"}, {"h": "12:02", "f": "AA1907", "a": "American Airlines", "o": "Chicago", "c": "ORD", "e": "Estimado 09:03", "d": "28 dic"}, {"h": "12:04", "f": "LXJ608", "a": "Flexjet", "o": "Richmond", "c": "RIC", "e": "Estimado", "d": "28 dic"}, {"h": "12:10", "f": "F82610", "a": "Flair Airlines", "o": "Toronto", "c": "YYZ", "e": "Estimado 12:08", "d": "28 dic"}, {"h": "12:10", "f": "UA1154", "a": "United Airlines", "o": "Washington", "c": "IAD", "e": "Estimado 09:06", "d": "28 dic"}, {"h": "12:13", "f": "TK7473", "a": "Turkish Airlines", "o": "Oaxaca", "c": "OAX", "e": "Aterrizó 10:48", "d": "28 dic"}, {"h": "12:15", "f": "WS2964", "a": "WestJet", "o": "Montreal", "c": "YUL", "e": "Aterrizó 07:38", "d": "28 dic"}, {"h": "12:15", "f": "TS538", "a": "Air Transat", "o": "Montreal", "c": "YUL", "e": "Estimado 11:49", "d": "28 dic"}, {"h": "12:15", "f": "PD7538", "a": "Porter Airlines", "o": "Montreal", "c": "YUL", "e": "Estimado 11:49", "d": "28 dic"}, {"h": "12:18", "f": "F982", "a": "Frontier", "o": "Fort Worth", "c": "DFW", "e": "Aterrizó 09:26", "d": "28 dic"}, {"h": "12:18", "f": "Y42092", "a": "Volaris", "o": "Fort Worth", "c": "DFW", "e": "Aterrizó 09:26", "d": "28 dic"}, {"h": "12:22", "f": "AA1190", "a": "American Airlines", "o": "Fort Worth", "c": "DFW", "e": "Aterrizó 09:40", "d": "28 dic"}, {"h": "12:22", "f": "LXJ591", "a": "Flexjet", "o": "Richmond", "c": "RIC", "e": "Estimado", "d": "28 dic"}, {"h": "12:23", "f": "UA1198", "a": "United Airlines", "o": "Chicago", "c": "ORD", "e": "Estimado 11:36", "d": "28 dic"}, {"h": "12:23", "f": "EK6602", "a": "Emirates", "o": "Chicago", "c": "ORD", "e": "Estimado 11:36", "d": "28 dic"}, {"h": "12:25", "f": "B61495", "a": "JetBlue", "o": "Fort Lauderdale", "c": "FLL", "e": "Cancelado", "d": "28 dic"}, {"h": "12:25", "f": "AD7611", "a": "Azul", "o": "Fort Lauderdale", "c": "FLL", "e": "Cancelado", "d": "28 dic"}, {"h": "12:27", "f": "DL621", "a": "Delta Air Lines", "o": "Nueva York", "c": "JFK", "e": "Estimado 10:26", "d": "28 dic"}, {"h": "12:31", "f": "AA895", "a": "American Airlines", "o": "Charlotte", "c": "CLT", "e": "Cancelado", "d": "28 dic"}, {"h": "12:31", "f": "MAW6610", "a": "Mustique Airways", "o": "Ciudad de Belice", "c": "BZE", "e": "Estimado", "d": "28 dic"}, {"h": "12:32", "f": "AM4594", "a": "Aeroméxico", "o": "Nueva York", "c": "JFK", "e": "Estimado 10:26", "d": "28 dic"}, {"h": "12:32", "f": "KE7609", "a": "Korean Air", "o": "Nueva York", "c": "JFK", "e": "Estimado 10:26", "d": "28 dic"}, {"h": "12:32", "f": "LY4250", "a": "El Al", "o": "Nueva York", "c": "JFK", "e": "Estimado 10:26", "d": "28 dic"}, {"h": "12:35", "f": "UA1052", "a": "United Airlines", "o": "Nueva York", "c": "JFK", "e": "Estimado 09:40", "d": "28 dic"}], "salidas": [{"h": "12:00", "f": "WN8506", "a": "Southwest Airlines", "o": "Orlando", "c": "MCO", "e": "Estimado 12:15", "d": "28 dic"}, {"h": "12:00", "f": "WS2137", "a": "WestJet", "o": "Toronto", "c": "YYZ", "e": "Estimado 12:05", "d": "28 dic"}, {"h": "12:05", "f": "AA1068", "a": "American Airlines", "o": "Fort Worth", "c": "DFW", "e": "Estimado 12:16", "d": "28 dic"}, {"h": "12:05", "f": "AY3714", "a": "Finnair", "o": "Fort Worth", "c": "DFW", "e": "Estimado 12:16", "d": "28 dic"}, {"h": "12:05", "f": "IB4651", "a": "Iberia", "o": "Fort Worth", "c": "DFW", "e": "Estimado 12:16", "d": "28 dic"}, {"h": "12:05", "f": "QR7678", "a": "Qatar Airways", "o": "Fort Worth", "c": "DFW", "e": "Estimado 12:16", "d": "28 dic"}, {"h": "12:05", "f": "DL2499", "a": "Delta Air Lines", "o": "Austin", "c": "AUS", "e": "Estimado 12:23", "d": "28 dic"}, {"h": "12:05", "f": "AM3223", "a": "Aeroméxico", "o": "Austin", "c": "AUS", "e": "Estimado 12:23", "d": "28 dic"}, {"h": "12:05", "f": "SY570", "a": "Sun Country", "o": "Minneapolis/Saint Paul", "c": "MSP", "e": "Cancelado", "d": "28 dic"}, {"h": "12:07", "f": "F9206", "a": "Frontier", "o": "Cleveland", "c": "CLE", "e": "Estimado 12:17", "d": "28 dic"}, {"h": "12:07", "f": "Y42035", "a": "Volaris", "o": "Cleveland", "c": "CLE", "e": "Estimado 12:17", "d": "28 dic"}, {"h": "12:10", "f": "DL1846", "a": "Delta Air Lines", "o": "Detroit", "c": "DTW", "e": "Estimado 12:29", "d": "28 dic"}, {"h": "12:10", "f": "AF5615", "a": "Air France", "o": "Detroit", "c": "DTW", "e": "Estimado 12:29", "d": "28 dic"}, {"h": "12:10", "f": "AM3853", "a": "Aeroméxico", "o": "Detroit", "c": "DTW", "e": "Estimado 12:29", "d": "28 dic"}, {"h": "12:10", "f": "VS2725", "a": "Virgin Atlantic", "o": "Detroit", "c": "DTW", "e": "Estimado 12:29", "d": "28 dic"}, {"h": "12:15", "f": "SY556", "a": "Sun Country", "o": "Milwaukee", "c": "MKE", "e": "Estimado 12:25", "d": "28 dic"}, {"h": "12:15", "f": "VB2062", "a": "Viva", "o": "Querétaro", "c": "QRO", "e": "Estimado 12:25", "d": "28 dic"}, {"h": "12:15", "f": "AV6778", "a": "Avianca", "o": "Querétaro", "c": "QRO", "e": "Estimado 12:25", "d": "28 dic"}, {"h": "12:15", "f": "VB8005", "a": "Viva", "o": "Ciudad Juárez", "c": "CJS", "e": "Estimado 12:25", "d": "28 dic"}, {"h": "12:16", "f": "AM527", "a": "Aeroméxico", "o": "Ciudad de México", "c": "MEX", "e": "Estimado 12:26", "d": "28 dic"}, {"h": "12:16", "f": "DL8003", "a": "Delta Air Lines", "o": "Ciudad de México", "c": "MEX", "e": "Estimado 12:26", "d": "28 dic"}, {"h": "12:16", "f": "LA7520", "a": "LATAM", "o": "Ciudad de México", "c": "MEX", "e": "Estimado 12:26", "d": "28 dic"}, {"h": "12:20", "f": "DL1963", "a": "Delta Air Lines", "o": "Atlanta", "c": "ATL", "e": "Estimado 12:43", "d": "28 dic"}, {"h": "12:20", "f": "AF8645", "a": "Air France", "o": "Atlanta", "c": "ATL", "e": "Estimado 12:43", "d": "28 dic"}, {"h": "12:20", "f": "AM3843", "a": "Aeroméxico", "o": "Atlanta", "c": "ATL", "e": "Estimado 12:43", "d": "28 dic"}]}
+{
+ "actualizado": 1798485333766,
+ "fuente": "Avionio.com",
+ "llegadas": [
+  {
+   "h": "14:00",
+   "f": "B61851",
+   "a": "JetBlue Airways",
+   "o": "Nueva York",
+   "c": "JFK",
+   "e": "Estimado 13:23",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:00",
+   "f": "F82616",
+   "a": "Flair Airlines",
+   "o": "Toronto",
+   "c": "YYZ",
+   "e": "Estimado 13:51",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:00",
+   "f": "VB2165",
+   "a": "Viva",
+   "o": "Monterrey",
+   "c": "MTY",
+   "e": "Aterrizó 12:40",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:03",
+   "f": "UA1119",
+   "a": "United Airlines",
+   "o": "Denver",
+   "c": "DEN",
+   "e": "Aterrizó 10:28",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:03",
+   "f": "AC5049",
+   "a": "Air Canada",
+   "o": "Denver",
+   "c": "DEN",
+   "e": "Aterrizó 10:28",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:04",
+   "f": "DL1881",
+   "a": "Delta Air Lines",
+   "o": "Minneapolis/Saint Paul",
+   "c": "MSP",
+   "e": "Estimado 10:24",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:04",
+   "f": "PD765",
+   "a": "Porter Airlines",
+   "o": "Toronto",
+   "c": "YYZ",
+   "e": "Estimado 11:24",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:04",
+   "f": "TS7053",
+   "a": "Air Transat",
+   "o": "Toronto",
+   "c": "YYZ",
+   "e": "Estimado 11:24",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:06",
+   "f": "Y43503",
+   "a": "Volaris",
+   "o": "León/Guanajuato",
+   "c": "BJX",
+   "e": "Aterrizó 12:35",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:06",
+   "f": "CM3190",
+   "a": "Copa Airlines",
+   "o": "León/Guanajuato",
+   "c": "BJX",
+   "e": "Aterrizó 12:35",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:06",
+   "f": "F96503",
+   "a": "Frontier Airlines",
+   "o": "León/Guanajuato",
+   "c": "BJX",
+   "e": "Aterrizó 12:35",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:07",
+   "f": "DL578",
+   "a": "Delta Air Lines",
+   "o": "Detroit",
+   "c": "DTW",
+   "e": "Aterrizó 10:25",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:07",
+   "f": "AM5035",
+   "a": "Aeromexico",
+   "o": "Detroit",
+   "c": "DTW",
+   "e": "Aterrizó 10:25",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:07",
+   "f": "KE7640",
+   "a": "Korean Air",
+   "o": "Detroit",
+   "c": "DTW",
+   "e": "Aterrizó 10:25",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:07",
+   "f": "SIY650",
+   "a": "Executive Aviation Corporation",
+   "o": "Stuart",
+   "c": "SUA",
+   "e": "Cancelado",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:07",
+   "f": "Y4102",
+   "a": "Volaris",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Aterrizó 12:08",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:07",
+   "f": "F96102",
+   "a": "Frontier Airlines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Aterrizó 12:08",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:07",
+   "f": "IB9005",
+   "a": "Iberia",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Aterrizó 12:08",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:15",
+   "f": "AM5088",
+   "a": "Aeromexico",
+   "o": "Minneapolis/Saint Paul",
+   "c": "MSP",
+   "e": "Estimado 10:24",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:15",
+   "f": "AA2874",
+   "a": "American Airlines",
+   "o": "Fort Worth",
+   "c": "DFW",
+   "e": "Estimado 12:00",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:15",
+   "f": "JL7216",
+   "a": "Jet Linx Aviation",
+   "o": "Fort Worth",
+   "c": "DFW",
+   "e": "Estimado 12:00",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:20",
+   "f": "AC1302",
+   "a": "Air Canada",
+   "o": "Quebec",
+   "c": "YQB",
+   "e": "Estimado 10:35",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:20",
+   "f": "VB2025",
+   "a": "Viva",
+   "o": "Puebla",
+   "c": "PBC",
+   "e": "Estimado 14:00",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:20",
+   "f": "AV6781",
+   "a": "Avianca",
+   "o": "Puebla",
+   "c": "PBC",
+   "e": "Estimado 14:00",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:25",
+   "f": "WS2412",
+   "a": "WestJet",
+   "o": "Regina",
+   "c": "YQR",
+   "e": "Cancelado",
+   "d": "28 dic"
+  }
+ ],
+ "salidas": [
+  {
+   "h": "14:00",
+   "f": "9N6611",
+   "a": "Tropic Air",
+   "o": "Belice",
+   "c": "BZE",
+   "e": "Estimado 14:10",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:00",
+   "f": "H12272",
+   "a": "Hahn Air Systems",
+   "o": "Belice",
+   "c": "BZE",
+   "e": "Estimado 14:10",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:00",
+   "f": "MAW6611",
+   "a": "Mustique Airways",
+   "o": "Belice",
+   "c": "BZE",
+   "e": "Estimado 14:10",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:00",
+   "f": "Q46611",
+   "a": "Euroairlines",
+   "o": "Belice",
+   "c": "BZE",
+   "e": "Estimado",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:03",
+   "f": "CM326",
+   "a": "Copa Airlines",
+   "o": "Ciudad de Panamá",
+   "c": "PTY",
+   "e": "Estimado 14:15",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:04",
+   "f": "UA1051",
+   "a": "United Airlines",
+   "o": "Nueva York",
+   "c": "EWR",
+   "e": "Estimado 14:45",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:15",
+   "f": "DL2011",
+   "a": "Delta Air Lines",
+   "o": "Minneapolis/Saint Paul",
+   "c": "MSP",
+   "e": "Estimado 14:31",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:15",
+   "f": "AM3229",
+   "a": "Aeromexico",
+   "o": "Minneapolis/Saint Paul",
+   "c": "MSP",
+   "e": "Estimado 14:31",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:15",
+   "f": "KL7677",
+   "a": "KLM Royal Dutch Airlines",
+   "o": "Minneapolis/Saint Paul",
+   "c": "MSP",
+   "e": "Estimado 14:31",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:15",
+   "f": "F987",
+   "a": "Frontier Airlines",
+   "o": "San Luis",
+   "c": "STL",
+   "e": "Estimado 14:15",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:15",
+   "f": "Y42013",
+   "a": "Volaris",
+   "o": "San Luis",
+   "c": "STL",
+   "e": "Estimado 14:15",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:16",
+   "f": "AM533",
+   "a": "Aeromexico",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Estimado 14:26",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:16",
+   "f": "DL9044",
+   "a": "Delta Air Lines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Estimado 14:26",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:27",
+   "f": "AA2219",
+   "a": "American Airlines",
+   "o": "Fort Worth",
+   "c": "DFW",
+   "e": "Estimado 15:03",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:30",
+   "f": "TK181",
+   "a": "Turkish Airlines",
+   "o": "Estambul",
+   "c": "IST",
+   "e": "Estimado 14:44",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:30",
+   "f": "CA7563",
+   "a": "Air China",
+   "o": "Estambul",
+   "c": "IST",
+   "e": "Estimado 14:44",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:32",
+   "f": "AA1210",
+   "a": "American Airlines",
+   "o": "Charlotte",
+   "c": "CLT",
+   "e": "Estimado 16:17",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:35",
+   "f": "AA215",
+   "a": "American Airlines",
+   "o": "Chicago",
+   "c": "ORD",
+   "e": "Estimado 17:54",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:35",
+   "f": "DL626",
+   "a": "Delta Air Lines",
+   "o": "Boston",
+   "c": "BOS",
+   "e": "Estimado 14:55",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:35",
+   "f": "AM5082",
+   "a": "Aeromexico",
+   "o": "Boston",
+   "c": "BOS",
+   "e": "Estimado 14:55",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:35",
+   "f": "KL6863",
+   "a": "KLM Royal Dutch Airlines",
+   "o": "Boston",
+   "c": "BOS",
+   "e": "Estimado 14:55",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:35",
+   "f": "VB2044",
+   "a": "Viva",
+   "o": "León/Guanajuato",
+   "c": "BJX",
+   "e": "Estimado 14:45",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:35",
+   "f": "AV6770",
+   "a": "Avianca",
+   "o": "León/Guanajuato",
+   "c": "BJX",
+   "e": "Estimado 14:45",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:36",
+   "f": "AM535",
+   "a": "Aeromexico",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Estimado 14:56",
+   "d": "28 dic"
+  },
+  {
+   "h": "14:36",
+   "f": "DL8066",
+   "a": "Delta Air Lines",
+   "o": "Ciudad de México",
+   "c": "MEX",
+   "e": "Estimado 14:56",
+   "d": "28 dic"
+  }
+ ]
+}
