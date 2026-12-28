@@ -1,124 +1,7 @@
 {
- "actualizado": 1798370175790,
- "fuente": "ESPN, CBS Sports, NCAA.com, Yahoo Sports, VAVEL, NewsBreak/AP, Legz (NHL), Luz Noticias, PSN, Momento Deportivo RD, Los Noticieristas, 365Scores (LMP), Sports Illustrated (Premier League), Premier League, LaLiga, Juventus.com, NFL.com, NBA.com, Récord, Superluchas, Daily Faceoff, Tennis Tour Calendar, Fox Sports",
+ "actualizado": 1798431681449,
+ "fuente": "ESPN, NFL.com, Bleacher Report, NBC Sports, Sky Sports, RTÉ, NHL.com, Boston Globe, VAVEL, Luz Noticias, PSN, El Sureste, Claro Sports, CBS Sports, Premier League, LaLiga, NBA.com, Récord, Superluchas, Tennis Tour Calendar, Fox Sports",
  "agenda": [
-  {
-   "f": "2026-12-27",
-   "h": "09:00",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Coventry City vs Chelsea",
-   "lugar": "Coventry",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "11:30",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Manchester United vs Nottingham Forest",
-   "lugar": "Mánchester",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "13:00",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "Patriots de Nueva Inglaterra vs Jets de Nueva York",
-   "lugar": "East Rutherford",
-   "tv": "CBS"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "14:00",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Crystal Palace vs Arsenal",
-   "lugar": "Londres",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "15:30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Thunder de Oklahoma City vs Rockets de Houston",
-   "lugar": "Toyota Center, Houston",
-   "nota": "14:30 h de Houston"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "16:25",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "49ers de San Francisco vs Chiefs de Kansas City",
-   "lugar": "Kansas City",
-   "tv": "CBS"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "18:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Nets de Brooklyn vs Knicks de Nueva York",
-   "lugar": "Madison Square Garden, Nueva York",
-   "nota": "Hora convertida desde UTC"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "19:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Hawks de Atlanta vs Spurs de San Antonio",
-   "lugar": "Frost Bank Center, San Antonio",
-   "nota": "Hora convertida desde UTC"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "20:20",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Sunday Night Football)",
-   "e": "Jaguars de Jacksonville vs Cowboys de Dallas",
-   "lugar": "Arlington",
-   "tv": "NBC/Peacock"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "20:30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Timberwolves de Minnesota vs Warriors de Golden State",
-   "lugar": "Chase Center, San Francisco",
-   "nota": "Hora convertida desde UTC"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "21:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Grizzlies de Memphis vs Lakers de Los Ángeles",
-   "lugar": "Crypto.com Arena, Los Ángeles",
-   "nota": "Hora convertida desde UTC; misma hora: 76ers vs Clippers"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "",
-   "dep": "Dardos",
-   "comp": "Mundial de Dardos PDC 2026/27",
-   "e": "Se reanuda el Mundial tras la pausa navideña",
-   "lugar": "Alexandra Palace, Londres",
-   "nota": "Final el 3 de enero"
-  },
-  {
-   "f": "2026-12-27",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Yaquis vs Águilas (juego decisivo de la serie), Algodoneros vs Venados, Tomateros vs Cañeros, Naranjeros vs Mayos, Charros vs Jaguares",
-   "lugar": "",
-   "nota": "Cierre de series de fin de semana"
-  },
   {
    "f": "2026-12-28",
    "h": "14:00",
@@ -592,6 +475,14 @@
    "lugar": "San Juan, Puerto Rico"
   },
   {
+   "f": "2027-01-09",
+   "h": "",
+   "dep": "Box",
+   "comp": "Título interino superpluma CMB",
+   "e": "Ryan Garner vs James Dickens",
+   "lugar": "Bournemouth, Reino Unido"
+  },
+  {
    "f": "2027-01-10",
    "h": "",
    "dep": "Fútbol",
@@ -618,6 +509,15 @@
    "lugar": "Autódromo Hermanos Rodríguez, Ciudad de México"
   },
   {
+   "f": "2027-01-16",
+   "h": "",
+   "dep": "Fútbol",
+   "comp": "Liga de Expansión MX · Clausura 2027, Jornada 1",
+   "e": "Cancún FC vs Dorados de Sinaloa",
+   "lugar": "Estadio Andrés Quintana Roo, Cancún",
+   "nota": "Programado a las 20:00 h (horario publicado sin zona); debut de Cancún FC"
+  },
+  {
    "f": "2027-01-17",
    "h": "",
    "dep": "Tenis",
@@ -634,6 +534,14 @@
    "e": "Arranca la temporada en PGA West (The American Express)",
    "lugar": "La Quinta, California",
    "nota": "Por primera vez en décadas no hay gira en Hawái"
+  },
+  {
+   "f": "2027-01-30",
+   "h": "",
+   "dep": "Box",
+   "comp": "Título pesado OMB",
+   "e": "Daniel Dubois vs Joseph Parker",
+   "lugar": "Mánchester, Reino Unido"
   },
   {
    "f": "2027-01-31",
@@ -682,6 +590,123 @@
  ],
  "resultados": [
   {
+   "f": "2026-12-27",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Coventry City 1-3 Chelsea",
+   "nota": "Triplete de João Pedro"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Manchester United 2-0 Nottingham Forest",
+   "nota": "Goles de Tielemans y Rashford; el United sale de la zona de descenso"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Crystal Palace 1-1 Arsenal",
+   "nota": "Havertz abrió el marcador y Axel Disasi empató"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Jets 34-0 Patriots",
+   "nota": "Cade Klubnik lanzó dos pases de anotación tras entrar por el lesionado Geno Smith"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Chiefs 20-9 49ers",
+   "nota": "Dos pases de anotación de Patrick Mahomes"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Raiders 16-10 Titans"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Buccaneers 26-9 Falcons",
+   "nota": "Sean Tucker corrió 125 yardas"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Panthers 16-6 Steelers",
+   "nota": "La defensa de Carolina hizo cinco intercepciones"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Ravens 23-20 Browns",
+   "nota": "Tiempo extra; gol de campo de 44 yardas de Tyler Loop"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Chargers 22-20 Dolphins",
+   "nota": "Gol de campo de Cameron Dicker para el triunfo"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 16",
+   "e": "Saints 41-16 Cardinals",
+   "nota": "Spencer Rattler lanzó tres pases de anotación"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Thunder 119-102 Rockets",
+   "nota": "Jared McCain, 29 puntos"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Knicks 115-106 Nets"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Spurs 132-96 Hawks",
+   "nota": "Sin Victor Wembanyama (esguince de tobillo)"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Blackhawks 3-1 Flyers",
+   "nota": "Doblete de Frank Nazar en el tercer periodo"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Chequia 4-1 Letonia",
+   "nota": "Segundo triunfo de Chequia"
+  },
+  {
+   "f": "2026-12-27",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Águilas 5-3 Yaquis",
+   "nota": "Jonrón de dos carreras de Moisés Gutiérrez; Mexicali gana la serie 2-1"
+  },
+  {
    "f": "2026-12-26",
    "dep": "Básquetbol",
    "comp": "NBA",
@@ -689,47 +714,9 @@
   },
   {
    "f": "2026-12-26",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Nets 113-110 Pelicans"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Pacers 118-114 Jazz"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Magic 94-84 Raptors",
-   "nota": "Orlando remontó"
-  },
-  {
-   "f": "2026-12-26",
    "dep": "Hockey",
    "comp": "NHL",
    "e": "Hurricanes 8-2 Penguins"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Capitals 6-4 Blue Jackets"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Sharks 4-3 Golden Knights",
-   "nota": "En tanda de penales"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Kings 4-0 Mammoth"
   },
   {
    "f": "2026-12-26",
@@ -757,13 +744,6 @@
    "dep": "Futbol americano",
    "comp": "NCAA · Fenway Bowl",
    "e": "James Madison 31-17 Pittsburgh"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Futbol americano",
-   "comp": "NCAA · 68 Ventures Bowl",
-   "e": "Marshall 41-24 Central Michigan",
-   "nota": "TJ Lester encabezó a Marshall"
   },
   {
    "f": "2026-12-26",
@@ -830,18 +810,6 @@
   },
   {
    "f": "2026-12-26",
-   "dep": "Fútbol",
-   "comp": "Premier League · Boxing Day",
-   "e": "Fulham 0-4 Brighton"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Fútbol",
-   "comp": "Premier League · Boxing Day",
-   "e": "Everton 0-2 Sunderland"
-  },
-  {
-   "f": "2026-12-26",
    "dep": "Hockey",
    "comp": "Mundial Juvenil IIHF Sub-20 2027",
    "e": "Canadá 7-3 Suiza",
@@ -862,93 +830,23 @@
   },
   {
    "f": "2026-12-26",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Hornets 111-107 Hawks",
-   "nota": "Tercera victoria seguida de Charlotte"
-  },
-  {
-   "f": "2026-12-26",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
    "e": "Cañeros 3-2 Tomateros",
    "nota": "Jonrón de dos carreras de Ramón Urías; Los Mochis, líder con 37-27"
   },
   {
-   "f": "2026-12-25",
+   "f": "2026-12-26",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
-   "e": "Tomateros 8-7 Cañeros",
-   "nota": "Culiacán vino de atrás"
+   "e": "Águilas 9-1 Yaquis",
+   "nota": "Juego 2 de la doble cartelera en Mexicali"
   },
   {
-   "f": "2026-12-25",
-   "dep": "Básquetbol",
-   "comp": "NBA · Juegos de Navidad",
-   "e": "Nuggets 116-108 Warriors",
-   "nota": "Triple-doble de Nikola Jokic"
-  },
-  {
-   "f": "2026-12-25",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Navidad)",
-   "e": "Seahawks 20-13 Rams"
-  },
-  {
-   "f": "2026-12-25",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Navidad)",
-   "e": "Bears 21-19 Packers",
-   "nota": "Chicago amarró su boleto a playoffs; D'Andre Swift y Kyle Monangai corrieron 117 yardas en la segunda mitad"
-  },
-  {
-   "f": "2026-12-25",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Navidad)",
-   "e": "Bills 24-20 Broncos",
-   "nota": "Pase de anotación de Josh Allen a DJ Moore para el triunfo; Buffalo mantiene el 1.er lugar de la AFC"
-  },
-  {
-   "f": "2026-12-25",
-   "dep": "Básquetbol",
-   "comp": "NBA · Juegos de Navidad",
-   "e": "Spurs 93-91 Knicks",
-   "nota": "Victor Wembanyama, 41 puntos y 13 rebotes"
-  },
-  {
-   "f": "2026-12-25",
-   "dep": "Básquetbol",
-   "comp": "NBA · Juegos de Navidad",
-   "e": "Celtics 131-85 Heat",
-   "nota": "Jayson Tatum: 30 puntos y 10 asistencias"
-  },
-  {
-   "f": "2026-12-25",
-   "dep": "Básquetbol",
-   "comp": "NBA · Juegos de Navidad",
-   "e": "76ers 126-104 Lakers",
-   "nota": "Tyrese Maxey, 29 puntos"
-  },
-  {
-   "f": "2026-12-25",
-   "dep": "Básquetbol",
-   "comp": "NBA · Juegos de Navidad",
-   "e": "Thunder 114-107 Timberwolves",
-   "nota": "Shai Gilgeous-Alexander, 38 puntos"
-  },
-  {
-   "f": "2026-12-25",
+   "f": "2026-12-26",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
-   "e": "Charros 4-0 Jaguares",
-   "nota": "Jonrón de José Ángel Cecena en Tepic"
-  },
-  {
-   "f": "2026-12-25",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Mayos 2-0 Naranjeros",
-   "nota": "Jonrones de Carlos De La Cruz y Ramón Mendoza en la 7.ª"
+   "e": "Venados 7-4 Algodoneros"
   }
  ]
 }
