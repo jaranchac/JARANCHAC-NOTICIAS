@@ -1,51 +1,7 @@
 {
- "actualizado": 1798456862067,
- "fuente": "ESPN, NFL.com, Bleacher Report, NBC Sports, Sky Sports, RTÉ, NHL.com, Boston Globe, VAVEL, Luz Noticias, PSN, El Sureste, Claro Sports, CBS Sports, Premier League, LaLiga, NBA.com, Récord, Superluchas, Tennis Tour Calendar, Fox Sports, Yahoo Sports, Hockey.com, CHL, LMP, Los Noticieristas, Hoops Nightly, SportBusy, footballdb, Football Web Pages",
+ "actualizado": 1798518024331,
+ "fuente": "ESPN, NFL.com, Bleacher Report, NBC Sports, Sky Sports, RTÉ, NHL.com, Boston Globe, VAVEL, Luz Noticias, PSN, El Sureste, Claro Sports, CBS Sports, Premier League, LaLiga, NBA.com, Récord, Superluchas, Tennis Tour Calendar, Fox Sports, Yahoo Sports, Hockey.com, CHL, LMP, Los Noticieristas, Hoops Nightly, SportBusy, footballdb, Football Web Pages, Washington Times, CBC, USA Hockey, Momento Deportivo, Proyecto Puente",
  "agenda": [
-  {
-   "f": "2026-12-28",
-   "h": "14:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Military Bowl",
-   "e": "Virginia Tech vs Army",
-   "lugar": "Annapolis, Maryland",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-28",
-   "h": "16:30",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Eslovaquia vs Estados Unidos",
-   "lugar": "Alberta, Canadá",
-   "nota": "14:30 h de Alberta"
-  },
-  {
-   "f": "2026-12-28",
-   "h": "17:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Holiday Bowl",
-   "e": "Duke vs (16) Arizona",
-   "lugar": "San Diego",
-   "tv": "CW"
-  },
-  {
-   "f": "2026-12-28",
-   "h": "19:00",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Canadá vs Letonia",
-   "lugar": "Rogers Place, Edmonton",
-   "nota": "17:00 h de Alberta"
-  },
-  {
-   "f": "2026-12-28",
-   "h": "20:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Cavaliers vs Celtics",
-   "lugar": "TD Garden, Boston"
-  },
   {
    "f": "2026-12-28",
    "h": "20:15",
@@ -69,7 +25,7 @@
    "h": "",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
-   "e": "Los Mochis en Guasave, Nayarit en Hermosillo, Mazatlán en Obregón, Navojoa en Culiacán y Mexicali en Jalisco",
+   "e": "Mexicali en Jalisco, Navojoa en Culiacán, Mazatlán en Obregón, Los Mochis en Guasave y Nayarit en Hermosillo",
    "lugar": "",
    "nota": "Última semana de la temporada regular"
   },
@@ -221,7 +177,7 @@
    "comp": "Liga Mexicana del Pacífico",
    "e": "Cierre de la temporada regular 2026-27",
    "lugar": "",
-   "nota": "Playoffs al mejor de 7 juegos; calendario por confirmar"
+   "nota": "Los playoffs arrancan el 2 de enero"
   },
   {
    "f": "2026-12-31",
@@ -291,7 +247,7 @@
    "dep": "Hockey",
    "comp": "NHL · Winter Classic 2027",
    "e": "Avalanche de Colorado vs Mammoth de Utah",
-   "lugar": "",
+   "lugar": "Rice-Eccles Stadium, Salt Lake City",
    "nota": "Al aire libre, en Nochevieja; hora por confirmar"
   },
   {
@@ -388,6 +344,14 @@
    "comp": "AAA · Función especial",
    "e": "Rey Mysterio, Dominik Mysterio, El Grande Americano, Omos y más",
    "lugar": "Arena GNP Seguros, Acapulco"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico · Playoffs",
+   "e": "Arranca la primera ronda de playoffs",
+   "nota": "Del 2 al 10 de enero, a siete juegos; los ocho mejores del rol regular"
   },
   {
    "f": "2027-01-03",
@@ -559,6 +523,14 @@
    "nota": "Programado a las 20:00 h (horario publicado sin zona); antes, Toluca vs Puebla"
   },
   {
+   "f": "2027-01-12",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico · Semifinales",
+   "e": "Arrancan las semifinales",
+   "nota": "Del 12 al 20 de enero"
+  },
+  {
    "f": "2027-01-16",
    "h": "20:00",
    "dep": "MMA",
@@ -601,6 +573,14 @@
    "e": "Arranca la temporada en PGA West (The American Express)",
    "lugar": "La Quinta, California",
    "nota": "Por primera vez en décadas no hay gira en Hawái"
+  },
+  {
+   "f": "2027-01-22",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico · Gran final",
+   "e": "Arranca la Gran Final de la LMP",
+   "nota": "Del 22 al 30 de enero; el campeón va a la Serie del Caribe Hermosillo 2027"
   },
   {
    "f": "2027-01-23",
@@ -664,6 +644,53 @@
   }
  ],
  "resultados": [
+  {
+   "f": "2026-12-28",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Military Bowl",
+   "e": "Army 34-18 Virginia Tech",
+   "nota": "Bajo viento y lluvia en Annapolis"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Holiday Bowl",
+   "e": "(16) Arizona 24-14 Duke",
+   "nota": "Arizona llega a 10 victorias"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Estados Unidos 4-3 Eslovaquia",
+   "nota": "Gol de Wyatt Cullen en el tercer periodo"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Canadá 8-1 Letonia",
+   "nota": "Triplete de Schultz en Edmonton"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Celtics 134-120 Cavaliers",
+   "nota": "12 triunfos seguidos de Boston"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Red Wings 6-2 Sabres"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Capitals 4-2 Oilers"
+  },
   {
    "f": "2026-12-27",
    "dep": "Fútbol",
@@ -883,55 +910,6 @@
    "dep": "Futbol americano",
    "comp": "NCAA · Fenway Bowl",
    "e": "James Madison 31-17 Pittsburgh"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Cactus Bowl",
-   "e": "UCF 24-3 Minnesota",
-   "nota": "UCF cortó la racha de 9 bowls ganados de Minnesota"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "Commanders 17-10 Vikings",
-   "nota": "Washington remontó con 17 puntos seguidos e interceptó a Kirk Cousins en zona roja; sigue vivo rumbo a playoffs"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "Bengals 41-23 Colts",
-   "nota": "En Indianápolis"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Pinstripe Bowl",
-   "e": "Northwestern 20-14 Virginia",
-   "nota": "Yankee Stadium; Northwestern cierra 8-5"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Duke's Mayo Bowl",
-   "e": "Illinois 35-14 North Carolina",
-   "nota": "Tres pases de anotación de Dane Eisenmenger"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Fútbol",
-   "comp": "Premier League · Boxing Day",
-   "e": "Newcastle 1-2 Manchester City",
-   "nota": "Golazo de Jérémy Doku"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Fútbol",
-   "comp": "Premier League · Boxing Day",
-   "e": "Hull City 1-1 Liverpool",
-   "nota": "Mac Allister abrió el marcador; John Egan empató"
   }
  ]
 }
