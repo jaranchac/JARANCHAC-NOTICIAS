@@ -1,554 +1,638 @@
 [
-{
-"t": "Cruz Azul Clausura 2027",
-"v": "2026-12-28",
-"r": "^(?!.*(campeon|final|apertura|gano|ganador))(?=.*cruz azul)(?=.*(juega|jugara|calendario|debut|primer|partido|clausura))",
-"a": "⚽ Cruz Azul en el Clausura 2027: inicia el viernes 8 de enero visitando a FC Juárez (21:00 hora del centro de México), luego recibe al Pachuca el 16 de enero, visita al Atlante el 22 y recibe al Necaxa el 31. Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
-},
-{
-"t": "FMM digital turistas",
-"v": "2026-12-28",
-"r": "\\b(fmm|fmmd)\\b|forma migratoria|permiso migratorio|formulario migratorio",
-"a": "🛂 Si llegas a México por avión como turista, no llenas la FMM antes del vuelo: un agente de Migración revisa tu pasaporte al llegar, fija los días de estancia (máximo 180) y puedes descargar tu FMM digital con código QR en el portal del INM. Pueden pedirte boleto de regreso y hospedaje; confirma requisitos en inm.gob.mx."
-},
-{
-"t": "Tren Maya a Palenque",
-"v": "2026-12-28",
-"r": "^(?=.*tren maya)(?=.*palenque)",
-"a": "🚆 Tren Maya Cancún–Palenque: según Crónica (octubre de 2026), la tarifa Internacional es de 2,226 pesos en clase Turista; Premier cuesta más. Los precios cambian por temporada y categoría: confirma tarifa y duración al comprar en trenmaya.mx."
-},
-{
-"t": "vuelos desde Chicago",
-"v": "2026-12-28",
-"r": "^(?=.*chicago)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)|aerolinea))",
-"a": "✈️ Hay vuelos directos de Chicago O'Hare (ORD) a Cancún con American, United y Frontier; el trayecto ronda las 4 horas. Las rutas y los horarios cambian por temporada: revisa en la aerolínea o en ASUR antes de reservar."
-},
-{
-"t": "capitales Latinoamérica",
-"v": "2026-12-28",
-"r": "capital (de |del )?(brasil|argentina|colombia|chile|peru|cuba|venezuela|ecuador|uruguay|bolivia|paraguay)\\b",
-"a": "🌎 Capitales de Latinoamérica: Brasil, Brasilia; Argentina, Buenos Aires; Colombia, Bogotá; Chile, Santiago; Perú, Lima; Ecuador, Quito; Uruguay, Montevideo; Venezuela, Caracas; Cuba, La Habana; Bolivia, La Paz (sede de gobierno) y Sucre (capital constitucional); Paraguay, Asunción."
-},
-{
-"t": "Semana Santa 2027",
-"v": "2026-12-28",
-"r": "semana santa",
-"a": "✝️ Semana Santa 2027: el Domingo de Ramos es el 21 de marzo y el Domingo de Pascua el 28 de marzo, así que el Viernes Santo cae el 26 de marzo. Es temporada alta en playas como Cancún; reserva hospedaje y vuelos con anticipación."
-},
-{
-"t": "cena de Nochevieja",
-"v": "2026-12-28",
-"r": "(cena|comida|que se come|platillos?|menu).*(nochevieja|fin de ano|ano nuevo|31 de diciembre)|(nochevieja).*(cena|comer|comida)",
-"a": "🍽️ Cena de fin de año en México: es común el bacalao a la vizcaína, pavo o pierna de cerdo, romeritos con tortitas de camarón y ponche. A las 12 campanadas se comen 12 uvas, una por deseo. Cada familia y región tiene su menú."
-},
-{
-"t": "Playa del Carmen a Tulum",
-"v": "2026-12-28",
-"r": "^(?=.*playa del carmen)(?=.*tulum)(?=.*(llego|llegar|ir |voy|colectivo|autobus|ado|transporte|cuanto tarda))",
-"a": "🚐 De Playa del Carmen a Tulum son unos 60 km por la carretera 307: puedes ir en colectivo (salen de la zona de la calle 2 y de Av. 20 en Playa), en autobús ADO o en taxi. El viaje toma cerca de una hora; los precios cambian, confírmalos al abordar."
-},
-{
-"t": "Akumal",
-"v": "2026-12-28",
-"r": "akumal",
-"a": "🐢 Akumal está en la Riviera Maya, entre Playa del Carmen y Tulum, a cerca de 100 km de Cancún por la carretera 307. Se llega en auto, colectivo o taxi; es famoso por nadar con tortugas marinas. Usa guías autorizados, no toques a los animales y usa bloqueador biodegradable. Confirma reglas y costos en el lugar."
-},
-{
-"t": "Sargazo estado",
-"v": "2026-12-27",
-"r": "sargazo",
-"a": "🌿 Sargazo: a finales de diciembre de 2026 los frentes fríos mantienen las playas del norte de Quintana Roo (Cancún, Isla Mujeres, Puerto Morelos) en niveles bajos, según monitoreos reportados por medios locales. La temporada fuerte suele ser de primavera a verano y para 2027 se prevé alta presencia; revisa el semáforo del sargazo antes de viajar."
-},
-{
-"t": "América Liga MX",
-"v": "2026-12-27",
-"r": "^(?=.*america)(?!.*(chivas|clasico|femenil|sudamerica|latina|norte|centro)).*(cuando|juega|partido|debut|calendario|jornada)",
-"a": "⚽ En el Clausura 2027 el América debuta el sábado 9 de enero a las 19:00 vs. Necaxa (local), luego visita a Tijuana el 15 de enero (21:00) y recibe a León el 23 de enero (19:00). Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
-},
-{
-"t": "Valladolid transporte",
-"v": "2026-12-27",
-"r": "^(?=.*valladolid)(?=.*(llego|llegar|ir de|ruta|autobus|ado|distancia|cuanto (tarda|dura|se hace)|como voy))",
-"a": "🚌 De Cancún a Valladolid, Yucatán, hay unos 160 km por la carretera 180D: en auto son cerca de 2 horas y también hay autobuses (ADO y otras líneas). Es buena base para visitar Chichén Itzá (a unos 40 km) y Ek Balam. Horarios y tarifas cambian: confírmalos con la línea."
-},
-{
-"t": "Valladolid qué hacer",
-"v": "2026-12-27",
-"r": "valladolid",
-"a": "🏛️ En Valladolid, Yucatán, visita el cenote Zací en el centro, el Convento de San Bernardino de Siena, la Calzada de los Frailes y el parque central. Cerca están Ek Balam, Chichén Itzá y los cenotes de la zona. Es un pueblo mágico con buena comida yucateca."
-},
-{
-"t": "Candelaria tamales",
-"v": "2026-12-27",
-"r": "candelaria|2 de febrero.*tamales",
-"a": "🫔 El Día de la Candelaria es el 2 de febrero: quien encontró un muñequito del Niño Dios en la Rosca de Reyes (6 de enero) invita tamales y atole. También se acostumbra llevar a bendecir al Niño Dios a misa y vestirlo."
-},
-{
-"t": "Receta mole poblano",
-"v": "2026-12-27",
-"r": "^(?=.*\\bmole\\b)(?=.*(poblano|receta|como (hacer|preparar|se hace)))",
-"a": "🍫 Mole poblano (8 porciones): tuesta y fríe 6 chiles (mulato, ancho y pasilla), ajonjolí, almendras, cacahuates, pasas, canela, clavo, pimienta, 1 plátano y 1 tortilla. Licúa con jitomate y 40 g de chocolate de mesa, fríe la pasta, diluye con 1.5 L de caldo de pollo y cuece 40 min a fuego bajo con sal y azúcar. Sirve sobre pollo cocido."
-},
-{
-"t": "Puerto Morelos",
-"v": "2026-12-27",
-"r": "puerto morelos",
-"a": "🐠 Puerto Morelos es un pueblo tranquilo unos 35 km al sur de Cancún, famoso por su arrecife (parte del Sistema Arrecifal Mesoamericano) para hacer snorkel, su plaza frente al mar, el Jardín Botánico Dr. Alfredo Barrera y el ferry a Cozumel. Se llega en colectivo o auto por la carretera 307."
-},
-{
-"t": "Flamencos Yucatán",
-"v": "2026-12-27",
-"r": "flamenco|rio lagartos|celestun",
-"a": "🦩 Para ver flamencos en Yucatán ve a Río Lagartos (unas 3 a 4 horas de Cancún) o a Celestún (cerca de Mérida), con paseos en lancha. Hay flamencos casi todo el año; los meses secos suelen ser buenos. Reserva con un guía local y confirma horarios."
-},
-{
-"t": "Cancún a Chetumal",
-"v": "2026-12-27",
-"r": "^(?=.*chetumal)(?=.*(llego|llegar|ir de|autobus|ado|distancia|cuanto (tarda|dura|se hace)|como voy))",
-"a": "🚌 De Cancún a Chetumal hay unos 380 km por la carretera 307: en autobús ADO o en auto son aproximadamente 5 a 6 horas. Desde Chetumal puedes seguir a Bacalar (unos 40 minutos). Confirma horarios y tarifas en la línea de autobuses."
-},
-{
-"t": "Isla Contoy",
-"v": "2026-12-27",
-"r": "contoy",
-"a": "🦜 Isla Contoy es parque nacional y reserva de aves al norte de Isla Mujeres. Se visita solo en tours autorizados desde Cancún o Isla Mujeres, con límite diario de visitantes (en 2023 se reportó un tope de 200), así que reserva con anticipación. Lleva bloqueador biodegradable; hay reglas para proteger la isla."
-},
-{
-"t": "Clausura 2027 Liga MX",
-"v": "2026-12-26",
-"r": "clausura 2027|clasico (nacional|mexicano)|chivas.*america|america.*chivas|cuando (empieza|inicia|arranca).*(liga mx|clausura)",
-"a": "⚽ El Clausura 2027 de la Liga MX arranca el viernes 8 de enero de 2027 con Atlante vs Querétaro (19:00, Estadio Banorte). El Clásico Nacional Chivas vs América está en la jornada 13, el 10 de abril, y la final se juega el 27 y 30 de mayo. Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
-},
-{
-"t": "Día de Reyes",
-"v": "2026-12-26",
-"r": "^(?!.*(receta|como (hacer|preparar|se hace))).*(dia de reyes|reyes magos)",
-"a": "👑 El Día de Reyes es el 6 de enero: los niños reciben regalos de los Reyes Magos y la familia parte la Rosca de Reyes con chocolate caliente o atole. Quien encuentra el muñequito en su rebanada invita los tamales el 2 de febrero, Día de la Candelaria."
-},
-{
-"t": "taxi aeropuerto Cancún",
-"v": "2026-12-26",
-"r": "^(?!.*uber)(?=.*(taxi|traslado))(?=.*aeropuerto)(?=.*(cuanto|precio|costo|tarifa|zona hotelera|centro|hotel))",
-"a": "🚕 Del aeropuerto de Cancún hay taxi oficial (cooperativa, en mostradores dentro de la terminal), traslado privado reservado, o autobús ADO a la zona hotelera y al centro. Las tarifas del taxi dependen de la zona y cambian: pregunta y confirma el precio ANTES de subir, y evita ofertas de gente que te aborda en la sala."
-},
-{
-"t": "capital de Francia",
-"v": "2026-12-26",
-"r": "capital (de |del )?(francia|francesa)",
-"a": "🗼 La capital de Francia es París, a orillas del río Sena. Es famosa por la Torre Eiffel, el Louvre, Notre-Dame y su gastronomía."
-},
-{
-"t": "capitales del mundo",
-"v": "2026-12-26",
-"r": "capital (de |del )?(espana|italia|alemania|canada|estados unidos|eeuu|brasil|argentina|colombia|reino unido|inglaterra|australia|peru|chile|cuba)",
-"a": "🌍 Algunas capitales: España, Madrid; Italia, Roma; Alemania, Berlín; Canadá, Ottawa; Estados Unidos, Washington D.C.; Brasil, Brasilia; Argentina, Buenos Aires; Colombia, Bogotá; Reino Unido, Londres; Australia, Canberra; Perú, Lima; Chile, Santiago; Cuba, La Habana. ¿De cuál país quieres saber más?"
-},
-{
-"t": "Mundial 2030",
-"v": "2026-12-26",
-"r": "mundial.*2030|2030.*mundial",
-"a": "🏆 El Mundial 2030 tendrá como sedes principales a España, Portugal y Marruecos; además, para el centenario del torneo, habrá partidos inaugurales en Uruguay, Argentina y Paraguay. Se espera de nuevo un formato de 48 selecciones. Fechas y sedes exactas: confírmalas en fifa.com."
-},
-{
-"t": "qué hacer en Mérida",
-"v": "2026-12-25",
-"r": "(que hacer|que ver|que visitar|plan).*merida|merida.*(que hacer|que ver|turismo)",
-"a": "🏛️ En Mérida, Yucatán: camina el Paseo de Montejo, la Plaza Grande con la Catedral y el Palacio de Gobierno, prueba cochinita y sopa de lima, y visita el mercado Lucas de Gálvez. Desde ahí hay paseos a Uxmal, Celestún y haciendas. Confirma horarios de museos y zonas arqueológicas."
-},
-{
-"t": "Cancún a Mérida",
-"v": "2026-12-25",
-"r": "(cancun|aeropuerto).*(a|hasta|para ir a) merida|(llego|ir|viajar|ruta|autobus|ado).*merida.*(desde )?cancun|cancun.*merida",
-"a": "🚌 De Cancún a Mérida hay unos 320 km por carretera: en autobús (ADO desde la terminal del centro) o auto son aproximadamente 4 a 5 horas. También hay opciones de Tren Maya; revisa rutas, horarios y precios en las páginas oficiales, porque cambian."
-},
-{
-"t": "Cancún a Chichén",
-"v": "2026-12-25",
-"r": "(llego|ir|viajar|visitar|tour|excursion).*chichen.*(desde )?cancun|cancun.*(a|hacia|para ir a) chichen",
-"a": "🗺️ De Cancún a Chichén Itzá son unas 2.5 a 3 horas por carretera. Puedes ir en tour de un día (suele incluir cenote y comida), en autobús hacia Pisté o Valladolid, o en auto rentado. Sal temprano para evitar calor y filas; confirma horarios y entrada en el sitio del INAH."
-},
-{
-"t": "qué hacer Playa del Carmen",
-"v": "2026-12-25",
-"r": "(que hacer|que ver|que visitar|plan|conviene).*playa del carmen|playa del carmen.*(que hacer|que ver|turismo)",
-"a": "🏖️ En Playa del Carmen: pasea por la Quinta Avenida, ve a Playa Mamitas o Parque Fundadores, toma el ferry a Cozumel y haz snorkel o cenotes cercanos. Está a cerca de una hora de Cancún. Confirma horarios y tarifas del ferry."
-},
-{
-"t": "parques acuáticos",
-"v": "2026-12-25",
-"r": "parque.* acuatico|parques acuaticos|wet.?n.?wild|toboganes",
-"a": "💦 Parques acuáticos y de agua cerca de Cancún: Wet'n Wild en la Zona Hotelera, y más al sur Xel-Há (parque natural con snorkel) y Xcaret. Precios y horarios cambian por temporada; confirma en sus sitios oficiales."
-},
-{
-"t": "Xcaret precio",
-"v": "2026-12-25",
-"r": "xcaret.*(cuanto|precio|cuesta|costo|boleto|entrada)|(cuanto|precio|cuesta|costo|boleto|entrada).*xcaret|que es (el )?xcaret",
-"a": "🎟️ Xcaret es un parque ecoarqueológico en la Riviera Maya, a cerca de una hora al sur de Cancún, con ríos subterráneos, show nocturno y fauna. El precio varía por temporada y paquete (hay promociones y tarifas para residentes); consulta y compra solo en el sitio oficial xcaret.com."
-},
-{
-"t": "transporte público Cancún",
-"v": "2026-12-25",
-"r": "transporte publico|como me muevo en cancun|moverse en cancun|autobus.*(zona hotelera|centro)|camion.*cancun|ruta (1|2|r1|r2)",
-"a": "🚌 En Cancún, las rutas urbanas (como la R1 y R2 por la Av. Tulum y la Zona Hotelera) son la opción económica; el sistema está en cambio hacia Mobi, así que confirma tarifa y forma de pago al abordar. También hay taxis oficiales, Uber y renta de auto. Paga solo tarifas oficiales."
-},
-{
-"t": "restaurantes Cancún",
-"v": "2026-12-25",
-"r": "(mejores|buenos|recomiend\\w*).*restaurantes.*cancun|donde comer.*cancun|restaurantes.*cancun",
-"a": "🍽️ Para comer en Cancún: en el centro prueba el Parque de las Palapas, el Mercado 28 y la Av. Yaxchilán (cocina yucateca, mariscos y tacos a buen precio); en la Zona Hotelera y Puerto Cancún hay restaurantes con vista y menú internacional. Revisa reseñas recientes y reserva en temporada alta."
-},
-{
-"t": "conciertos Cancún",
-"v": "2026-12-25",
-"r": "(concierto|conciertos|espectaculo|festival).*cancun|cancun.*(concierto|conciertos)",
-"a": "🎤 Para conciertos y espectáculos en Cancún revisa la cartelera de Ticketmaster México, las redes de los foros y de la ciudad, y la agenda de eventos del sitio. Las fechas se anuncian con poca anticipación; compra solo en canales oficiales."
-},
-{
-"t": "receta enchiladas",
-"v": "2026-12-25",
-"r": "receta.* enchiladas|enchiladas.*receta|como (hacer|preparar) enchiladas",
-"a": "🌯 Enchiladas verdes (4 porciones): licúa 6 tomates verdes cocidos, 2 chiles serranos, cilantro, ajo y sal; fríe la salsa. Pasa 12 tortillas por aceite, rellénalas con pollo deshebrado, enróllalas y báñalas con la salsa. Sirve con crema, queso fresco y cebolla."
-},
-{
-"t": "manejar en México",
-"v": "2026-12-16",
-"r": "(licencia).*(manejar|conducir|estados unidos|eeuu|extranjer)|(manejar|conducir).*(mexico|cancun|licencia)",
-"a": "🚗 Sí: una licencia de conducir de Estados Unidos vigente es válida en México; llévala siempre contigo. El seguro de tu país normalmente no basta: necesitas seguro de responsabilidad civil de una aseguradora mexicana (al rentar, pregúntalo). Evita manejar entre ciudades de noche."
-},
-{
-"t": "vuelos desde Nueva York",
-"v": "2026-12-16",
-"r": "^(?=.*cancun)(?=.*(nueva york|new york|\\bnyc\\b|\\bjfk\\b))(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
-"a": "✈️ Sí, hay vuelos sin escalas de Nueva York (JFK) a Cancún: American, Delta y JetBlue figuran en la ruta, con un vuelo de alrededor de 4 horas. Frecuencias y tarifas cambian, así que confirma con la aerolínea."
-},
-{
-"t": "vuelos desde Vancouver",
-"v": "2026-12-16",
-"r": "^(?=.*cancun)(?=.*vancouver)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
-"a": "✈️ Sí, hay vuelos directos de Vancouver (YVR) a Cancún: Air Canada, WestJet y Flair figuran en la ruta, con unas 6 horas de vuelo. Las frecuencias cambian por temporada, así que confirma con la aerolínea."
-},
-{
-"t": "aeropuerto de Tulum",
-"v": "2026-12-16",
-"r": "(como (llego|llegar|ir|voy)|transporte|\\bado\\b|taxi).*aeropuerto (internacional )?de tulum",
-"a": "🚌 Del aeropuerto de Tulum al pueblo: el autobús ADO tarda unos 50 minutos hasta la terminal del centro y tiene pocas salidas al día. En taxi o auto es más directo, pero pregunta la tarifa antes de subir. Para la zona hotelera se necesita otro traslado. Confirma horarios y precios en ADO."
-},
-{
-"t": "horario de bancos",
-"v": "2026-12-16",
-"r": "(horario|a que hora|abren|cierran).*\\bbancos?\\b|\\bbancos?\\b.*(horario|abren|cierran)",
-"a": "🏦 En México la mayoría de las sucursales bancarias atiende de lunes a viernes de 9:00 a 16:00; algunas también abren sábado, y varía según banco y sucursal. Los cajeros suelen estar disponibles fuera de ese horario. Confirma en la app o sitio de tu banco, sobre todo en días festivos."
-},
-{
-"t": "vapeadores en México",
-"v": "2026-12-16",
-"r": "\\bvape(s|ar|o)?\\b|vapeador|vaporizador|cigarro electronico|cigarrillo electronico",
-"a": "🚭 No lleves vapeador a México: su comercio está prohibido y la aduana puede retenerlo, incluidos líquidos y accesorios, con posibles sanciones. Confirma las reglas vigentes en Aduanas (ANAM) antes de viajar."
-},
-{
-"t": "menores que viajan",
-"v": "2026-12-16",
-"r": "(menor(es)?( de edad)?|\\bninos?\\b|\\bhijos?\\b).*(documentos?|pasaporte|permiso|requisitos?|formato).*(viajar|entrar|salir|mexico|cancun)|(documentos?|permiso|requisitos?).*(menor(es)?\\b|\\bhijos?\\b).*(viajar|entrar|salir|mexico|cancun)",
-"a": "🧒 Menor extranjero que llega como turista: pasaporte vigente; Migración no pide permiso de los padres, pero con un tercero hoteles o servicios pueden exigir autorización notariada. Menores mexicanos o residentes que salgan sin sus padres necesitan formato SAM o permiso notarial. Confirma con el INM, tu consulado y la aerolínea."
-},
-{
-"t": "luces y pista en Cancún",
-"v": "2026-12-16",
-"r": "(patinar|pista de hielo|villa navidena|luces (de navidad|navidenas)|adornos navidenos)",
-"a": "⛸️ En Cancún, las Villas Navideñas del Malecón Tajamar tienen pista de patinaje, trenecito y luces, con entrada gratis, hasta el 6 de enero de 2027, de 16:00 a 23:00 (algunos juegos cobran). En la Zona Hotelera está Magia en Arena (km 5). Confirma horarios antes de ir."
-},
-{
-"t": "FITUR 2027",
-"v": "2026-12-16",
-"r": "\\bfitur\\b",
-"a": "🌍 FITUR 2027, la feria internacional de turismo, es del 20 al 24 de enero de 2027 en IFEMA Madrid. Del 20 al 22 es para profesionales y el 23 y 24 abre al público. Confirma detalles en ifema.es/fitur."
-},
-{
-"t": "Carnaval 2027",
-"v": "2026-12-16",
-"r": "carnaval.*(cancun|cozumel)|(cancun|cozumel).*carnaval",
-"a": "🎭 Carnaval 2027: en Cancún se anunció del 5 al 9 de febrero, con elección de reyes el 9 y 10 de enero en el Parque de las Palapas. En Cozumel se prevé del 6 al 10 de febrero. Confirma el programa oficial, porque puede cambiar."
-},
-{
-"t": "Cancún en enero",
-"v": "2026-12-16",
-"r": "(que (hacer|puedo hacer|hago|hay|ver)|actividades|eventos|planes?).*cancun.*\\benero\\b|\\benero\\b.*(que hacer|actividades|eventos).*cancun",
-"a": "📅 En enero en Cancún: playa y paseos en temporada seca (con algún frente frío), Villas Navideñas en Tajamar y Rosca de Reyes hasta el 6, y elección de reyes del Carnaval el 9 y 10 en el Parque de las Palapas. Confirma fechas antes de ir."
-},
-{
-"t": "qué hacer en Bacalar",
-"v": "2026-12-16",
-"r": "\\bbacalar\\b",
-"a": "🛶 En Bacalar, al sur de Quintana Roo, cerca de Chetumal: nada o haz kayak en la Laguna de los Siete Colores, conoce el Cenote Azul y el Fuerte de San Felipe, y pasea por el pueblo. Cuida la laguna: usa solo operadores responsables y no pises los estromatolitos."
-},
-{
-"t": "qué hacer en Cozumel",
-"v": "2026-12-16",
-"r": "(que (hacer|puedo hacer|hago|ver)|actividades|lugares).*cozumel",
-"a": "🤿 En Cozumel: bucea o haz snorkel en arrecifes como Palancar, visita el Parque Punta Sur (faro y manglares), Chankanaab, la zona maya de San Gervasio y el malecón de San Miguel. Confirma horarios, precios y estado del mar antes de ir."
-},
-{
-"t": "box de diciembre",
-"v": "2026-12-28",
-"r": "(pelea|peleas|funcion|cartelera).*(box|boxeo)|(box|boxeo).*(este mes|pelea|cartelera|diciembre)",
-"a": "🥊 Box: la cartelera cambia cada semana. Para peleas próximas y resultados revisa la agenda deportiva del sitio y confirma horarios y transmisión en los canales oficiales de cada promotor."
-},
-{
-"t": "receta de bacalao",
-"v": "2026-12-16",
-"r": "(receta|como (hacer|preparar|hago|preparo|se hace)).*bacalao|bacalao.*(receta|navideno|a la vizcaina)",
-"a": "🐟 Bacalao navideño (8 porciones): desala 500 g de bacalao 24 h en frío, cambiando el agua varias veces; cuécelo y desmenúzalo. Sofríe cebolla y ajo en aceite de oliva, agrega 1.5 kg de jitomate molido y reduce. Añade bacalao, papitas, aceitunas, alcaparras y chiles güeros; cocina 20 min."
-},
-{
-"t": "Mundial 2026 campeón",
-"v": "2026-12-15",
-"r": "^(?!.*(femenil|femenino|2027|2030|sub))(?=.*mundial)(?=.*(2026|ultimo))(?=.*(gano|campeon|final|quien))",
-"a": "🏆 España es campeona del Mundial 2026: venció 1-0 a Argentina en la final, tras tiempo extra, el 19 de julio de 2026 en el estadio de Nueva York/Nueva Jersey. Fue su segundo título mundial. El torneo se jugó en México, EE.UU. y Canadá."
-},
-{
-"t": "ferry a Cozumel",
-"v": "2026-12-15",
-"r": "(como (llego|llegar|ir|voy|me voy|cruzo)|ferry|barco|transporte|cruzar).*cozumel|cozumel.*(ferry|como (llego|llegar|ir)|llegar)",
-"a": "⛴️ A Cozumel se llega en ferry desde Playa del Carmen (Ultramar, cruce de unos 35 minutos) o en avión al aeropuerto de la isla. Desde el aeropuerto de Cancún toma un autobús o traslado a Playa del Carmen y de ahí el ferry. Confirma horarios y precios en la naviera antes de viajar."
-},
-{
-"t": "llegar a Holbox",
-"v": "2026-12-15",
-"r": "holbox",
-"a": "🐋 A Holbox se llega por carretera hasta Chiquilá (autobús ADO desde el centro de Cancún, unas 3 a 3.5 horas) y de ahí un ferry de 20 a 25 minutos con salidas casi cada hora. Es una isla sin autos: se usan carritos de golf y bicicletas. Tiene playas tranquilas, kayak y paseos en lancha. Confirma horarios y tarifas antes de ir."
-},
-{
-"t": "Tren Maya al aeropuerto",
-"v": "2026-12-15",
-"r": "tren maya.*(aeropuerto|terminal)|(aeropuerto|terminal).*tren maya",
-"a": "🚆 Sí: la estación Cancún Aeropuerto del Tren Maya está junto al aeropuerto, con conexión de transporte intermodal a las terminales. Confirma horarios, rutas y boletos en el sitio oficial del Tren Maya, porque pueden cambiar."
-},
-{
-"t": "receta de tamales",
-"v": "2026-12-15",
-"r": "(receta|como (hacer|preparar|hago|preparo|se hacen?)).*tamales?|tamales?.*(receta|como (hacer|preparar|se hacen?))",
-"a": "🫔 Tamales (aprox. 12): bate 250 g de manteca con 1 cdta de sal y 1 de polvo para hornear; alterna con 500 g de masa para tamal y 2 tazas de caldo tibio hasta que una bolita flote en agua. Unta la masa en hojas de maíz remojadas, rellena con salsa y pollo o cerdo, dobla y cuece al vapor 1 hora a 1 h 15 min."
-},
-{
-"t": "posadas navideñas",
-"v": "2026-12-15",
-"r": "posadas?\\b",
-"a": "🎉 Las posadas son fiestas tradicionales del 16 al 24 de diciembre que recuerdan el camino de María y José a Belén. Hay villancicos, piñatas, ponche, tamales y colación. Se celebran en casas, escuelas, trabajos y plazas."
-},
-{
-"t": "hospedaje en Cancún",
-"v": "2026-12-15",
-"r": "(mejor|donde).*(zona|lugar|hospedar|quedar|alojar|hotel).*cancun|cancun.*(mejor zona|donde (hospedar|quedar|alojar))",
-"a": "🏨 En Cancún: la Zona Hotelera tiene playa, resorts y vida nocturna (más cara); el Centro es más económico y local, con buena comida y autobuses; si buscas calma, mira Puerto Morelos o Isla Mujeres. Elige según tu presupuesto y si quieres playa a pie."
-},
-{
-"t": "taxi seguro Cancún",
-"v": "2026-12-15",
-"r": "(taxi|transporte).*(seguro|confiable)|(seguro|confiable).*taxi",
-"a": "🚕 Para taxi seguro en Cancún: usa taxis oficiales de mostrador en el aeropuerto o pide a tu hotel, acuerda la tarifa antes de subir y pide recibo. Evita ofertas en la calle que parezcan demasiado baratas. Un traslado reservado de antemano da más certeza."
-},
-{
-"t": "tradiciones Año Nuevo",
-"v": "2026-12-15",
-"r": "(tradiciones?|costumbres?|rituales?|que se hace).*ano nuevo|ano nuevo.*(tradiciones?|costumbres?|rituales?)",
-"a": "🍇 Año Nuevo en México: se comen 12 uvas a las 12 campanadas pidiendo un deseo por cada una, hay quienes usan ropa interior roja (amor) o amarilla (dinero), salen a caminar con maletas para atraer viajes y se brinda con ponche o sidra."
-},
-{
-"t": "comida en Oaxaca",
-"v": "2026-12-15",
-"r": "oaxaca.*(comer|comida|platillos?|gastronomia)|(comer|comida|platillos?).*oaxaca",
-"a": "🌶️ En Oaxaca prueba mole negro y los otros moles, tlayudas, quesillo, memelas, tasajo, chapulines y chocolate con pan de yema, además de mezcal. Los mercados 20 de Noviembre y Benito Juárez son un buen lugar para empezar."
-},
-{
-"t": "ubicación Chichén Itzá",
-"v": "2026-12-15",
-"r": "(donde (queda|esta)|ubicacion).*chichen",
-"a": "🗺️ Chichén Itzá está en el estado de Yucatán, a unas 2.5 a 3 horas por carretera desde Cancún (hay autobuses y tours de un día). Es una de las siete maravillas del mundo moderno. Ve temprano para evitar calor y filas."
-},
-{
-"t": "cenotes cerca de Cancún",
-"v": "2026-12-15",
-"r": "cenotes?.*(cancun|cerca|mejores|recomiend)|(mejores|recomiend).*cenotes?",
-"a": "💧 Cenotes cercanos a Cancún: los de la Ruta de los Cenotes en Puerto Morelos, y más al sur, Dos Ojos y Gran Cenote cerca de Tulum. También Ik Kil, junto a Chichén Itzá. Lleva bloqueador biodegradable y confirma horarios y entradas antes de ir."
-},
-{
-"t": "vuelos desde Madrid",
-"v": "2026-12-14",
-"r": "^(?=.*cancun)(?=.*madrid)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
-"a": "✈️ Sí, hay vuelos sin escalas de Madrid (MAD) a Cancún (CUN): Air Europa, Iberojet y World2Fly figuran en la ruta, con unas 11 horas de vuelo. Las frecuencias cambian por temporada, así que confirma fechas y tarifas con la aerolínea."
-},
-{
-"t": "vuelos desde Bogotá",
-"v": "2026-12-14",
-"r": "^(?=.*cancun)(?=.*bogota)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
-"a": "✈️ Un vuelo directo de Bogotá a Cancún dura cerca de 4 horas. Avianca, Wingo y Viva figuran con vuelos sin escalas. Confirma frecuencias y tarifas con la aerolínea, y revisa los requisitos de entrada a México para tu pasaporte."
-},
-{
-"t": "cómo ir a Playa del Carmen",
-"v": "2026-12-14",
-"r": "(como (llego|llegar|ir|voy|me voy)|transporte|autobus).*cancun.*\\b(a|hasta|para) playa del carmen|como (llego|llegar|ir|voy) (a|hasta) playa del carmen",
-"a": "🚌 De Cancún a Playa del Carmen: el autobús ADO sale del aeropuerto y del centro, y el trayecto suele durar de 1 h 15 a 1 h 50 según salida y tráfico. También puedes ir en taxi, traslado privado o auto por la carretera 307. Confirma horarios y tarifas con ADO."
-},
-{
-"t": "temperatura del mar",
-"v": "2026-12-14",
-"r": "(temperatura|fria|caliente|tibia).*\\b(mar|oceano)\\b|\\b(mar|oceano)\\b.*(temperatura|fria|caliente|tibia)",
-"a": "🌊 En diciembre el mar en Cancún ronda los 27 a 28 °C en promedio, así que se puede nadar a gusto. Con frentes fríos puede haber oleaje y bandera roja: respeta las señales de la playa."
-},
-{
-"t": "playas públicas",
-"v": "2026-12-14",
-"r": "playas?.*(gratis|gratuitas?|publicas?|cobran)",
-"a": "🏖️ En México las playas son de acceso público. En Cancún puedes ir sin pagar a Playa Delfines, Playa Tortugas, Playa Langosta, Gaviota Azul o Playa Marlín; camastros, sombrillas y consumos sí pueden cobrarse. Revisa la bandera antes de nadar."
-},
-{
-"t": "entrada a Chichén Itzá",
-"v": "2026-12-14",
-"r": "(cuanto (cuesta|vale|es|sale)|precios?|entrada|boleto|horarios?).*chichen|chichen.*(cuesta|precios?|entrada|boleto|horarios?|abre)",
-"a": "🏛️ Chichén Itzá: según INAH y reportes de 2026, la entrada total es de 697 pesos para extranjeros y 310 para mexicanos (cuota federal más estatal). Abre de 8:00 a 17:00, último acceso a las 16:00. Tours y transporte van aparte. Confirma el precio antes de ir, suele cambiar."
-},
-{
-"t": "Uber en el aeropuerto",
-"v": "2026-12-14",
-"r": "\\buber\\b.*aeropuerto|aeropuerto.*\\buber\\b",
-"a": "🚕 Uber puede dejarte en el aeropuerto de Cancún, pero recogerte ahí es problemático: la autoridad federal de transporte no lo autoriza, aunque hay un amparo en disputa. Para salir sin líos usa taxi autorizado, ADO o un traslado reservado."
-},
-{
-"t": "llevar un dron",
-"v": "2026-12-14",
-"r": "\\bdron(es)?\\b|\\bdrone",
-"a": "🚁 Puedes llevar un dron para uso personal. En México, los de 250 g o menos (con batería y cámara) no requieren registro. No vueles de noche, fuera de tu vista, a más de 122 m ni a menos de 9.2 km de un aeropuerto. Confirma reglas en aduana, AFAC y en parques o zonas arqueológicas."
-},
-{
-"t": "Rosca de Reyes",
-"v": "2026-12-14",
-"r": "^(?!.*(receta|como (hacer|preparar|se hace))).*rosca de reyes",
-"a": "👑 La Rosca de Reyes se parte el 6 de enero, Día de Reyes. A quien le toca el muñequito del Niño Dios, la costumbre es que invite los tamales el 2 de febrero, Día de la Candelaria."
-},
-{
-"t": "receta de buñuelos",
-"v": "2026-12-14",
-"r": "(receta|como (hacer|preparar|hago|preparo|se hacen?)).*bunuelos?|bunuelos?.*receta",
-"a": "🥠 Buñuelos (12 aprox.): mezcla 500 g de harina, 1 huevo, 50 g de manteca, 1 cdita de polvo para hornear, sal y agua tibia con anís. Amasa, reposa 30 min, estira muy delgado y fríe en aceite caliente. Báñalos con miel de piloncillo y canela."
-},
-{
-"t": "ponche navideño",
-"v": "2026-12-14",
-"r": "(receta|como (hacer|preparar|hago|preparo|se hace)).*ponche|ponche.*(receta|navideno)",
-"a": "🍵 Ponche navideño (8 tazas): hierve 2 L de agua con 1 piloncillo, 2 rajas de canela y 50 g de tamarindo. Agrega 10 tejocotes, 3 guayabas, 2 manzanas, 1 taza de caña en trozos y ciruela pasa. Cocina a fuego bajo 30 a 40 min y sirve caliente."
-},
-{
-"t": "NFL y Super Bowl",
-"v": "2026-12-28",
-"r": "\\bnfl\\b|super ?bowl",
-"a": "🏈 NFL: la temporada regular termina a inicios de enero y luego vienen los playoffs. El Super Bowl LXI es el 14 de febrero de 2027 en el SoFi Stadium de Los Ángeles. Para partidos de hoy y horarios, mira la agenda deportiva del sitio."
-},
-{
-"t": "ver tortugas",
-"v": "2026-12-14",
-"r": "^(?!.*playa tortugas)(?=.*tortugas)(?=.*(\\bver\\b|liberar|liberacion|soltar|temporada|anida|desov|marinas))",
-"a": "🐢 En Cancún las tortugas marinas anidan y nacen aproximadamente de mayo a octubre, así que en diciembre normalmente no hay liberaciones. En temporada, únete a una liberación organizada por un campamento tortuguero u hotel, sin flash y sin tocar nidos."
-},
-{
-"t": "plan si llueve",
-"v": "2026-12-14",
-"r": "(que (hacer|puedo hacer|hago)|actividades|planes?).*(llueve|lluvia|lloviendo|lluvioso)",
-"a": "🌧️ Si llueve en Cancún: visita el Museo Maya de Cancún, el acuario, un centro comercial como La Isla, toma una clase de cocina, date un spa o disfruta tu hotel. Con tormenta eléctrica evita mar y cenotes abiertos, y confirma que tu tour siga en pie."
-},
-{
-"t": "presupuesto del viaje",
-"v": "2026-12-14",
-"r": "(cuanto (dinero )?(necesito|se necesita|gasto|se gasta)|presupuesto).*(cancun|semana)",
-"a": "💰 Depende mucho de tu estilo: calcula hospedaje, comida, transporte y tours por separado, más el Visitax si eres extranjero y un 10 a 15% de propinas. Ahorras alojándote en el centro, comiendo en mercados y usando camiones urbanos. Dime cuántos días y cuántas personas y te ayudo a planear."
-},
-{
-"t": "tren maya",
-"v": "2026-12-14",
-"r": "(que es|como funciona|hablame|informacion|cuentame).*tren maya|^(el )?tren maya\\??$",
-"a": "🚆 El Tren Maya es un tren de pasajeros de unos 1,554 km que recorre Quintana Roo, Yucatán, Campeche, Tabasco y Chiapas, con 34 estaciones y paraderos. Conecta lugares como Cancún (incluido el aeropuerto), Tulum, Mérida y Palenque. Consulta horarios y precios en su sitio oficial antes de viajar."
-},
-{
-"t": "cómo ir a Tulum",
-"v": "2026-12-14",
-"r": "(como (llego|llegar|ir|voy|me voy)|transporte|autobus).*(de|desde) (el aeropuerto de )?cancun (a|hasta) tulum|como (llego|llegar|ir|voy) (a|hasta) tulum",
-"a": "🚌 De Cancún a Tulum: en autobús ADO son unas 2.5 a 3 horas; en Tren Maya, cerca de 2 horas desde la estación del aeropuerto; en auto, alrededor de 2 horas por la carretera 307. La estación del tren queda fuera del centro, así que calcula ese traslado. Confirma horarios y precios."
-},
-{
-"t": "entrada a Tulum",
-"v": "2026-12-14",
-"r": "(entrada|entrar|boleto).*(tulum|jaguar)|(tulum|jaguar).*(entrada|boleto)|parque (del )?jaguar",
-"a": "🏛️ Zona arqueológica de Tulum: según reportes de noviembre de 2026, la tarifa unificada es de 265 pesos para extranjeros y 80 para mexicanos, y abre de 8:00 a 17:00 (último acceso 15:30). El Parque del Jaguar y sus playas son de acceso gratuito. Precios y horarios pueden cambiar: confirma con el INAH."
-},
-{
-"t": "ferry Isla Mujeres",
-"v": "2026-12-14",
-"r": "(como (llego|llegar|ir|voy)|ferry|barco|transporte).*isla mujeres|isla mujeres.*(ferry|barco)",
-"a": "⛴️ A Isla Mujeres se llega en ferry: desde Puerto Juárez (centro de Cancún) son unos 20 minutos, y desde la Zona Hotelera, por ejemplo Playa Tortugas, unos 30. Revisa horarios y tarifas con la empresa naviera el día de tu viaje."
-},
-{
-"t": "tiburón ballena",
-"v": "2026-12-14",
-"r": "tiburon(es)? ballena|whale shark",
-"a": "🦈 El nado con tiburón ballena en Quintana Roo es de temporada: del 15 de mayo al 17 de septiembre, así que en diciembre no se puede. Se sale sobre todo desde Isla Mujeres, Holbox y Cancún; elige un operador autorizado y respeta las reglas de no tocarlos."
-},
-{
-"t": "vuelos desde Toronto",
-"v": "2026-12-14",
-"r": "(vuelos?|volar|directo).*toronto|toronto.*(vuelos?|directo)",
-"a": "✈️ Sí, hay vuelos directos de Toronto (YYZ) a Cancún: Air Canada, Air Transat, WestJet, Flair y Porter tienen la ruta, con unas 4 horas y media de vuelo. Las frecuencias cambian según la temporada, así que confirma fechas y tarifas con la aerolínea."
-},
-{
-"t": "Visitax",
-"v": "2026-12-14",
-"r": "visitax|impuesto (de |al )?turis",
-"a": "💵 El Visitax es el cobro de Quintana Roo a turistas extranjeros. Desde febrero de 2026 es de 293 pesos por persona (suele actualizarse cada año). Págalo solo en el sitio oficial visitax.gob.mx; otras páginas con nombre parecido no son del gobierno."
-},
-{
-"t": "medicamentos a México",
-"v": "2026-12-14",
-"r": "(llevar|traer|meter|ingresar|entrar con|viajar con|paso con|pasar).*(medicamento|medicina|medicinas|pastillas|receta medica)",
-"a": "💊 Puedes entrar a México con medicamentos de uso personal: lleva receta o carta médica (de preferencia traducida al español), solo la cantidad para tu viaje, y decláralos en aduana. Ojo: algunos que en otros países se venden sin receta, como la pseudoefedrina, están controlados o prohibidos. Confirma con la embajada de México o COFEPRIS."
-},
-{
-"t": "pasaporte desde EE.UU.",
-"v": "2026-12-14",
-"r": "pasaporte.*(estados unidos|eeuu|ee\\. ?uu|\\busa\\b)|(estados unidos|eeuu|ee\\. ?uu|\\busa\\b).*pasaporte",
-"a": "🛂 Sí. Para volar de Estados Unidos a Cancún necesitas pasaporte en libreta (passport book), vigente al entrar; la tarjeta de pasaporte no sirve para viajes aéreos. Los requisitos pueden cambiar y dependen de tu nacionalidad: confirma en travel.state.gov o con el consulado de México."
-},
-{
-"t": "Navidad y Año Nuevo",
-"v": "2026-12-28",
-"r": "^(?!.*(clima|receta|vuelo|hotel))(?=.*cancun)(?=.*(navidad|ano nuevo|fin de ano|nochevieja))",
-"a": "🎄 Año Nuevo en Cancún: hay fiestas y cenas con boleto en la Zona Hotelera y cenas especiales en hoteles. La Villa Navideña de Happi Arena ya terminó el 24 de diciembre; revisa si hay otras Villas Navideñas abiertas. Reserva con anticipación y confirma fechas y precios con los organizadores."
-},
-{
-"t": "Mundial Femenil 2027",
-"v": "2026-12-14",
-"r": "mundial.*(femenil|femenino)|(femenil|femenina).*mundial|brasil 2027",
-"a": "⚽ El Mundial Femenil de Brasil 2027 es del 24 de junio al 25 de julio. México está en el Grupo G: juega contra Japón el 28 de junio, Argelia el 3 de julio y Países Bajos el 8 de julio. Confirma horarios en el sitio de FIFA."
-},
-{
-"t": "final Liga MX",
-"v": "2026-12-14",
-"r": "^(?!.*(clausura|femenil))(?=.*(liga mx|apertura 2026|cruz azul))(?=.*(final|campeon|quien gano))",
-"a": "🏆 Cruz Azul es campeón del Apertura 2026 y logra el bicampeonato: venció 5-4 en penales a Chivas el 13 de diciembre, tras empatar 3-3 en el marcador global."
-},
-{
-"t": "próximo partido del Tri",
-"v": "2026-12-14",
-"r": "^(?!.*(femenil|femenina|mundial))(?=.*(cuando juega|proximo partido|siguiente partido))(?=.*(seleccion|\\btri\\b))",
-"a": "⚽ El próximo partido anunciado de la Selección Mexicana varonil es un amistoso contra Guatemala el domingo 31 de enero de 2027, en el Q2 Stadium de Austin, Texas. Confirma el horario en los canales oficiales de la selección."
-},
-{
-"t": "frentes fríos Cancún",
-"v": "2026-12-14",
-"r": "^(?!.*(hoy|ahora))(?=.*(frentes? frios?))",
-"a": "🧥 En Cancún los frentes fríos (nortes) llegan sobre todo de otoño a inicios de primavera y traen lluvia, viento y oleaje. El frío suele ser moderado; en eventos fuertes se han registrado 10 a 12 °C en Playa del Carmen y Tulum. Lleva una sudadera o chamarra ligera y revisa el pronóstico del Servicio Meteorológico Nacional."
-},
-{
-"t": "capital de Japón",
-"v": "2026-12-14",
-"r": "capital (de |del )?(japon|japonesa)",
-"a": "🗼 La capital de Japón es Tokio, una de las áreas metropolitanas más grandes del mundo."
-}
+ {
+  "t": "Chivas Clausura 2027",
+  "v": "2026-12-29",
+  "r": "^(?=.*(chivas|guadalajara))(?!.*(america|clasico|femenil|campeon|final)).*(cuando|juega|partido|debut|calendario|jornada|clausura)",
+  "a": "⚽ Chivas en el Clausura 2027: debuta el sábado 9 de enero visitando a Tijuana (21:00 hora del centro de México) y el 16 de enero recibe al Atlético San Luis (17:00) en el Estadio Akron. Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
+ },
+ {
+  "t": "Tigres Clausura 2027",
+  "v": "2026-12-29",
+  "r": "^(?=.*tigres)(?!.*(femenil|campeon|final)).*(cuando|juega|partido|debut|calendario|jornada|clausura)",
+  "a": "⚽ Tigres en el Clausura 2027: abre el sábado 9 de enero (19:00 hora del centro) recibiendo a Santos en el Universitario, y el 15 de enero visita a Necaxa (19:00). Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
+ },
+ {
+  "t": "Pumas Clausura 2027",
+  "v": "2026-12-29",
+  "r": "^(?=.*pumas)(?!.*(femenil|campeon|final)).*(cuando|juega|partido|debut|calendario|jornada|clausura)",
+  "a": "⚽ Pumas en el Clausura 2027: debuta el sábado 9 de enero visitando al Atlético San Luis (17:00 hora del centro) y el 17 de enero recibe a FC Juárez (12:00) en CU. Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
+ },
+ {
+  "t": "Abierto Mexicano de Tenis",
+  "v": "2026-12-29",
+  "r": "abierto mexicano|tenis.*acapulco|acapulco.*tenis",
+  "a": "🎾 El Abierto Mexicano de Tenis Telcel 2027 se juega del 20 al 27 de febrero en la Arena GNP Seguros de Acapulco. Confirma boletos y horarios en el sitio oficial del torneo."
+ },
+ {
+  "t": "GP de México F1 2027",
+  "v": "2026-12-29",
+  "r": "(gran premio|gp).*(mexico|ciudad de mexico).*(2027|cuando|fecha)|formula 1.*(2027|mexico)|\\bf1\\b.*(2027|mexico)",
+  "a": "🏎️ El Gran Premio de la Ciudad de México de F1 2027 está programado del 29 al 31 de octubre en el Autódromo Hermanos Rodríguez, ronda 20 del calendario. Boletos y fechas: confírmalos en el sitio oficial del GP."
+ },
+ {
+  "t": "qué hacer en Tulum",
+  "v": "2026-12-29",
+  "r": "^(?=.*tulum)(?!.*(llego|llegar|ir de|autobus|tren|vuelo|aeropuerto|precio|cuesta|clima|entrada)).*(que hacer|visitar|conocer|ver|recomiend|paseo)",
+  "a": "🏝️ En Tulum: visita la zona arqueológica frente al mar, date un chapuzón en playas como Playa Paraíso, nada en cenotes (Gran Cenote, Dos Ojos) y recorre la Reserva de Sian Ka'an. Lleva bloqueador biodegradable y efectivo; confirma horarios y entradas antes de ir."
+ },
+ {
+  "t": "receta de romeritos",
+  "v": "2026-12-29",
+  "r": "romeritos",
+  "a": "🌿 Romeritos (6 porciones): cuece 500 g de romeritos limpios 5 min y escurre. Prepara mole: disuelve 250 g de pasta de mole en 1 L de caldo caliente y hierve 15 min. Agrega los romeritos, 4 nopales cocidos en tiras, 300 g de papas cocidas en cubos y tortitas de camarón seco. Cocina 10 min. Se sirve en Navidad y Año Nuevo."
+ },
+ {
+  "t": "Carnaval de Mazatlán 2027",
+  "v": "2026-12-29",
+  "r": "carnaval.*mazatlan|mazatlan.*carnaval",
+  "a": "🎭 El Carnaval de Mazatlán 2027 se celebra del 4 al 9 de febrero, con desfiles, música y eventos frente al mar. Confirma programa y boletos en canales oficiales."
+ },
+ {
+  "t": "Cancún en febrero",
+  "v": "2026-12-29",
+  "r": "^(?=.*cancun)(?=.*febrero)(?!.*(carnaval)).*(que hacer|clima|temperatura|visitar|como es|epoca)",
+  "a": "📅 Febrero en Cancún es temporada seca y agradable, aunque aún pueden entrar frentes fríos con viento y mar movido. Aprovecha playas, cenotes, ruinas y el Carnaval de Cancún (anunciado del 5 al 9 de febrero). Reserva con anticipación: es temporada alta."
+ },
+ {
+  "t": "Tren Maya Cancún Tulum precio",
+  "v": "2026-12-29",
+  "r": "tren maya.*(tulum|playa del carmen)|(tulum|playa del carmen).*tren maya",
+  "a": "🚆 Tren Maya, tarifas reportadas por Crónica (oct. 2026) para turista internacional: Cancún–Playa del Carmen $232 y Playa del Carmen–Tulum $246 pesos (nacionales $174 y $185). Los precios dependen de la clase y pueden cambiar: confirma en trenmaya.gob.mx."
+ },
+ {
+  "t": "pasaporte vigencia México",
+  "v": "2026-12-29",
+  "r": "(pasaporte|pasaport).*(vigencia|vigente|seis meses|6 meses|caduc|vence)|(vigencia|seis meses|6 meses).*pasaporte",
+  "a": "🛂 Tu pasaporte debe estar vigente durante toda tu estancia en México. Algunas aerolíneas o países piden más meses de vigencia, así que revisa con tu aerolínea antes de volar. Los requisitos pueden cambiar: confirma en el consulado mexicano o en gob.mx/inm."
+ },
+ {
+  "t": "Bacalar desde Cancún",
+  "v": "2026-12-29",
+  "r": "(llego|llegar|ir|ruta|distancia|autobus|como).*(cancun).*bacalar|bacalar.*(desde cancun)",
+  "a": "🚌 De Cancún a Bacalar hay unos 340 km por la carretera 307: son cerca de 5 horas en auto o en autobús ADO (con parada en Chetumal o Felipe Carrillo Puerto). Confirma horarios y precios en ado.com.mx."
+ },
+ {
+  "t": "ballenas jorobadas México",
+  "v": "2026-12-29",
+  "r": "ballena.*(jorobada|gris)|ver ballenas|avistamiento.*ballenas",
+  "a": "🐋 En el Caribe de Quintana Roo no hay temporada de ballena jorobada; en México se ven en el Pacífico: Puerto Vallarta y Riviera Nayarit (8 dic 2026 al 23 mar 2027) y Los Cabos (hasta el 30 abr 2027); enero y febrero son lo mejor. Confirma operadores autorizados."
+ },
+ {
+  "t": "precio de cenotes",
+  "v": "2026-12-29",
+  "r": "^(?=.*cenote)(?=.*(cuesta|precio|costo|entrada|boleto|cuanto))",
+  "a": "💧 Los cenotes cobran entrada y el precio varía mucho (Dos Ojos, Gran Cenote, Ik Kil y otros tienen tarifas distintas, a veces distintas para extranjeros y locales). No tengo cifras verificadas: confirma en el sitio de cada cenote o al llegar. Lleva efectivo en pesos y bloqueador biodegradable."
+ },
+ {
+  "t": "Cruz Azul Clausura 2027",
+  "v": "2026-12-28",
+  "r": "^(?!.*(campeon|final|apertura|gano|ganador))(?=.*cruz azul)(?=.*(juega|jugara|calendario|debut|primer|partido|clausura))",
+  "a": "⚽ Cruz Azul en el Clausura 2027: inicia el viernes 8 de enero visitando a FC Juárez (21:00 hora del centro de México), luego recibe al Pachuca el 16 de enero, visita al Atlante el 22 y recibe al Necaxa el 31. Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
+ },
+ {
+  "t": "FMM digital turistas",
+  "v": "2026-12-28",
+  "r": "\\b(fmm|fmmd)\\b|forma migratoria|permiso migratorio|formulario migratorio",
+  "a": "🛂 Si llegas a México por avión como turista, no llenas la FMM antes del vuelo: un agente de Migración revisa tu pasaporte al llegar, fija los días de estancia (máximo 180) y puedes descargar tu FMM digital con código QR en el portal del INM. Pueden pedirte boleto de regreso y hospedaje; confirma requisitos en inm.gob.mx."
+ },
+ {
+  "t": "Tren Maya a Palenque",
+  "v": "2026-12-28",
+  "r": "^(?=.*tren maya)(?=.*palenque)",
+  "a": "🚆 Tren Maya Cancún–Palenque: según Crónica (octubre de 2026), la tarifa Internacional es de 2,226 pesos en clase Turista; Premier cuesta más. Los precios cambian por temporada y categoría: confirma tarifa y duración al comprar en trenmaya.mx."
+ },
+ {
+  "t": "vuelos desde Chicago",
+  "v": "2026-12-28",
+  "r": "^(?=.*chicago)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)|aerolinea))",
+  "a": "✈️ Hay vuelos directos de Chicago O'Hare (ORD) a Cancún con American, United y Frontier; el trayecto ronda las 4 horas. Las rutas y los horarios cambian por temporada: revisa en la aerolínea o en ASUR antes de reservar."
+ },
+ {
+  "t": "capitales Latinoamérica",
+  "v": "2026-12-28",
+  "r": "capital (de |del )?(brasil|argentina|colombia|chile|peru|cuba|venezuela|ecuador|uruguay|bolivia|paraguay)\\b",
+  "a": "🌎 Capitales de Latinoamérica: Brasil, Brasilia; Argentina, Buenos Aires; Colombia, Bogotá; Chile, Santiago; Perú, Lima; Ecuador, Quito; Uruguay, Montevideo; Venezuela, Caracas; Cuba, La Habana; Bolivia, La Paz (sede de gobierno) y Sucre (capital constitucional); Paraguay, Asunción."
+ },
+ {
+  "t": "Semana Santa 2027",
+  "v": "2026-12-28",
+  "r": "semana santa",
+  "a": "✝️ Semana Santa 2027: el Domingo de Ramos es el 21 de marzo y el Domingo de Pascua el 28 de marzo, así que el Viernes Santo cae el 26 de marzo. Es temporada alta en playas como Cancún; reserva hospedaje y vuelos con anticipación."
+ },
+ {
+  "t": "cena de Nochevieja",
+  "v": "2026-12-28",
+  "r": "(cena|comida|que se come|platillos?|menu).*(nochevieja|fin de ano|ano nuevo|31 de diciembre)|(nochevieja).*(cena|comer|comida)",
+  "a": "🍽️ Cena de fin de año en México: es común el bacalao a la vizcaína, pavo o pierna de cerdo, romeritos con tortitas de camarón y ponche. A las 12 campanadas se comen 12 uvas, una por deseo. Cada familia y región tiene su menú."
+ },
+ {
+  "t": "Playa del Carmen a Tulum",
+  "v": "2026-12-28",
+  "r": "^(?=.*playa del carmen)(?=.*tulum)(?=.*(llego|llegar|ir |voy|colectivo|autobus|ado|transporte|cuanto tarda))",
+  "a": "🚐 De Playa del Carmen a Tulum son unos 60 km por la carretera 307: puedes ir en colectivo (salen de la zona de la calle 2 y de Av. 20 en Playa), en autobús ADO o en taxi. El viaje toma cerca de una hora; los precios cambian, confírmalos al abordar."
+ },
+ {
+  "t": "Akumal",
+  "v": "2026-12-28",
+  "r": "akumal",
+  "a": "🐢 Akumal está en la Riviera Maya, entre Playa del Carmen y Tulum, a cerca de 100 km de Cancún por la carretera 307. Se llega en auto, colectivo o taxi; es famoso por nadar con tortugas marinas. Usa guías autorizados, no toques a los animales y usa bloqueador biodegradable. Confirma reglas y costos en el lugar."
+ },
+ {
+  "t": "Sargazo estado",
+  "v": "2026-12-27",
+  "r": "sargazo",
+  "a": "🌿 Sargazo: a finales de diciembre de 2026 los frentes fríos mantienen las playas del norte de Quintana Roo (Cancún, Isla Mujeres, Puerto Morelos) en niveles bajos, según monitoreos reportados por medios locales. La temporada fuerte suele ser de primavera a verano y para 2027 se prevé alta presencia; revisa el semáforo del sargazo antes de viajar."
+ },
+ {
+  "t": "América Liga MX",
+  "v": "2026-12-27",
+  "r": "^(?=.*america)(?!.*(chivas|clasico|femenil|sudamerica|latina|norte|centro)).*(cuando|juega|partido|debut|calendario|jornada)",
+  "a": "⚽ En el Clausura 2027 el América debuta el sábado 9 de enero a las 19:00 vs. Necaxa (local), luego visita a Tijuana el 15 de enero (21:00) y recibe a León el 23 de enero (19:00). Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
+ },
+ {
+  "t": "Valladolid transporte",
+  "v": "2026-12-27",
+  "r": "^(?=.*valladolid)(?=.*(llego|llegar|ir de|ruta|autobus|ado|distancia|cuanto (tarda|dura|se hace)|como voy))",
+  "a": "🚌 De Cancún a Valladolid, Yucatán, hay unos 160 km por la carretera 180D: en auto son cerca de 2 horas y también hay autobuses (ADO y otras líneas). Es buena base para visitar Chichén Itzá (a unos 40 km) y Ek Balam. Horarios y tarifas cambian: confírmalos con la línea."
+ },
+ {
+  "t": "Valladolid qué hacer",
+  "v": "2026-12-27",
+  "r": "valladolid",
+  "a": "🏛️ En Valladolid, Yucatán, visita el cenote Zací en el centro, el Convento de San Bernardino de Siena, la Calzada de los Frailes y el parque central. Cerca están Ek Balam, Chichén Itzá y los cenotes de la zona. Es un pueblo mágico con buena comida yucateca."
+ },
+ {
+  "t": "Candelaria tamales",
+  "v": "2026-12-27",
+  "r": "candelaria|2 de febrero.*tamales",
+  "a": "🫔 El Día de la Candelaria es el 2 de febrero: quien encontró un muñequito del Niño Dios en la Rosca de Reyes (6 de enero) invita tamales y atole. También se acostumbra llevar a bendecir al Niño Dios a misa y vestirlo."
+ },
+ {
+  "t": "Receta mole poblano",
+  "v": "2026-12-27",
+  "r": "^(?=.*\\bmole\\b)(?=.*(poblano|receta|como (hacer|preparar|se hace)))",
+  "a": "🍫 Mole poblano (8 porciones): tuesta y fríe 6 chiles (mulato, ancho y pasilla), ajonjolí, almendras, cacahuates, pasas, canela, clavo, pimienta, 1 plátano y 1 tortilla. Licúa con jitomate y 40 g de chocolate de mesa, fríe la pasta, diluye con 1.5 L de caldo de pollo y cuece 40 min a fuego bajo con sal y azúcar. Sirve sobre pollo cocido."
+ },
+ {
+  "t": "Puerto Morelos",
+  "v": "2026-12-27",
+  "r": "puerto morelos",
+  "a": "🐠 Puerto Morelos es un pueblo tranquilo unos 35 km al sur de Cancún, famoso por su arrecife (parte del Sistema Arrecifal Mesoamericano) para hacer snorkel, su plaza frente al mar, el Jardín Botánico Dr. Alfredo Barrera y el ferry a Cozumel. Se llega en colectivo o auto por la carretera 307."
+ },
+ {
+  "t": "Flamencos Yucatán",
+  "v": "2026-12-27",
+  "r": "flamenco|rio lagartos|celestun",
+  "a": "🦩 Para ver flamencos en Yucatán ve a Río Lagartos (unas 3 a 4 horas de Cancún) o a Celestún (cerca de Mérida), con paseos en lancha. Hay flamencos casi todo el año; los meses secos suelen ser buenos. Reserva con un guía local y confirma horarios."
+ },
+ {
+  "t": "Cancún a Chetumal",
+  "v": "2026-12-27",
+  "r": "^(?=.*chetumal)(?=.*(llego|llegar|ir de|autobus|ado|distancia|cuanto (tarda|dura|se hace)|como voy))",
+  "a": "🚌 De Cancún a Chetumal hay unos 380 km por la carretera 307: en autobús ADO o en auto son aproximadamente 5 a 6 horas. Desde Chetumal puedes seguir a Bacalar (unos 40 minutos). Confirma horarios y tarifas en la línea de autobuses."
+ },
+ {
+  "t": "Isla Contoy",
+  "v": "2026-12-27",
+  "r": "contoy",
+  "a": "🦜 Isla Contoy es parque nacional y reserva de aves al norte de Isla Mujeres. Se visita solo en tours autorizados desde Cancún o Isla Mujeres, con límite diario de visitantes (en 2023 se reportó un tope de 200), así que reserva con anticipación. Lleva bloqueador biodegradable; hay reglas para proteger la isla."
+ },
+ {
+  "t": "Clausura 2027 Liga MX",
+  "v": "2026-12-26",
+  "r": "clausura 2027|clasico (nacional|mexicano)|chivas.*america|america.*chivas|cuando (empieza|inicia|arranca).*(liga mx|clausura)",
+  "a": "⚽ El Clausura 2027 de la Liga MX arranca el viernes 8 de enero de 2027 con Atlante vs Querétaro (19:00, Estadio Banorte). El Clásico Nacional Chivas vs América está en la jornada 13, el 10 de abril, y la final se juega el 27 y 30 de mayo. Fechas y horarios pueden cambiar: confírmalos en ligamx.net."
+ },
+ {
+  "t": "Día de Reyes",
+  "v": "2026-12-26",
+  "r": "^(?!.*(receta|como (hacer|preparar|se hace))).*(dia de reyes|reyes magos)",
+  "a": "👑 El Día de Reyes es el 6 de enero: los niños reciben regalos de los Reyes Magos y la familia parte la Rosca de Reyes con chocolate caliente o atole. Quien encuentra el muñequito en su rebanada invita los tamales el 2 de febrero, Día de la Candelaria."
+ },
+ {
+  "t": "taxi aeropuerto Cancún",
+  "v": "2026-12-26",
+  "r": "^(?!.*uber)(?=.*(taxi|traslado))(?=.*aeropuerto)(?=.*(cuanto|precio|costo|tarifa|zona hotelera|centro|hotel))",
+  "a": "🚕 Del aeropuerto de Cancún hay taxi oficial (cooperativa, en mostradores dentro de la terminal), traslado privado reservado, o autobús ADO a la zona hotelera y al centro. Las tarifas del taxi dependen de la zona y cambian: pregunta y confirma el precio ANTES de subir, y evita ofertas de gente que te aborda en la sala."
+ },
+ {
+  "t": "capital de Francia",
+  "v": "2026-12-26",
+  "r": "capital (de |del )?(francia|francesa)",
+  "a": "🗼 La capital de Francia es París, a orillas del río Sena. Es famosa por la Torre Eiffel, el Louvre, Notre-Dame y su gastronomía."
+ },
+ {
+  "t": "capitales del mundo",
+  "v": "2026-12-26",
+  "r": "capital (de |del )?(espana|italia|alemania|canada|estados unidos|eeuu|brasil|argentina|colombia|reino unido|inglaterra|australia|peru|chile|cuba)",
+  "a": "🌍 Algunas capitales: España, Madrid; Italia, Roma; Alemania, Berlín; Canadá, Ottawa; Estados Unidos, Washington D.C.; Brasil, Brasilia; Argentina, Buenos Aires; Colombia, Bogotá; Reino Unido, Londres; Australia, Canberra; Perú, Lima; Chile, Santiago; Cuba, La Habana. ¿De cuál país quieres saber más?"
+ },
+ {
+  "t": "Mundial 2030",
+  "v": "2026-12-26",
+  "r": "mundial.*2030|2030.*mundial",
+  "a": "🏆 El Mundial 2030 tendrá como sedes principales a España, Portugal y Marruecos; además, para el centenario del torneo, habrá partidos inaugurales en Uruguay, Argentina y Paraguay. Se espera de nuevo un formato de 48 selecciones. Fechas y sedes exactas: confírmalas en fifa.com."
+ },
+ {
+  "t": "qué hacer en Mérida",
+  "v": "2026-12-25",
+  "r": "(que hacer|que ver|que visitar|plan).*merida|merida.*(que hacer|que ver|turismo)",
+  "a": "🏛️ En Mérida, Yucatán: camina el Paseo de Montejo, la Plaza Grande con la Catedral y el Palacio de Gobierno, prueba cochinita y sopa de lima, y visita el mercado Lucas de Gálvez. Desde ahí hay paseos a Uxmal, Celestún y haciendas. Confirma horarios de museos y zonas arqueológicas."
+ },
+ {
+  "t": "Cancún a Mérida",
+  "v": "2026-12-25",
+  "r": "(cancun|aeropuerto).*(a|hasta|para ir a) merida|(llego|ir|viajar|ruta|autobus|ado).*merida.*(desde )?cancun|cancun.*merida",
+  "a": "🚌 De Cancún a Mérida hay unos 320 km por carretera: en autobús (ADO desde la terminal del centro) o auto son aproximadamente 4 a 5 horas. También hay opciones de Tren Maya; revisa rutas, horarios y precios en las páginas oficiales, porque cambian."
+ },
+ {
+  "t": "Cancún a Chichén",
+  "v": "2026-12-25",
+  "r": "(llego|ir|viajar|visitar|tour|excursion).*chichen.*(desde )?cancun|cancun.*(a|hacia|para ir a) chichen",
+  "a": "🗺️ De Cancún a Chichén Itzá son unas 2.5 a 3 horas por carretera. Puedes ir en tour de un día (suele incluir cenote y comida), en autobús hacia Pisté o Valladolid, o en auto rentado. Sal temprano para evitar calor y filas; confirma horarios y entrada en el sitio del INAH."
+ },
+ {
+  "t": "qué hacer Playa del Carmen",
+  "v": "2026-12-25",
+  "r": "(que hacer|que ver|que visitar|plan|conviene).*playa del carmen|playa del carmen.*(que hacer|que ver|turismo)",
+  "a": "🏖️ En Playa del Carmen: pasea por la Quinta Avenida, ve a Playa Mamitas o Parque Fundadores, toma el ferry a Cozumel y haz snorkel o cenotes cercanos. Está a cerca de una hora de Cancún. Confirma horarios y tarifas del ferry."
+ },
+ {
+  "t": "parques acuáticos",
+  "v": "2026-12-25",
+  "r": "parque.* acuatico|parques acuaticos|wet.?n.?wild|toboganes",
+  "a": "💦 Parques acuáticos y de agua cerca de Cancún: Wet'n Wild en la Zona Hotelera, y más al sur Xel-Há (parque natural con snorkel) y Xcaret. Precios y horarios cambian por temporada; confirma en sus sitios oficiales."
+ },
+ {
+  "t": "Xcaret precio",
+  "v": "2026-12-25",
+  "r": "xcaret.*(cuanto|precio|cuesta|costo|boleto|entrada)|(cuanto|precio|cuesta|costo|boleto|entrada).*xcaret|que es (el )?xcaret",
+  "a": "🎟️ Xcaret es un parque ecoarqueológico en la Riviera Maya, a cerca de una hora al sur de Cancún, con ríos subterráneos, show nocturno y fauna. El precio varía por temporada y paquete (hay promociones y tarifas para residentes); consulta y compra solo en el sitio oficial xcaret.com."
+ },
+ {
+  "t": "transporte público Cancún",
+  "v": "2026-12-25",
+  "r": "transporte publico|como me muevo en cancun|moverse en cancun|autobus.*(zona hotelera|centro)|camion.*cancun|ruta (1|2|r1|r2)",
+  "a": "🚌 En Cancún, las rutas urbanas (como la R1 y R2 por la Av. Tulum y la Zona Hotelera) son la opción económica; el sistema está en cambio hacia Mobi, así que confirma tarifa y forma de pago al abordar. También hay taxis oficiales, Uber y renta de auto. Paga solo tarifas oficiales."
+ },
+ {
+  "t": "restaurantes Cancún",
+  "v": "2026-12-25",
+  "r": "(mejores|buenos|recomiend\\w*).*restaurantes.*cancun|donde comer.*cancun|restaurantes.*cancun",
+  "a": "🍽️ Para comer en Cancún: en el centro prueba el Parque de las Palapas, el Mercado 28 y la Av. Yaxchilán (cocina yucateca, mariscos y tacos a buen precio); en la Zona Hotelera y Puerto Cancún hay restaurantes con vista y menú internacional. Revisa reseñas recientes y reserva en temporada alta."
+ },
+ {
+  "t": "conciertos Cancún",
+  "v": "2026-12-25",
+  "r": "(concierto|conciertos|espectaculo|festival).*cancun|cancun.*(concierto|conciertos)",
+  "a": "🎤 Para conciertos y espectáculos en Cancún revisa la cartelera de Ticketmaster México, las redes de los foros y de la ciudad, y la agenda de eventos del sitio. Las fechas se anuncian con poca anticipación; compra solo en canales oficiales."
+ },
+ {
+  "t": "receta enchiladas",
+  "v": "2026-12-25",
+  "r": "receta.* enchiladas|enchiladas.*receta|como (hacer|preparar) enchiladas",
+  "a": "🌯 Enchiladas verdes (4 porciones): licúa 6 tomates verdes cocidos, 2 chiles serranos, cilantro, ajo y sal; fríe la salsa. Pasa 12 tortillas por aceite, rellénalas con pollo deshebrado, enróllalas y báñalas con la salsa. Sirve con crema, queso fresco y cebolla."
+ },
+ {
+  "t": "manejar en México",
+  "v": "2026-12-16",
+  "r": "(licencia).*(manejar|conducir|estados unidos|eeuu|extranjer)|(manejar|conducir).*(mexico|cancun|licencia)",
+  "a": "🚗 Sí: una licencia de conducir de Estados Unidos vigente es válida en México; llévala siempre contigo. El seguro de tu país normalmente no basta: necesitas seguro de responsabilidad civil de una aseguradora mexicana (al rentar, pregúntalo). Evita manejar entre ciudades de noche."
+ },
+ {
+  "t": "vuelos desde Nueva York",
+  "v": "2026-12-16",
+  "r": "^(?=.*cancun)(?=.*(nueva york|new york|\\bnyc\\b|\\bjfk\\b))(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
+  "a": "✈️ Sí, hay vuelos sin escalas de Nueva York (JFK) a Cancún: American, Delta y JetBlue figuran en la ruta, con un vuelo de alrededor de 4 horas. Frecuencias y tarifas cambian, así que confirma con la aerolínea."
+ },
+ {
+  "t": "vuelos desde Vancouver",
+  "v": "2026-12-16",
+  "r": "^(?=.*cancun)(?=.*vancouver)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
+  "a": "✈️ Sí, hay vuelos directos de Vancouver (YVR) a Cancún: Air Canada, WestJet y Flair figuran en la ruta, con unas 6 horas de vuelo. Las frecuencias cambian por temporada, así que confirma con la aerolínea."
+ },
+ {
+  "t": "aeropuerto de Tulum",
+  "v": "2026-12-16",
+  "r": "(como (llego|llegar|ir|voy)|transporte|\\bado\\b|taxi).*aeropuerto (internacional )?de tulum",
+  "a": "🚌 Del aeropuerto de Tulum al pueblo: el autobús ADO tarda unos 50 minutos hasta la terminal del centro y tiene pocas salidas al día. En taxi o auto es más directo, pero pregunta la tarifa antes de subir. Para la zona hotelera se necesita otro traslado. Confirma horarios y precios en ADO."
+ },
+ {
+  "t": "horario de bancos",
+  "v": "2026-12-16",
+  "r": "(horario|a que hora|abren|cierran).*\\bbancos?\\b|\\bbancos?\\b.*(horario|abren|cierran)",
+  "a": "🏦 En México la mayoría de las sucursales bancarias atiende de lunes a viernes de 9:00 a 16:00; algunas también abren sábado, y varía según banco y sucursal. Los cajeros suelen estar disponibles fuera de ese horario. Confirma en la app o sitio de tu banco, sobre todo en días festivos."
+ },
+ {
+  "t": "vapeadores en México",
+  "v": "2026-12-16",
+  "r": "\\bvape(s|ar|o)?\\b|vapeador|vaporizador|cigarro electronico|cigarrillo electronico",
+  "a": "🚭 No lleves vapeador a México: su comercio está prohibido y la aduana puede retenerlo, incluidos líquidos y accesorios, con posibles sanciones. Confirma las reglas vigentes en Aduanas (ANAM) antes de viajar."
+ },
+ {
+  "t": "menores que viajan",
+  "v": "2026-12-16",
+  "r": "(menor(es)?( de edad)?|\\bninos?\\b|\\bhijos?\\b).*(documentos?|pasaporte|permiso|requisitos?|formato).*(viajar|entrar|salir|mexico|cancun)|(documentos?|permiso|requisitos?).*(menor(es)?\\b|\\bhijos?\\b).*(viajar|entrar|salir|mexico|cancun)",
+  "a": "🧒 Menor extranjero que llega como turista: pasaporte vigente; Migración no pide permiso de los padres, pero con un tercero hoteles o servicios pueden exigir autorización notariada. Menores mexicanos o residentes que salgan sin sus padres necesitan formato SAM o permiso notarial. Confirma con el INM, tu consulado y la aerolínea."
+ },
+ {
+  "t": "luces y pista en Cancún",
+  "v": "2026-12-16",
+  "r": "(patinar|pista de hielo|villa navidena|luces (de navidad|navidenas)|adornos navidenos)",
+  "a": "⛸️ En Cancún, las Villas Navideñas del Malecón Tajamar tienen pista de patinaje, trenecito y luces, con entrada gratis, hasta el 6 de enero de 2027, de 16:00 a 23:00 (algunos juegos cobran). En la Zona Hotelera está Magia en Arena (km 5). Confirma horarios antes de ir."
+ },
+ {
+  "t": "FITUR 2027",
+  "v": "2026-12-16",
+  "r": "\\bfitur\\b",
+  "a": "🌍 FITUR 2027, la feria internacional de turismo, es del 20 al 24 de enero de 2027 en IFEMA Madrid. Del 20 al 22 es para profesionales y el 23 y 24 abre al público. Confirma detalles en ifema.es/fitur."
+ },
+ {
+  "t": "Carnaval 2027",
+  "v": "2026-12-16",
+  "r": "carnaval.*(cancun|cozumel)|(cancun|cozumel).*carnaval",
+  "a": "🎭 Carnaval 2027: en Cancún se anunció del 5 al 9 de febrero, con elección de reyes el 9 y 10 de enero en el Parque de las Palapas. En Cozumel se prevé del 6 al 10 de febrero. Confirma el programa oficial, porque puede cambiar."
+ },
+ {
+  "t": "Cancún en enero",
+  "v": "2026-12-16",
+  "r": "(que (hacer|puedo hacer|hago|hay|ver)|actividades|eventos|planes?).*cancun.*\\benero\\b|\\benero\\b.*(que hacer|actividades|eventos).*cancun",
+  "a": "📅 En enero en Cancún: playa y paseos en temporada seca (con algún frente frío), Villas Navideñas en Tajamar y Rosca de Reyes hasta el 6, y elección de reyes del Carnaval el 9 y 10 en el Parque de las Palapas. Confirma fechas antes de ir."
+ },
+ {
+  "t": "qué hacer en Bacalar",
+  "v": "2026-12-16",
+  "r": "\\bbacalar\\b",
+  "a": "🛶 En Bacalar, al sur de Quintana Roo, cerca de Chetumal: nada o haz kayak en la Laguna de los Siete Colores, conoce el Cenote Azul y el Fuerte de San Felipe, y pasea por el pueblo. Cuida la laguna: usa solo operadores responsables y no pises los estromatolitos."
+ },
+ {
+  "t": "qué hacer en Cozumel",
+  "v": "2026-12-16",
+  "r": "(que (hacer|puedo hacer|hago|ver)|actividades|lugares).*cozumel",
+  "a": "🤿 En Cozumel: bucea o haz snorkel en arrecifes como Palancar, visita el Parque Punta Sur (faro y manglares), Chankanaab, la zona maya de San Gervasio y el malecón de San Miguel. Confirma horarios, precios y estado del mar antes de ir."
+ },
+ {
+  "t": "box de diciembre",
+  "v": "2026-12-28",
+  "r": "(pelea|peleas|funcion|cartelera).*(box|boxeo)|(box|boxeo).*(este mes|pelea|cartelera|diciembre)",
+  "a": "🥊 Box: la cartelera cambia cada semana. Para peleas próximas y resultados revisa la agenda deportiva del sitio y confirma horarios y transmisión en los canales oficiales de cada promotor."
+ },
+ {
+  "t": "receta de bacalao",
+  "v": "2026-12-16",
+  "r": "(receta|como (hacer|preparar|hago|preparo|se hace)).*bacalao|bacalao.*(receta|navideno|a la vizcaina)",
+  "a": "🐟 Bacalao navideño (8 porciones): desala 500 g de bacalao 24 h en frío, cambiando el agua varias veces; cuécelo y desmenúzalo. Sofríe cebolla y ajo en aceite de oliva, agrega 1.5 kg de jitomate molido y reduce. Añade bacalao, papitas, aceitunas, alcaparras y chiles güeros; cocina 20 min."
+ },
+ {
+  "t": "Mundial 2026 campeón",
+  "v": "2026-12-15",
+  "r": "^(?!.*(femenil|femenino|2027|2030|sub))(?=.*mundial)(?=.*(2026|ultimo))(?=.*(gano|campeon|final|quien))",
+  "a": "🏆 España es campeona del Mundial 2026: venció 1-0 a Argentina en la final, tras tiempo extra, el 19 de julio de 2026 en el estadio de Nueva York/Nueva Jersey. Fue su segundo título mundial. El torneo se jugó en México, EE.UU. y Canadá."
+ },
+ {
+  "t": "ferry a Cozumel",
+  "v": "2026-12-15",
+  "r": "(como (llego|llegar|ir|voy|me voy|cruzo)|ferry|barco|transporte|cruzar).*cozumel|cozumel.*(ferry|como (llego|llegar|ir)|llegar)",
+  "a": "⛴️ A Cozumel se llega en ferry desde Playa del Carmen (Ultramar, cruce de unos 35 minutos) o en avión al aeropuerto de la isla. Desde el aeropuerto de Cancún toma un autobús o traslado a Playa del Carmen y de ahí el ferry. Confirma horarios y precios en la naviera antes de viajar."
+ },
+ {
+  "t": "llegar a Holbox",
+  "v": "2026-12-15",
+  "r": "holbox",
+  "a": "🐋 A Holbox se llega por carretera hasta Chiquilá (autobús ADO desde el centro de Cancún, unas 3 a 3.5 horas) y de ahí un ferry de 20 a 25 minutos con salidas casi cada hora. Es una isla sin autos: se usan carritos de golf y bicicletas. Tiene playas tranquilas, kayak y paseos en lancha. Confirma horarios y tarifas antes de ir."
+ },
+ {
+  "t": "Tren Maya al aeropuerto",
+  "v": "2026-12-15",
+  "r": "tren maya.*(aeropuerto|terminal)|(aeropuerto|terminal).*tren maya",
+  "a": "🚆 Sí: la estación Cancún Aeropuerto del Tren Maya está junto al aeropuerto, con conexión de transporte intermodal a las terminales. Confirma horarios, rutas y boletos en el sitio oficial del Tren Maya, porque pueden cambiar."
+ },
+ {
+  "t": "receta de tamales",
+  "v": "2026-12-15",
+  "r": "(receta|como (hacer|preparar|hago|preparo|se hacen?)).*tamales?|tamales?.*(receta|como (hacer|preparar|se hacen?))",
+  "a": "🫔 Tamales (aprox. 12): bate 250 g de manteca con 1 cdta de sal y 1 de polvo para hornear; alterna con 500 g de masa para tamal y 2 tazas de caldo tibio hasta que una bolita flote en agua. Unta la masa en hojas de maíz remojadas, rellena con salsa y pollo o cerdo, dobla y cuece al vapor 1 hora a 1 h 15 min."
+ },
+ {
+  "t": "posadas navideñas",
+  "v": "2026-12-15",
+  "r": "posadas?\\b",
+  "a": "🎉 Las posadas son fiestas tradicionales del 16 al 24 de diciembre que recuerdan el camino de María y José a Belén. Hay villancicos, piñatas, ponche, tamales y colación. Se celebran en casas, escuelas, trabajos y plazas."
+ },
+ {
+  "t": "hospedaje en Cancún",
+  "v": "2026-12-15",
+  "r": "(mejor|donde).*(zona|lugar|hospedar|quedar|alojar|hotel).*cancun|cancun.*(mejor zona|donde (hospedar|quedar|alojar))",
+  "a": "🏨 En Cancún: la Zona Hotelera tiene playa, resorts y vida nocturna (más cara); el Centro es más económico y local, con buena comida y autobuses; si buscas calma, mira Puerto Morelos o Isla Mujeres. Elige según tu presupuesto y si quieres playa a pie."
+ },
+ {
+  "t": "taxi seguro Cancún",
+  "v": "2026-12-15",
+  "r": "(taxi|transporte).*(seguro|confiable)|(seguro|confiable).*taxi",
+  "a": "🚕 Para taxi seguro en Cancún: usa taxis oficiales de mostrador en el aeropuerto o pide a tu hotel, acuerda la tarifa antes de subir y pide recibo. Evita ofertas en la calle que parezcan demasiado baratas. Un traslado reservado de antemano da más certeza."
+ },
+ {
+  "t": "tradiciones Año Nuevo",
+  "v": "2026-12-15",
+  "r": "(tradiciones?|costumbres?|rituales?|que se hace).*ano nuevo|ano nuevo.*(tradiciones?|costumbres?|rituales?)",
+  "a": "🍇 Año Nuevo en México: se comen 12 uvas a las 12 campanadas pidiendo un deseo por cada una, hay quienes usan ropa interior roja (amor) o amarilla (dinero), salen a caminar con maletas para atraer viajes y se brinda con ponche o sidra."
+ },
+ {
+  "t": "comida en Oaxaca",
+  "v": "2026-12-15",
+  "r": "oaxaca.*(comer|comida|platillos?|gastronomia)|(comer|comida|platillos?).*oaxaca",
+  "a": "🌶️ En Oaxaca prueba mole negro y los otros moles, tlayudas, quesillo, memelas, tasajo, chapulines y chocolate con pan de yema, además de mezcal. Los mercados 20 de Noviembre y Benito Juárez son un buen lugar para empezar."
+ },
+ {
+  "t": "ubicación Chichén Itzá",
+  "v": "2026-12-15",
+  "r": "(donde (queda|esta)|ubicacion).*chichen",
+  "a": "🗺️ Chichén Itzá está en el estado de Yucatán, a unas 2.5 a 3 horas por carretera desde Cancún (hay autobuses y tours de un día). Es una de las siete maravillas del mundo moderno. Ve temprano para evitar calor y filas."
+ },
+ {
+  "t": "cenotes cerca de Cancún",
+  "v": "2026-12-15",
+  "r": "cenotes?.*(cancun|cerca|mejores|recomiend)|(mejores|recomiend).*cenotes?",
+  "a": "💧 Cenotes cercanos a Cancún: los de la Ruta de los Cenotes en Puerto Morelos, y más al sur, Dos Ojos y Gran Cenote cerca de Tulum. También Ik Kil, junto a Chichén Itzá. Lleva bloqueador biodegradable y confirma horarios y entradas antes de ir."
+ },
+ {
+  "t": "vuelos desde Madrid",
+  "v": "2026-12-14",
+  "r": "^(?=.*cancun)(?=.*madrid)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
+  "a": "✈️ Sí, hay vuelos sin escalas de Madrid (MAD) a Cancún (CUN): Air Europa, Iberojet y World2Fly figuran en la ruta, con unas 11 horas de vuelo. Las frecuencias cambian por temporada, así que confirma fechas y tarifas con la aerolínea."
+ },
+ {
+  "t": "vuelos desde Bogotá",
+  "v": "2026-12-14",
+  "r": "^(?=.*cancun)(?=.*bogota)(?=.*(vuelo|volar|directo|cuanto (dura|tarda)))",
+  "a": "✈️ Un vuelo directo de Bogotá a Cancún dura cerca de 4 horas. Avianca, Wingo y Viva figuran con vuelos sin escalas. Confirma frecuencias y tarifas con la aerolínea, y revisa los requisitos de entrada a México para tu pasaporte."
+ },
+ {
+  "t": "cómo ir a Playa del Carmen",
+  "v": "2026-12-14",
+  "r": "(como (llego|llegar|ir|voy|me voy)|transporte|autobus).*cancun.*\\b(a|hasta|para) playa del carmen|como (llego|llegar|ir|voy) (a|hasta) playa del carmen",
+  "a": "🚌 De Cancún a Playa del Carmen: el autobús ADO sale del aeropuerto y del centro, y el trayecto suele durar de 1 h 15 a 1 h 50 según salida y tráfico. También puedes ir en taxi, traslado privado o auto por la carretera 307. Confirma horarios y tarifas con ADO."
+ },
+ {
+  "t": "temperatura del mar",
+  "v": "2026-12-14",
+  "r": "(temperatura|fria|caliente|tibia).*\\b(mar|oceano)\\b|\\b(mar|oceano)\\b.*(temperatura|fria|caliente|tibia)",
+  "a": "🌊 En diciembre el mar en Cancún ronda los 27 a 28 °C en promedio, así que se puede nadar a gusto. Con frentes fríos puede haber oleaje y bandera roja: respeta las señales de la playa."
+ },
+ {
+  "t": "playas públicas",
+  "v": "2026-12-14",
+  "r": "playas?.*(gratis|gratuitas?|publicas?|cobran)",
+  "a": "🏖️ En México las playas son de acceso público. En Cancún puedes ir sin pagar a Playa Delfines, Playa Tortugas, Playa Langosta, Gaviota Azul o Playa Marlín; camastros, sombrillas y consumos sí pueden cobrarse. Revisa la bandera antes de nadar."
+ },
+ {
+  "t": "entrada a Chichén Itzá",
+  "v": "2026-12-14",
+  "r": "(cuanto (cuesta|vale|es|sale)|precios?|entrada|boleto|horarios?).*chichen|chichen.*(cuesta|precios?|entrada|boleto|horarios?|abre)",
+  "a": "🏛️ Chichén Itzá: según INAH y reportes de 2026, la entrada total es de 697 pesos para extranjeros y 310 para mexicanos (cuota federal más estatal). Abre de 8:00 a 17:00, último acceso a las 16:00. Tours y transporte van aparte. Confirma el precio antes de ir, suele cambiar."
+ },
+ {
+  "t": "Uber en el aeropuerto",
+  "v": "2026-12-14",
+  "r": "\\buber\\b.*aeropuerto|aeropuerto.*\\buber\\b",
+  "a": "🚕 Uber puede dejarte en el aeropuerto de Cancún, pero recogerte ahí es problemático: la autoridad federal de transporte no lo autoriza, aunque hay un amparo en disputa. Para salir sin líos usa taxi autorizado, ADO o un traslado reservado."
+ },
+ {
+  "t": "llevar un dron",
+  "v": "2026-12-14",
+  "r": "\\bdron(es)?\\b|\\bdrone",
+  "a": "🚁 Puedes llevar un dron para uso personal. En México, los de 250 g o menos (con batería y cámara) no requieren registro. No vueles de noche, fuera de tu vista, a más de 122 m ni a menos de 9.2 km de un aeropuerto. Confirma reglas en aduana, AFAC y en parques o zonas arqueológicas."
+ },
+ {
+  "t": "Rosca de Reyes",
+  "v": "2026-12-14",
+  "r": "^(?!.*(receta|como (hacer|preparar|se hace))).*rosca de reyes",
+  "a": "👑 La Rosca de Reyes se parte el 6 de enero, Día de Reyes. A quien le toca el muñequito del Niño Dios, la costumbre es que invite los tamales el 2 de febrero, Día de la Candelaria."
+ },
+ {
+  "t": "receta de buñuelos",
+  "v": "2026-12-14",
+  "r": "(receta|como (hacer|preparar|hago|preparo|se hacen?)).*bunuelos?|bunuelos?.*receta",
+  "a": "🥠 Buñuelos (12 aprox.): mezcla 500 g de harina, 1 huevo, 50 g de manteca, 1 cdita de polvo para hornear, sal y agua tibia con anís. Amasa, reposa 30 min, estira muy delgado y fríe en aceite caliente. Báñalos con miel de piloncillo y canela."
+ },
+ {
+  "t": "ponche navideño",
+  "v": "2026-12-14",
+  "r": "(receta|como (hacer|preparar|hago|preparo|se hace)).*ponche|ponche.*(receta|navideno)",
+  "a": "🍵 Ponche navideño (8 tazas): hierve 2 L de agua con 1 piloncillo, 2 rajas de canela y 50 g de tamarindo. Agrega 10 tejocotes, 3 guayabas, 2 manzanas, 1 taza de caña en trozos y ciruela pasa. Cocina a fuego bajo 30 a 40 min y sirve caliente."
+ },
+ {
+  "t": "NFL y Super Bowl",
+  "v": "2026-12-28",
+  "r": "\\bnfl\\b|super ?bowl",
+  "a": "🏈 NFL: la temporada regular termina a inicios de enero y luego vienen los playoffs. El Super Bowl LXI es el 14 de febrero de 2027 en el SoFi Stadium de Los Ángeles. Para partidos de hoy y horarios, mira la agenda deportiva del sitio."
+ },
+ {
+  "t": "ver tortugas",
+  "v": "2026-12-14",
+  "r": "^(?!.*playa tortugas)(?=.*tortugas)(?=.*(\\bver\\b|liberar|liberacion|soltar|temporada|anida|desov|marinas))",
+  "a": "🐢 En Cancún las tortugas marinas anidan y nacen aproximadamente de mayo a octubre, así que en diciembre normalmente no hay liberaciones. En temporada, únete a una liberación organizada por un campamento tortuguero u hotel, sin flash y sin tocar nidos."
+ },
+ {
+  "t": "plan si llueve",
+  "v": "2026-12-14",
+  "r": "(que (hacer|puedo hacer|hago)|actividades|planes?).*(llueve|lluvia|lloviendo|lluvioso)",
+  "a": "🌧️ Si llueve en Cancún: visita el Museo Maya de Cancún, el acuario, un centro comercial como La Isla, toma una clase de cocina, date un spa o disfruta tu hotel. Con tormenta eléctrica evita mar y cenotes abiertos, y confirma que tu tour siga en pie."
+ },
+ {
+  "t": "presupuesto del viaje",
+  "v": "2026-12-14",
+  "r": "(cuanto (dinero )?(necesito|se necesita|gasto|se gasta)|presupuesto).*(cancun|semana)",
+  "a": "💰 Depende mucho de tu estilo: calcula hospedaje, comida, transporte y tours por separado, más el Visitax si eres extranjero y un 10 a 15% de propinas. Ahorras alojándote en el centro, comiendo en mercados y usando camiones urbanos. Dime cuántos días y cuántas personas y te ayudo a planear."
+ },
+ {
+  "t": "tren maya",
+  "v": "2026-12-14",
+  "r": "(que es|como funciona|hablame|informacion|cuentame).*tren maya|^(el )?tren maya\\??$",
+  "a": "🚆 El Tren Maya es un tren de pasajeros de unos 1,554 km que recorre Quintana Roo, Yucatán, Campeche, Tabasco y Chiapas, con 34 estaciones y paraderos. Conecta lugares como Cancún (incluido el aeropuerto), Tulum, Mérida y Palenque. Consulta horarios y precios en su sitio oficial antes de viajar."
+ },
+ {
+  "t": "cómo ir a Tulum",
+  "v": "2026-12-14",
+  "r": "(como (llego|llegar|ir|voy|me voy)|transporte|autobus).*(de|desde) (el aeropuerto de )?cancun (a|hasta) tulum|como (llego|llegar|ir|voy) (a|hasta) tulum",
+  "a": "🚌 De Cancún a Tulum: en autobús ADO son unas 2.5 a 3 horas; en Tren Maya, cerca de 2 horas desde la estación del aeropuerto; en auto, alrededor de 2 horas por la carretera 307. La estación del tren queda fuera del centro, así que calcula ese traslado. Confirma horarios y precios."
+ },
+ {
+  "t": "entrada a Tulum",
+  "v": "2026-12-14",
+  "r": "(entrada|entrar|boleto).*(tulum|jaguar)|(tulum|jaguar).*(entrada|boleto)|parque (del )?jaguar",
+  "a": "🏛️ Zona arqueológica de Tulum: según reportes de noviembre de 2026, la tarifa unificada es de 265 pesos para extranjeros y 80 para mexicanos, y abre de 8:00 a 17:00 (último acceso 15:30). El Parque del Jaguar y sus playas son de acceso gratuito. Precios y horarios pueden cambiar: confirma con el INAH."
+ },
+ {
+  "t": "ferry Isla Mujeres",
+  "v": "2026-12-14",
+  "r": "(como (llego|llegar|ir|voy)|ferry|barco|transporte).*isla mujeres|isla mujeres.*(ferry|barco)",
+  "a": "⛴️ A Isla Mujeres se llega en ferry: desde Puerto Juárez (centro de Cancún) son unos 20 minutos, y desde la Zona Hotelera, por ejemplo Playa Tortugas, unos 30. Revisa horarios y tarifas con la empresa naviera el día de tu viaje."
+ },
+ {
+  "t": "tiburón ballena",
+  "v": "2026-12-14",
+  "r": "tiburon(es)? ballena|whale shark",
+  "a": "🦈 El nado con tiburón ballena en Quintana Roo es de temporada: del 15 de mayo al 17 de septiembre, así que en diciembre no se puede. Se sale sobre todo desde Isla Mujeres, Holbox y Cancún; elige un operador autorizado y respeta las reglas de no tocarlos."
+ },
+ {
+  "t": "vuelos desde Toronto",
+  "v": "2026-12-14",
+  "r": "(vuelos?|volar|directo).*toronto|toronto.*(vuelos?|directo)",
+  "a": "✈️ Sí, hay vuelos directos de Toronto (YYZ) a Cancún: Air Canada, Air Transat, WestJet, Flair y Porter tienen la ruta, con unas 4 horas y media de vuelo. Las frecuencias cambian según la temporada, así que confirma fechas y tarifas con la aerolínea."
+ },
+ {
+  "t": "Visitax",
+  "v": "2026-12-14",
+  "r": "visitax|impuesto (de |al )?turis",
+  "a": "💵 El Visitax es el cobro de Quintana Roo a turistas extranjeros. Desde febrero de 2026 es de 293 pesos por persona (suele actualizarse cada año). Págalo solo en el sitio oficial visitax.gob.mx; otras páginas con nombre parecido no son del gobierno."
+ },
+ {
+  "t": "medicamentos a México",
+  "v": "2026-12-14",
+  "r": "(llevar|traer|meter|ingresar|entrar con|viajar con|paso con|pasar).*(medicamento|medicina|medicinas|pastillas|receta medica)",
+  "a": "💊 Puedes entrar a México con medicamentos de uso personal: lleva receta o carta médica (de preferencia traducida al español), solo la cantidad para tu viaje, y decláralos en aduana. Ojo: algunos que en otros países se venden sin receta, como la pseudoefedrina, están controlados o prohibidos. Confirma con la embajada de México o COFEPRIS."
+ },
+ {
+  "t": "pasaporte desde EE.UU.",
+  "v": "2026-12-14",
+  "r": "pasaporte.*(estados unidos|eeuu|ee\\. ?uu|\\busa\\b)|(estados unidos|eeuu|ee\\. ?uu|\\busa\\b).*pasaporte",
+  "a": "🛂 Sí. Para volar de Estados Unidos a Cancún necesitas pasaporte en libreta (passport book), vigente al entrar; la tarjeta de pasaporte no sirve para viajes aéreos. Los requisitos pueden cambiar y dependen de tu nacionalidad: confirma en travel.state.gov o con el consulado de México."
+ },
+ {
+  "t": "Navidad y Año Nuevo",
+  "v": "2026-12-28",
+  "r": "^(?!.*(clima|receta|vuelo|hotel))(?=.*cancun)(?=.*(navidad|ano nuevo|fin de ano|nochevieja))",
+  "a": "🎄 Año Nuevo en Cancún: hay fiestas y cenas con boleto en la Zona Hotelera y cenas especiales en hoteles. La Villa Navideña de Happi Arena ya terminó el 24 de diciembre; revisa si hay otras Villas Navideñas abiertas. Reserva con anticipación y confirma fechas y precios con los organizadores."
+ },
+ {
+  "t": "Mundial Femenil 2027",
+  "v": "2026-12-14",
+  "r": "mundial.*(femenil|femenino)|(femenil|femenina).*mundial|brasil 2027",
+  "a": "⚽ El Mundial Femenil de Brasil 2027 es del 24 de junio al 25 de julio. México está en el Grupo G: juega contra Japón el 28 de junio, Argelia el 3 de julio y Países Bajos el 8 de julio. Confirma horarios en el sitio de FIFA."
+ },
+ {
+  "t": "final Liga MX",
+  "v": "2026-12-14",
+  "r": "^(?!.*(clausura|femenil))(?=.*(liga mx|apertura 2026|cruz azul))(?=.*(final|campeon|quien gano))",
+  "a": "🏆 Cruz Azul es campeón del Apertura 2026 y logra el bicampeonato: venció 5-4 en penales a Chivas el 13 de diciembre, tras empatar 3-3 en el marcador global."
+ },
+ {
+  "t": "próximo partido del Tri",
+  "v": "2026-12-14",
+  "r": "^(?!.*(femenil|femenina|mundial))(?=.*(cuando juega|proximo partido|siguiente partido))(?=.*(seleccion|\\btri\\b))",
+  "a": "⚽ El próximo partido anunciado de la Selección Mexicana varonil es un amistoso contra Guatemala el domingo 31 de enero de 2027, en el Q2 Stadium de Austin, Texas. Confirma el horario en los canales oficiales de la selección."
+ },
+ {
+  "t": "frentes fríos Cancún",
+  "v": "2026-12-14",
+  "r": "^(?!.*(hoy|ahora))(?=.*(frentes? frios?))",
+  "a": "🧥 En Cancún los frentes fríos (nortes) llegan sobre todo de otoño a inicios de primavera y traen lluvia, viento y oleaje. El frío suele ser moderado; en eventos fuertes se han registrado 10 a 12 °C en Playa del Carmen y Tulum. Lleva una sudadera o chamarra ligera y revisa el pronóstico del Servicio Meteorológico Nacional."
+ },
+ {
+  "t": "capital de Japón",
+  "v": "2026-12-14",
+  "r": "capital (de |del )?(japon|japonesa)",
+  "a": "🗼 La capital de Japón es Tokio, una de las áreas metropolitanas más grandes del mundo."
+ }
 ]
