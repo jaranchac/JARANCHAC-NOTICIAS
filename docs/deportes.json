@@ -1,34 +1,7 @@
 {
- "actualizado": 1798518024331,
- "fuente": "ESPN, NFL.com, Bleacher Report, NBC Sports, Sky Sports, RTÉ, NHL.com, Boston Globe, VAVEL, Luz Noticias, PSN, El Sureste, Claro Sports, CBS Sports, Premier League, LaLiga, NBA.com, Récord, Superluchas, Tennis Tour Calendar, Fox Sports, Yahoo Sports, Hockey.com, CHL, LMP, Los Noticieristas, Hoops Nightly, SportBusy, footballdb, Football Web Pages, Washington Times, CBC, USA Hockey, Momento Deportivo, Proyecto Puente",
+ "actualizado": 1798542910766,
+ "fuente": "ESPN, NFL.com, NBA.com, NHL.com, Lethbridge Herald (AP), The Sports Leader, Los Noticieristas, Línea Directa, PSN, Luz Noticias, Bleacher Report, Yahoo Sports, VAVEL, Claro Sports, CBS Sports, Premier League, LaLiga, Récord, Superluchas, Fox Sports, Hockey.com, LMP, Momento Deportivo, Tennis Tour Calendar, footballdb",
  "agenda": [
-  {
-   "f": "2026-12-28",
-   "h": "20:15",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Monday Night Football)",
-   "e": "Giants de Nueva York vs Lions de Detroit",
-   "lugar": "Detroit",
-   "tv": "ESPN/ABC"
-  },
-  {
-   "f": "2026-12-28",
-   "h": "22:30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Timberwolves vs Nuggets",
-   "lugar": "Ball Arena, Denver",
-   "tv": "NBC y Peacock (EU)"
-  },
-  {
-   "f": "2026-12-28",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Mexicali en Jalisco, Navojoa en Culiacán, Mazatlán en Obregón, Los Mochis en Guasave y Nayarit en Hermosillo",
-   "lugar": "",
-   "nota": "Última semana de la temporada regular"
-  },
   {
    "f": "2026-12-29",
    "h": "14:00",
@@ -76,11 +49,36 @@
   },
   {
    "f": "2026-12-29",
+   "h": "19:00",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Red Wings de Detroit vs Rangers de Nueva York",
+   "lugar": "Madison Square Garden, Nueva York"
+  },
+  {
+   "f": "2026-12-29",
    "h": "20:00",
    "dep": "Básquetbol",
    "comp": "NBA",
    "e": "Heat vs Mavericks",
    "lugar": "Dallas"
+  },
+  {
+   "f": "2026-12-29",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Bucks vs Thunder",
+   "lugar": "Oklahoma City"
+  },
+  {
+   "f": "2026-12-29",
+   "h": "20:30",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Suecia vs Alemania",
+   "lugar": "Red Deer, Alberta",
+   "nota": "18:30 h de Alberta"
   },
   {
    "f": "2026-12-29",
@@ -90,6 +88,14 @@
    "e": "(18) Houston vs (17) Oregon",
    "lugar": "San Antonio",
    "tv": "ESPN"
+  },
+  {
+   "f": "2026-12-29",
+   "h": "21:00",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Blues de St. Louis vs Avalanche de Colorado",
+   "lugar": "Denver"
   },
   {
    "f": "2026-12-29",
@@ -647,6 +653,97 @@
   {
    "f": "2026-12-28",
    "dep": "Futbol americano",
+   "comp": "NFL · Semana 16 (Monday Night Football)",
+   "e": "Lions 17-10 Giants",
+   "nota": "Cuarto triunfo seguido de Detroit; el domingo va a Chicago por el título de la NFC Norte"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Timberwolves 113-101 Nuggets",
+   "nota": "Jaden McDaniels 25 puntos; Gobert 17 puntos y 20 rebotes"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Suns 110-107 Warriors",
+   "nota": "Devin Booker, 32 puntos"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Raptors 108-95 Pelicans",
+   "nota": "RJ Barrett, 27 puntos; octava derrota seguida de Nueva Orleans"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Hurricanes 6-2 Lightning"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Wild 4-3 Golden Knights",
+   "nota": "En tiempo extra"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Panthers 3-2 Predators",
+   "nota": "En tiempo extra"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Sharks 5-0 Jets"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Kings 3-2 Canucks"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Naranjeros 9-0 Jaguares",
+   "nota": "Arranca la última serie del rol regular"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Charros 8-0 Águilas"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Mayos 7-5 Tomateros"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Cañeros 5-4 Algodoneros"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Yaquis 4-2 Venados"
+  },
+  {
+   "f": "2026-12-28",
+   "dep": "Futbol americano",
    "comp": "NCAA · Military Bowl",
    "e": "Army 34-18 Virginia Tech",
    "nota": "Bajo viento y lluvia en Annapolis"
@@ -730,21 +827,8 @@
    "f": "2026-12-27",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 16",
-   "e": "Raiders 16-10 Titans"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
    "e": "Buccaneers 26-9 Falcons",
    "nota": "Sean Tucker corrió 125 yardas"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "Panthers 16-6 Steelers",
-   "nota": "La defensa de Carolina hizo cinco intercepciones"
   },
   {
    "f": "2026-12-27",
@@ -790,13 +874,6 @@
   },
   {
    "f": "2026-12-27",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Chequia 4-1 Letonia",
-   "nota": "Segundo triunfo de Chequia"
-  },
-  {
-   "f": "2026-12-27",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
    "e": "Águilas 5-3 Yaquis",
@@ -811,72 +888,10 @@
   },
   {
    "f": "2026-12-27",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Warriors 105-104 Timberwolves"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Lakers 110-98 Grizzlies"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "76ers 119-117 Clippers"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Nuggets 125-102 Pacers"
-  },
-  {
-   "f": "2026-12-27",
    "dep": "Hockey",
    "comp": "NHL",
    "e": "Oilers 4-3 Blue Jackets",
    "nota": "En tiempo extra; gol de Connor McDavid"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Canadiens 3-2 Stars",
-   "nota": "En tiempo extra"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Rangers 4-2 Blues"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Ducks 4-3 Avalanche"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Finlandia 5-2 Alemania"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Suecia 5-2 Eslovaquia"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Suiza 3-2 Noruega",
-   "nota": "En tiempo extra"
   },
   {
    "f": "2026-12-27",
@@ -904,12 +919,6 @@
    "comp": "Liga Mexicana del Pacífico",
    "e": "Venados 4-3 Algodoneros",
    "nota": "Mazatlán barre la serie"
-  },
-  {
-   "f": "2026-12-26",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Fenway Bowl",
-   "e": "James Madison 31-17 Pittsburgh"
   }
  ]
 }
