@@ -1,110 +1,7 @@
 {
- "actualizado": 1798542910766,
- "fuente": "ESPN, NFL.com, NBA.com, NHL.com, Lethbridge Herald (AP), The Sports Leader, Los Noticieristas, Línea Directa, PSN, Luz Noticias, Bleacher Report, Yahoo Sports, VAVEL, Claro Sports, CBS Sports, Premier League, LaLiga, Récord, Superluchas, Fox Sports, Hockey.com, LMP, Momento Deportivo, Tennis Tour Calendar, footballdb",
+ "actualizado": 1798604141461,
+ "fuente": "ESPN, NFL.com, NBA.com, NHL.com, Lethbridge Herald (AP), The Sports Leader, Los Noticieristas, Línea Directa, PSN, Luz Noticias, Bleacher Report, Yahoo Sports, VAVEL, Claro Sports, CBS Sports, Premier League, LaLiga, Récord, Superluchas, Fox Sports, Hockey.com, LMP, Momento Deportivo, Tennis Tour Calendar, footballdb, CBC, rdnewsnow, okstate.com, SI, beIN Sports, College Football Playoff",
  "agenda": [
-  {
-   "f": "2026-12-29",
-   "h": "14:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Birmingham Bowl",
-   "e": "East Carolina vs South Carolina",
-   "lugar": "Birmingham, Alabama",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "15:15",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Everton vs Manchester City",
-   "lugar": "Liverpool",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "16:30",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Finlandia vs Estados Unidos",
-   "lugar": "Alberta, Canadá",
-   "nota": "14:30 h de Alberta"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "17:30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Pop-Tarts Bowl",
-   "e": "Clemson vs Oklahoma State",
-   "lugar": "Orlando, Florida",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "19:00",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Noruega vs Canadá",
-   "lugar": "Rogers Place, Edmonton",
-   "nota": "17:00 h de Alberta"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "19:00",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Red Wings de Detroit vs Rangers de Nueva York",
-   "lugar": "Madison Square Garden, Nueva York"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "20:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Heat vs Mavericks",
-   "lugar": "Dallas"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "20:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Bucks vs Thunder",
-   "lugar": "Oklahoma City"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "20:30",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Suecia vs Alemania",
-   "lugar": "Red Deer, Alberta",
-   "nota": "18:30 h de Alberta"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "21:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Alamo Bowl",
-   "e": "(18) Houston vs (17) Oregon",
-   "lugar": "San Antonio",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "21:00",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Blues de St. Louis vs Avalanche de Colorado",
-   "lugar": "Denver"
-  },
-  {
-   "f": "2026-12-29",
-   "h": "22:30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Rockets vs Lakers",
-   "lugar": "Los Ángeles"
-  },
   {
    "f": "2026-12-30",
    "h": "11:30",
@@ -219,7 +116,7 @@
    "comp": "Mundial Juvenil IIHF Sub-20 2027",
    "e": "Chequia vs Canadá",
    "lugar": "Rogers Place, Edmonton",
-   "nota": "17:00 h de Alberta; misma noche: EU vs Suecia a las 21:30"
+   "nota": "17:00 h de Alberta; misma noche: EU vs Suecia a las 19:30 h (zona no indicada)"
   },
   {
    "f": "2026-12-31",
@@ -529,12 +426,39 @@
    "nota": "Programado a las 20:00 h (horario publicado sin zona); antes, Toluca vs Puebla"
   },
   {
+   "f": "2027-01-10",
+   "h": "",
+   "dep": "Futbol americano",
+   "comp": "NFL · Semana 18",
+   "e": "Cierre de la temporada regular: 16 partidos, entre ellos Lions vs Packers, Steelers vs Ravens y Chargers vs Broncos",
+   "lugar": "Varias sedes",
+   "nota": "Horarios por confirmar"
+  },
+  {
    "f": "2027-01-12",
    "h": "",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico · Semifinales",
    "e": "Arrancan las semifinales",
    "nota": "Del 12 al 20 de enero"
+  },
+  {
+   "f": "2027-01-14",
+   "h": "18:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · CFP semifinal (Orange Bowl)",
+   "e": "Semifinal del College Football Playoff",
+   "lugar": "Miami Gardens, Florida",
+   "tv": "TNT, truTV, HBO Max"
+  },
+  {
+   "f": "2027-01-15",
+   "h": "18:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · CFP semifinal (Sugar Bowl)",
+   "e": "Semifinal del College Football Playoff",
+   "lugar": "Nueva Orleans, Luisiana",
+   "tv": "ABC, ESPN"
   },
   {
    "f": "2027-01-16",
@@ -597,6 +521,15 @@
    "lugar": "Horsens, Dinamarca"
   },
   {
+   "f": "2027-01-25",
+   "h": "18:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · CFP Campeonato Nacional",
+   "e": "Final del College Football Playoff",
+   "lugar": "Allegiant Stadium, Las Vegas",
+   "tv": "ABC, ESPN"
+  },
+  {
    "f": "2027-01-30",
    "h": "",
    "dep": "Box",
@@ -650,6 +583,79 @@
   }
  ],
  "resultados": [
+  {
+   "f": "2026-12-29",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Everton 0-0 Manchester City",
+   "nota": "El City cierra el año con empate"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Birmingham Bowl",
+   "e": "South Carolina 35-27 East Carolina"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Pop-Tarts Bowl",
+   "e": "Oklahoma State 44-21 Clemson",
+   "nota": "Clemson termina la temporada 8-5"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Estados Unidos 2-1 Finlandia (TE)",
+   "nota": "Gol de Jacob Kvasnicka en tiempo extra; EU, líder del Grupo A"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Canadá 7-1 Noruega",
+   "nota": "Reschny con cuatro puntos; Canadá sigue invicto"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Chequia 4-1 Suiza",
+   "nota": "Doblete de Vaclav Nestrasil"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Mavericks 115-99 Heat",
+   "nota": "Cooper Flagg 39 puntos"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Thunder 116-104 Bucks"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Rangers 5-4 Red Wings"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Predators 5-4 Lightning"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Yaquis 9-4 Venados",
+   "nota": "Juego pendiente reprogramado, en Ciudad Obregón; jonrón de Reivaj García"
+  },
   {
    "f": "2026-12-28",
    "dep": "Futbol americano",
@@ -843,82 +849,6 @@
    "comp": "NFL · Semana 16",
    "e": "Chargers 22-20 Dolphins",
    "nota": "Gol de campo de Cameron Dicker para el triunfo"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "Saints 41-16 Cardinals",
-   "nota": "Spencer Rattler lanzó tres pases de anotación"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Thunder 119-102 Rockets",
-   "nota": "Jared McCain, 29 puntos"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Spurs 132-96 Hawks",
-   "nota": "Sin Victor Wembanyama (esguince de tobillo)"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Blackhawks 3-1 Flyers",
-   "nota": "Doblete de Frank Nazar en el tercer periodo"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Águilas 5-3 Yaquis",
-   "nota": "Jonrón de dos carreras de Moisés Gutiérrez; Mexicali gana la serie 2-1"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Sunday Night Football)",
-   "e": "Jaguars 30-24 Cowboys",
-   "nota": "Jacksonville llega a 11-4; Dallas suma cuatro derrotas seguidas"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Oilers 4-3 Blue Jackets",
-   "nota": "En tiempo extra; gol de Connor McDavid"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Charros 26-6 Jaguares",
-   "nota": "Récord de carreras de la franquicia; 9 jonrones"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Naranjeros 16-1 Mayos"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Tomateros 5-4 Cañeros",
-   "nota": "Dos jonrones de Joey Meneses; Culiacán recupera el liderato"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Venados 4-3 Algodoneros",
-   "nota": "Mazatlán barre la serie"
   }
  ]
 }
