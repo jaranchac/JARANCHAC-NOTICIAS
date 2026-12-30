@@ -1,5 +1,59 @@
 [
  {
+  "r": "^(?=.*tren maya)(?=.*merida)(?=.*(cuanto|tarda|dura|ruta|precio|cuesta|llego|ir))",
+  "a": "🚆 Tren Maya Cancún–Mérida: según Por Esto (julio de 2026) el recorrido dura unas 3 h 30 min, con paradas como Valladolid, Chichén Itzá, Izamal y Tixkokob. Una tarifa reportada de turista internacional Mérida Teya–Cancún Aeropuerto fue de 977.50 pesos; confirma horarios y precios en trenmaya.gob.mx.",
+  "t": "Tren Maya Cancún Mérida",
+  "v": "2026-12-30"
+ },
+ {
+  "r": "\\bcoba\\b",
+  "a": "🏛️ Cobá es una zona arqueológica maya en la selva, a unos 45 km de Tulum y a unas 2 a 2.5 horas en auto desde Cancún. Puedes ir en auto rentado, tour o autobús a Tulum y de ahí colectivo/taxi. Lleva repelente y calzado cómodo; confirma horario y entrada en el INAH.",
+  "t": "Cobá desde Cancún",
+  "v": "2026-12-30"
+ },
+ {
+  "r": "^(?=.*uber)(?=.*(playa del carmen|playa|tulum|riviera maya))",
+  "a": "🚕 La disponibilidad de Uber varía por zona en Quintana Roo y puede haber restricciones de recogida. Revisa la app en el momento; si no hay servicio, usa taxis oficiales y acuerda la tarifa antes de subir, o colectivos para trayectos entre ciudades.",
+  "t": "Uber Playa del Carmen",
+  "v": "2026-12-30"
+ },
+ {
+  "r": "vacuna",
+  "a": "💉 Para entrar a México como turista no se pide una vacuna específica a viajeros de EE.UU., Canadá o Europa en circunstancias normales. Qué conviene aplicarte lo define tu médico o clínica de viajero; consulta también la guía del CDC (wwwnc.cdc.gov/travel) antes de salir.",
+  "t": "vacunas viaje México",
+  "v": "2026-12-30"
+ },
+ {
+  "r": "^(?=.*dallas)(?=.*(vuelo|volar|directo|cuanto|aerolinea))",
+  "a": "✈️ Dallas/Fort Worth (DFW) y Cancún (CUN) están conectados por American Airlines, según su sitio. Las rutas, aerolíneas y duración cambian por temporada: compara en el buscador de la aerolínea o en Google Flights.",
+  "t": "vuelos Dallas Cancún",
+  "v": "2026-12-30"
+ },
+ {
+  "r": "atardecer|puesta de sol|ver el sol",
+  "a": "🌅 Para ver el atardecer en Cancún, mira hacia el poniente: la laguna Nichupté desde la Zona Hotelera, el Malecón Tajamar o la costa de Isla Mujeres suelen ser buenos puntos. En diciembre el sol se pone alrededor de las 5:30 p.m.",
+  "t": "atardecer en Cancún",
+  "v": "2026-12-30"
+ },
+ {
+  "r": "real madrid|barcelona.*(juega|partido)|\\blaliga\\b|la liga de espana",
+  "a": "⚽ No tengo el calendario de LaLiga ni de la Champions en tiempo real. Para fechas y horarios del Real Madrid revisa realmadrid.com o laliga.com, y convierte la hora a Cancún (UTC-5).",
+  "t": "Real Madrid partidos",
+  "v": "2026-12-30"
+ },
+ {
+  "r": "^(?=.*todo incluido)(?=.*(cuanto|precio|cuesta|costo))",
+  "a": "🏨 Los precios de todo incluido en Cancún cambian mucho según hotel, fechas y ocupación; enero y las fiestas de fin de año suelen ser temporada alta. Compara en los sitios oficiales de los hoteles y en buscadores, y reserva con tiempo.",
+  "t": "hotel todo incluido enero",
+  "v": "2026-12-30"
+ },
+ {
+  "r": "santos reyes|reyes magos",
+  "a": "👑 Los Santos Reyes o Reyes Magos se celebran el 6 de enero: los niños reciben regalos y se parte la Rosca de Reyes. Quien encuentra un muñequito en su rebanada invita los tamales el 2 de febrero, Día de la Candelaria.",
+  "t": "Santos Reyes Reyes Magos",
+  "v": "2026-12-30"
+ },
+ {
   "t": "Chivas Clausura 2027",
   "v": "2026-12-29",
   "r": "^(?=.*(chivas|guadalajara))(?!.*(america|clasico|femenil|campeon|final)).*(cuando|juega|partido|debut|calendario|jornada|clausura)",
