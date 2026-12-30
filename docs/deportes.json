@@ -1,6 +1,6 @@
 {
- "actualizado": 1798604141461,
- "fuente": "ESPN, NFL.com, NBA.com, NHL.com, Lethbridge Herald (AP), The Sports Leader, Los Noticieristas, Línea Directa, PSN, Luz Noticias, Bleacher Report, Yahoo Sports, VAVEL, Claro Sports, CBS Sports, Premier League, LaLiga, Récord, Superluchas, Fox Sports, Hockey.com, LMP, Momento Deportivo, Tennis Tour Calendar, footballdb, CBC, rdnewsnow, okstate.com, SI, beIN Sports, College Football Playoff",
+ "actualizado": 1798629318846,
+ "fuente": "ESPN, ESPN MX, NBA.com, NHL.com, Hockey.com, Inside the Rink, Yahoo Sports, KSAT, Luz Noticias, PSN, Momento Deportivo, Los Noticieristas, MLB.com, Sports Brackets, Premier League, LaLiga, Récord, Superluchas, Fox Sports, CBS Sports, LMP, Claro Sports, College Football Playoff",
  "agenda": [
   {
    "f": "2026-12-30",
@@ -215,6 +215,15 @@
   },
   {
    "f": "2027-01-02",
+   "h": "12:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Citrus Bowl",
+   "e": "Oklahoma vs Wisconsin",
+   "lugar": "Orlando, Florida",
+   "tv": "ABC"
+  },
+  {
+   "f": "2027-01-02",
    "h": "14:00",
    "dep": "Fútbol",
    "comp": "LaLiga · Jornada 18",
@@ -224,12 +233,39 @@
   },
   {
    "f": "2027-01-02",
+   "h": "15:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · First Responder Bowl",
+   "e": "Memphis vs Louisiana Tech",
+   "lugar": "Dallas, Texas",
+   "tv": "ABC"
+  },
+  {
+   "f": "2027-01-02",
    "h": "16:30",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 17",
    "e": "Commanders de Washington vs Jaguars de Jacksonville",
    "lugar": "Jacksonville",
    "tv": "NBC/Peacock"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "16:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Arizona Bowl",
+   "e": "Ohio vs North Dakota State",
+   "lugar": "Tucson, Arizona",
+   "tv": "CW"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "19:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Liberty Bowl",
+   "e": "Iowa State vs LSU",
+   "lugar": "Memphis, Tennessee",
+   "tv": "ABC"
   },
   {
    "f": "2027-01-02",
@@ -657,6 +693,124 @@
    "nota": "Juego pendiente reprogramado, en Ciudad Obregón; jonrón de Reivaj García"
   },
   {
+   "f": "2026-12-29",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Alamo Bowl",
+   "e": "Oregon 38-16 Houston"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Hawks 112-111 Bulls"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Hornets 102-79 Magic"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Pacers 120-118 Clippers"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Spurs 123-104 Grizzlies"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Trail Blazers 132-118 Nets"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "76ers 128-85 Kings",
+   "nota": "LeBron James, triple-doble"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Lakers 131-113 Rockets",
+   "nota": "Luka Doncic anotó 40"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Tomateros 6-4 Mayos",
+   "nota": "Culiacán remontó un 0-4"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Charros 12-6 Águilas"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Blue Jackets 4-3 Canadiens"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Senators 5-2 Stars"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Hurricanes 7-4 Penguins"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Golden Knights 5-2 Blackhawks"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Flames 5-1 Sharks"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Avalanche 5-3 Blues"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Mammoth 5-2 Devils"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Kraken 3-1 Flyers"
+  },
+  {
+   "f": "2026-12-29",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Maple Leafs 5-2 Ducks",
+   "nota": "Debut de Gallant como entrenador"
+  },
+  {
    "f": "2026-12-28",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 16 (Monday Night Football)",
@@ -676,45 +830,6 @@
    "comp": "NBA",
    "e": "Suns 110-107 Warriors",
    "nota": "Devin Booker, 32 puntos"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Raptors 108-95 Pelicans",
-   "nota": "RJ Barrett, 27 puntos; octava derrota seguida de Nueva Orleans"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Hurricanes 6-2 Lightning"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Wild 4-3 Golden Knights",
-   "nota": "En tiempo extra"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Panthers 3-2 Predators",
-   "nota": "En tiempo extra"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Sharks 5-0 Jets"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Kings 3-2 Canucks"
   },
   {
    "f": "2026-12-28",
@@ -760,95 +875,6 @@
    "comp": "NCAA · Holiday Bowl",
    "e": "(16) Arizona 24-14 Duke",
    "nota": "Arizona llega a 10 victorias"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Estados Unidos 4-3 Eslovaquia",
-   "nota": "Gol de Wyatt Cullen en el tercer periodo"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Canadá 8-1 Letonia",
-   "nota": "Triplete de Schultz en Edmonton"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Celtics 134-120 Cavaliers",
-   "nota": "12 triunfos seguidos de Boston"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Red Wings 6-2 Sabres"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Capitals 4-2 Oilers"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Coventry City 1-3 Chelsea",
-   "nota": "Triplete de João Pedro"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Manchester United 2-0 Nottingham Forest",
-   "nota": "Goles de Tielemans y Rashford; el United sale de la zona de descenso"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Crystal Palace 1-1 Arsenal",
-   "nota": "Havertz abrió el marcador y Axel Disasi empató"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "Jets 34-0 Patriots",
-   "nota": "Cade Klubnik lanzó dos pases de anotación tras entrar por el lesionado Geno Smith"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "Chiefs 20-9 49ers",
-   "nota": "Dos pases de anotación de Patrick Mahomes"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "Buccaneers 26-9 Falcons",
-   "nota": "Sean Tucker corrió 125 yardas"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "Ravens 23-20 Browns",
-   "nota": "Tiempo extra; gol de campo de 44 yardas de Tyler Loop"
-  },
-  {
-   "f": "2026-12-27",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16",
-   "e": "Chargers 22-20 Dolphins",
-   "nota": "Gol de campo de Cameron Dicker para el triunfo"
   }
  ]
 }
