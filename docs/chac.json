@@ -1,5 +1,47 @@
 [
  {
+  "t": "Valladolid qué hacer",
+  "v": "2026-12-31",
+  "r": "^(?=.*valladolid)(?=.*(que hacer|que ver|que visitar|conocer|atracciones|vale la pena|plan))",
+  "a": "🏛️ En Valladolid, Yucatán, visita el cenote Zací en el centro, el Convento de San Bernardino de Siena, la Calzada de los Frailes y el parque central. Cerca están Ek Balam, Chichén Itzá y los cenotes de la zona. Es un pueblo mágico con buena comida yucateca."
+ },
+ {
+  "t": "mejor mes Cancún",
+  "v": "2026-12-31",
+  "r": "^(?=.*cancun)(?=.*(mejor (mes|epoca|temporada|momento)|cuando (ir|viajar|visitar|conviene)|epoca (alta|baja)|temporada (alta|baja)))(?!.*(ballena|sargazo|huracan|tortuga))",
+  "a": "📅 De noviembre a abril es la temporada seca y más agradable en Cancún, pero también la más cara (picos en Navidad, Año Nuevo, Semana Santa y marzo). De mayo a octubre hay más lluvia, calor y humedad, con precios más bajos; la temporada de huracanes va del 1 de junio al 30 de noviembre. Revisa el clima y tarifas antes de reservar."
+ },
+ {
+  "t": "ensalada de manzana navideña",
+  "v": "2026-12-31",
+  "r": "(receta|como (hacer|preparar|hago|se hace)).*ensalada de manzana|ensalada de manzana.*(receta|ingredientes)",
+  "a": "🍎 Ensalada de manzana navideña (8 porciones): pica 5 manzanas, 1 taza de piña en cubos, 1/2 taza de nueces picadas, 1/2 taza de pasitas y 1/2 taza de apio picado. Mezcla 1 taza de crema, 1/2 taza de crema de leche (o mayonesa), 3 cucharadas de azúcar y unas gotas de limón. Une todo, refrigera 1 hora y sirve fría."
+ },
+ {
+  "t": "Día de Muertos",
+  "v": "2026-12-31",
+  "r": "^(?!.*(receta|pan de muerto.*como))(?=.*dia de (los )?muertos)",
+  "a": "💀 El Día de Muertos se celebra el 1 y 2 de noviembre: las familias montan altares con fotos, cempasúchil, velas, comida y pan de muerto para recordar a sus difuntos. Está reconocido por la UNESCO como Patrimonio Cultural Inmaterial. En Yucatán se llama Hanal Pixán y se preparan mucbipollos. Es una tradición de respeto y alegría."
+ },
+ {
+  "t": "playa para niños Cancún",
+  "v": "2026-12-31",
+  "r": "^(?=.*(playa|playas))(?=.*(ninos|ninas|familia|bebes|chicos))(?=.*(cancun|zona hotelera|isla mujeres))",
+  "a": "🏖️ Para ir con niños en Cancún busca playas de aguas tranquilas en la Bahía de Mujeres, como Playa Las Perlas, Playa Langosta o Playa Tortugas (oleaje suave). En el lado del mar abierto las olas y corrientes son más fuertes: respeta las banderas de colores y vigila siempre a los niños. Lleva sombrilla y bloqueador."
+ },
+ {
+  "t": "vuelo Los Ángeles Cancún",
+  "v": "2026-12-31",
+  "r": "^(?=.*(los angeles|\\blax\\b))(?=.*cancun)(?=.*(vuelo|volar|directo|cuanto (dura|tarda|se hace)|horas))",
+  "a": "✈️ De Los Ángeles a Cancún un vuelo directo dura aproximadamente 4 a 5 horas, según el viento y la aerolínea; con escala puede tardar bastante más. Las rutas y frecuencias cambian por temporada, así que compara en la app de la aerolínea o en ASUR (cancun-airport.com) antes de comprar."
+ },
+ {
+  "t": "receta de tlayudas",
+  "v": "2026-12-31",
+  "r": "(receta|como (hacer|preparar|hago|se hace)).*tlayudas?|tlayudas?.*(receta|ingredientes)",
+  "a": "🫓 Tlayuda oaxaqueña (1 pieza): unta una tortilla grande y crujiente con asiento (manteca con chicharrón) o frijoles refritos, añade quesillo deshebrado, lechuga, jitomate, aguacate y tasajo, cecina o chorizo. Dóblala y caliéntala en comal o parrilla 3 a 5 minutos por lado hasta que el queso se derrita. Sírvela con salsa."
+ },
+ {
   "r": "^(?=.*tren maya)(?=.*merida)(?=.*(cuanto|tarda|dura|ruta|precio|cuesta|llego|ir))",
   "a": "🚆 Tren Maya Cancún–Mérida: según Por Esto (julio de 2026) el recorrido dura unas 3 h 30 min, con paradas como Valladolid, Chichén Itzá, Izamal y Tixkokob. Una tarifa reportada de turista internacional Mérida Teya–Cancún Aeropuerto fue de 977.50 pesos; confirma horarios y precios en trenmaya.gob.mx.",
   "t": "Tren Maya Cancún Mérida",
@@ -205,8 +247,8 @@
  },
  {
   "t": "Valladolid transporte",
-  "v": "2026-12-27",
-  "r": "^(?=.*valladolid)(?=.*(llego|llegar|ir de|ruta|autobus|ado|distancia|cuanto (tarda|dura|se hace)|como voy))",
+  "v": "2026-12-31",
+  "r": "^(?=.*valladolid)(?=.*(llego|llegar|ir de|ruta|autobus|\\bado\\b|distancia|cuanto (tarda|dura|se hace)|como voy))",
   "a": "🚌 De Cancún a Valladolid, Yucatán, hay unos 160 km por la carretera 180D: en auto son cerca de 2 horas y también hay autobuses (ADO y otras líneas). Es buena base para visitar Chichén Itzá (a unos 40 km) y Ek Balam. Horarios y tarifas cambian: confírmalos con la línea."
  },
  {
