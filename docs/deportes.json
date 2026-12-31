@@ -1,6 +1,6 @@
 {
- "actualizado": 1798690502628,
- "fuente": "ESPN, CBS Sports, Yahoo Sports, NHL.com, NCAA.com, Onward State, Auburn Tigers, Arseblog, 365Scores, MLB.com, LMP, Premier League, LaLiga, Récord, Superluchas, Fox Sports, Claro Sports, College Football Playoff",
+ "actualizado": 1798715707671,
+ "fuente": "ESPN, CBS Sports, Yahoo Sports, NHL.com, NCAA.com, Onward State, Auburn Tigers, Arseblog, 365Scores, MLB.com, LMP, Premier League, LaLiga, Récord, Superluchas, Fox Sports, Claro Sports, College Football Playoff, Tribuna, Los Noticieristas, UX Scoreboard",
  "agenda": [
   {
    "f": "2026-12-31",
@@ -198,6 +198,15 @@
   },
   {
    "f": "2027-01-02",
+   "h": "20:00",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico · Playoffs, juego 1",
+   "e": "Naranjeros de Hermosillo vs Venados de Mazatlán",
+   "lugar": "Estadio Fernando Valenzuela, Hermosillo",
+   "nota": "18:00 h de Sonora"
+  },
+  {
+   "f": "2027-01-02",
    "h": "",
    "dep": "Lucha libre",
    "comp": "AAA · Función especial",
@@ -210,7 +219,7 @@
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico · Playoffs",
    "e": "Arranca la primera ronda de playoffs",
-   "nota": "Del 2 al 10 de enero, a siete juegos; los ocho mejores del rol regular"
+   "nota": "Del 2 al 10 de enero, a siete juegos. Cruces: Naranjeros vs Venados, Charros vs Tomateros, Yaquis vs Cañeros, Águilas vs Algodoneros"
   },
   {
    "f": "2027-01-03",
@@ -541,6 +550,81 @@
  "resultados": [
   {
    "f": "2026-12-30",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Naranjeros 10-9 Jaguares (10 entradas)",
+   "nota": "Hermosillo cierra el rol regular como líder general (40-28)"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Charros 6-4 Águilas",
+   "nota": "Último día del rol regular"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Mayos 8-1 Tomateros",
+   "nota": "Navojoa queda fuera de playoffs"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Algodoneros 4-1 Cañeros"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico",
+   "e": "Yaquis 2-1 Venados"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Warriors 106-105 Rockets"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Suns 123-117 76ers"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Knicks 115-111 Jazz"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Raptors 113-100 Wizards"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Pistons 115-97 Pelicans"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Oilers 4-1 Bruins"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Kings 3-2 Maple Leafs"
+  },
+  {
+   "f": "2026-12-30",
    "dep": "Futbol americano",
    "comp": "NCAA · CFP cuartos de final (Fiesta Bowl)",
    "e": "(2) Utah 35-18 (7) Miami",
@@ -716,70 +800,6 @@
    "comp": "Liga Mexicana del Pacífico",
    "e": "Tomateros 6-4 Mayos",
    "nota": "Culiacán remontó un 0-4"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Charros 12-6 Águilas"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Blue Jackets 4-3 Canadiens"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Senators 5-2 Stars"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Hurricanes 7-4 Penguins"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 16 (Monday Night Football)",
-   "e": "Lions 17-10 Giants",
-   "nota": "Cuarto triunfo seguido de Detroit; el domingo va a Chicago por el título de la NFC Norte"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Naranjeros 9-0 Jaguares",
-   "nota": "Arranca la última serie del rol regular"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Charros 8-0 Águilas"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Mayos 7-5 Tomateros"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Military Bowl",
-   "e": "Army 34-18 Virginia Tech",
-   "nota": "Bajo viento y lluvia en Annapolis"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Holiday Bowl",
-   "e": "(16) Arizona 24-14 Duke",
-   "nota": "Arizona llega a 10 victorias"
   }
  ]
 }
