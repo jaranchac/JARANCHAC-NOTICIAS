@@ -1,87 +1,7 @@
 {
- "actualizado": 1798629318846,
- "fuente": "ESPN, ESPN MX, NBA.com, NHL.com, Hockey.com, Inside the Rink, Yahoo Sports, KSAT, Luz Noticias, PSN, Momento Deportivo, Los Noticieristas, MLB.com, Sports Brackets, Premier League, LaLiga, Récord, Superluchas, Fox Sports, CBS Sports, LMP, Claro Sports, College Football Playoff",
+ "actualizado": 1798690502628,
+ "fuente": "ESPN, CBS Sports, Yahoo Sports, NHL.com, NCAA.com, Onward State, Auburn Tigers, Arseblog, 365Scores, MLB.com, LMP, Premier League, LaLiga, Récord, Superluchas, Fox Sports, Claro Sports, College Football Playoff",
  "agenda": [
-  {
-   "f": "2026-12-30",
-   "h": "11:30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Gator Bowl",
-   "e": "Louisville vs (23) Auburn",
-   "lugar": "Jacksonville, Florida",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-30",
-   "h": "14:30",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Fulham vs Arsenal",
-   "lugar": "Londres",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-30",
-   "h": "14:30",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Manchester United vs Sunderland",
-   "lugar": "Mánchester",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-30",
-   "h": "15:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Music City Bowl",
-   "e": "Penn State vs (24) Kentucky",
-   "lugar": "Nashville",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-30",
-   "h": "15:15",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Aston Villa vs Liverpool",
-   "lugar": "Birmingham",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-30",
-   "h": "15:15",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Ipswich Town vs Chelsea",
-   "lugar": "Ipswich",
-   "nota": "Hora convertida desde Reino Unido"
-  },
-  {
-   "f": "2026-12-30",
-   "h": "19:30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · College Football Playoff, cuartos de final (Fiesta Bowl)",
-   "e": "(2) Utah vs (7) Miami",
-   "lugar": "Glendale, Arizona",
-   "tv": "TNT/truTV/HBO Max"
-  },
-  {
-   "f": "2026-12-30",
-   "h": "22:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Rockets vs Warriors",
-   "lugar": "San Francisco"
-  },
-  {
-   "f": "2026-12-30",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Cierre de la temporada regular 2026-27",
-   "lugar": "",
-   "nota": "Los playoffs arrancan el 2 de enero"
-  },
   {
    "f": "2026-12-31",
    "h": "12:00",
@@ -620,6 +540,68 @@
  ],
  "resultados": [
   {
+   "f": "2026-12-30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · CFP cuartos de final (Fiesta Bowl)",
+   "e": "(2) Utah 35-18 (7) Miami",
+   "nota": "Utah avanza a la semifinal del Sugar Bowl"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Gator Bowl",
+   "e": "(23) Auburn 61-17 Louisville"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Music City Bowl",
+   "e": "Penn State 27-20 (24) Kentucky"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Fulham 1-2 Arsenal",
+   "nota": "Arsenal amplía a seis puntos su ventaja en la cima"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Aston Villa 2-5 Liverpool"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Ipswich Town 0-4 Chelsea"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Manchester United 2-0 Sunderland"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Celtics 115-100 Bulls"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Capitals 4-2 Islanders"
+  },
+  {
+   "f": "2026-12-30",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Letonia 3-2 Noruega"
+  },
+  {
    "f": "2026-12-29",
    "dep": "Fútbol",
    "comp": "Premier League",
@@ -730,20 +712,6 @@
   },
   {
    "f": "2026-12-29",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "76ers 128-85 Kings",
-   "nota": "LeBron James, triple-doble"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Lakers 131-113 Rockets",
-   "nota": "Luka Doncic anotó 40"
-  },
-  {
-   "f": "2026-12-29",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
    "e": "Tomateros 6-4 Mayos",
@@ -774,62 +742,11 @@
    "e": "Hurricanes 7-4 Penguins"
   },
   {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Golden Knights 5-2 Blackhawks"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Flames 5-1 Sharks"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Avalanche 5-3 Blues"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Mammoth 5-2 Devils"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Kraken 3-1 Flyers"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Maple Leafs 5-2 Ducks",
-   "nota": "Debut de Gallant como entrenador"
-  },
-  {
    "f": "2026-12-28",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 16 (Monday Night Football)",
    "e": "Lions 17-10 Giants",
    "nota": "Cuarto triunfo seguido de Detroit; el domingo va a Chicago por el título de la NFC Norte"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Timberwolves 113-101 Nuggets",
-   "nota": "Jaden McDaniels 25 puntos; Gobert 17 puntos y 20 rebotes"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Suns 110-107 Warriors",
-   "nota": "Devin Booker, 32 puntos"
   },
   {
    "f": "2026-12-28",
@@ -849,18 +766,6 @@
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
    "e": "Mayos 7-5 Tomateros"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Cañeros 5-4 Algodoneros"
-  },
-  {
-   "f": "2026-12-28",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Yaquis 4-2 Venados"
   },
   {
    "f": "2026-12-28",
