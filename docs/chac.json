@@ -1,5 +1,89 @@
 [
  {
+  "t": "feriados puentes 2027",
+  "v": "2027-01-01",
+  "r": "(dia de la constitucion|natalicio|benito juarez|puentes?|dias? (feriados?|festivos?|inhabiles)|feriados?).*(2027|febrero|marzo|mexico)|(febrero|marzo).*(feriados?|puente|dia festivo)",
+  "a": "📅 Puentes 2027 en México: el lunes 1 de febrero (Día de la Constitución) hace fin de semana largo del 30 de enero al 1 de febrero, y el lunes 15 de marzo (natalicio de Benito Juárez) del 13 al 15 de marzo. Jueves y Viernes Santo caen el 25 y 26 de marzo. Confirma en fuentes oficiales o con tu empleador."
+ },
+ {
+  "t": "mascotas a México",
+  "v": "2027-01-01",
+  "r": "(perro|gato|mascota)s?.*(mexico|avion|viajar|llevar)|(llevar|viajar|entrar).*(perro|gato|mascota)",
+  "a": "🐶 Para entrar a México con perro o gato por avión se pide certificado de salud veterinario (emitido en los últimos 15 días si no indica vigencia), vacuna antirrábica vigente, desparasitación de los últimos 6 meses e inspección en la OISA (SENASICA) del aeropuerto. Además, tu aerolínea tiene reglas propias: confírmalas antes de comprar el boleto."
+ },
+ {
+  "t": "tour Chichén Itzá precio",
+  "v": "2027-01-01",
+  "r": "(cuanto cuesta|precio|costo|tarifa).*(tour|excursion).*chichen|(tour|excursion).*chichen.*(cuanto|precio|costo)",
+  "a": "🏛️ El precio de un tour a Chichén Itzá desde Cancún varía según operador, temporada y lo que incluya (transporte, guía, comida, cenote, entrada). Compara qué incluye cada uno y confirma si la entrada a la zona ya va pagada. Reserva con agencias con registro turístico y revisa reseñas; los precios cambian."
+ },
+ {
+  "t": "Playa Delfines en camión",
+  "v": "2027-01-01",
+  "r": "(delfines|playa tortugas|playa gaviota).*(camion|autobus|bus|transporte publico|sin (carro|auto))|(camion|autobus|bus).*delfines",
+  "a": "🚌 A Playa Delfines (Zona Hotelera, km 18) puedes ir en las rutas urbanas de la Zona Hotelera (como R1 y R2, desde el centro o la Av. Tulum). Pregunta al chofer si te deja cerca y cuánto se camina desde la parada; el pasaje es de pocos pesos y conviene llevar cambio. Ve temprano: hay poca sombra y sin servicios abiertos."
+ },
+ {
+  "t": "comida vegetariana Cancún",
+  "v": "2027-01-01",
+  "r": "(vegetarian|vegan|vegano|sin carne|plant based).*(cancun|mexico|comer|comida|restaurante)|(cancun|comer|comida|restaurante).*(vegetarian|vegan|vegano)",
+  "a": "🥗 Sí hay opciones en Cancún: pide tacos o quesadillas de hongos, flor de calabaza o nopal, frijoles, guacamole, ensaladas y elote. Ojo: algunos frijoles, arroces y caldos llevan manteca o caldo de pollo. En el centro y la Zona Hotelera hay cafés y restaurantes vegetarianos y veganos; pregunta siempre cómo se prepara."
+ },
+ {
+  "t": "robo a turista",
+  "v": "2027-01-01",
+  "r": "(me roban|me robaron|robo|asaltaron|asalto|denunciar|denuncia|perdi (mi )?(pasaporte|cartera)).*(turista|cancun|mexico|quintana roo)|(turista|cancun).*(robo|roban|robaron|asalto)",
+  "a": "🚨 Si estás en peligro, llama al 911 (gratis, 24 horas). Para orientación turística, en México existe la línea 078 de la Secretaría de Turismo. Para denunciar, acude a la Fiscalía General del Estado de Quintana Roo. Si perdiste el pasaporte, avisa a tu consulado o embajada. Guarda copias de tus documentos."
+ },
+ {
+  "t": "MLB 2027 temporada",
+  "v": "2027-01-01",
+  "r": "\\bmlb\\b|grandes ligas|temporada de beisbol|opening day",
+  "a": "⚾ La temporada 2027 de MLB arranca con la Noche Inaugural el miércoles 24 de marzo y el Día Inaugural el jueves 25 de marzo. El Juego de Estrellas es el 13 de julio en Wrigley Field (Chicago) y la temporada regular cierra el 26 de septiembre. Confirma horarios y juegos en mlb.com."
+ },
+ {
+  "t": "propina en México",
+  "v": "2027-01-01",
+  "r": "propinas?",
+  "a": "💵 Propinas en México: en restaurantes lo habitual es 10 a 15% del consumo (revisa si ya incluyen servicio); en bares, 10 a 15% o unos pesos por bebida; a meseros y botones se les da en efectivo si puedes. Al taxista no es obligatorio, pero se agradece redondear. Es costumbre, no ley."
+ },
+ {
+  "t": "impuesto de salida",
+  "v": "2027-01-01",
+  "r": "(impuesto|cobro|tarifa|cargo|derecho).*(salida|salir).*(aeropuerto|mexico|cancun)|(aeropuerto|cancun).*(impuesto|tarifa) de salida|\\btua\\b|\\bdnr\\b",
+  "a": "✈️ Al salir de México por avión, el derecho de no residente (DNR) de turistas extranjeros normalmente ya viene incluido en tu boleto, así que no lo pagas en el aeropuerto. Aparte existe el Visitax de Quintana Roo. Revisa el desglose de tu boleto con la aerolínea, porque las tarifas cambian."
+ },
+ {
+  "t": "Ruta de los Cenotes",
+  "v": "2027-01-01",
+  "r": "ruta de los cenotes",
+  "a": "💧 La Ruta de los Cenotes está en Puerto Morelos, unos 35 km al sur de Cancún. Es una carretera en la selva con varios cenotes para nadar, hacer snorkel, tirolesa o kayak, cada uno con su propia entrada y horario. Lleva efectivo, repelente ecológico y zapatos para el agua; confirma precios y horarios con cada lugar."
+ },
+ {
+  "t": "vuelos Miami Cancún",
+  "v": "2027-01-01",
+  "r": "(vuelos?|volar|avion).*(miami).*(cancun)|(miami).*(cancun)|(cancun).*(a|de) miami",
+  "a": "✈️ Miami (MIA) y Cancún (CUN) están muy conectados: American Airlines ofrece la ruta, y según cada fecha puede ser con servicio directo o con conexión; puedes revisar otras aerolíneas en un buscador. El vuelo directo suele durar cerca de 2 horas. Rutas, precios y horarios cambian: confirma en sitios oficiales."
+ },
+ {
+  "t": "Spring Break Cancún",
+  "v": "2027-01-01",
+  "r": "spring ?break|vacaciones de primavera",
+  "a": "🎉 El Spring Break se concentra normalmente en marzo y abril, cuando los universitarios de EE.UU. viajan a Cancún; en 2027 coincide con Semana Santa (21 al 28 de marzo). Espera hoteles llenos, precios altos y reserva con anticipación. Cuida tus bebidas, usa transporte formal y confirma promociones y reglas de tu hotel."
+ },
+ {
+  "t": "artesanías Cancún",
+  "v": "2027-01-01",
+  "r": "(artesanias?|souvenirs?|recuerdos?|regalos?).*(cancun|comprar|donde)|(donde|comprar).*(artesanias?|souvenirs?)",
+  "a": "🛍️ Para artesanías y recuerdos en Cancún ve al Mercado 28 y al Mercado 23 en el centro, y a los puestos del Parque de las Palapas. Encuentras hamacas, textiles, talavera, plata y cerámica. Regatea con respeto y compara precios; en la Zona Hotelera, plazas como La Isla tienen precios más altos."
+ },
+ {
+  "t": "Uber precio Cancún",
+  "v": "2027-01-01",
+  "r": "(cuanto cuesta|precio|tarifa|costo).*(uber|didi|taxi).*(zona hotelera|centro|cancun|playa)",
+  "a": "🚕 El costo de un Uber o taxi entre la Zona Hotelera y el centro de Cancún cambia según distancia, hora y demanda. En Uber ves el precio antes de pedir. Si tomas taxi, acuerda la tarifa antes de subir. Ojo: la disponibilidad de Uber varía por zona y puede haber restricciones de recogida."
+ },
+ {
   "t": "Valladolid qué hacer",
   "v": "2026-12-31",
   "r": "^(?=.*valladolid)(?=.*(que hacer|que ver|que visitar|conocer|atracciones|vale la pena|plan))",
@@ -715,9 +799,9 @@
  },
  {
   "t": "próximo partido del Tri",
-  "v": "2026-12-14",
+  "v": "2027-01-01",
   "r": "^(?!.*(femenil|femenina|mundial))(?=.*(cuando juega|proximo partido|siguiente partido))(?=.*(seleccion|\\btri\\b))",
-  "a": "⚽ El próximo partido anunciado de la Selección Mexicana varonil es un amistoso contra Guatemala el domingo 31 de enero de 2027, en el Q2 Stadium de Austin, Texas. Confirma el horario en los canales oficiales de la selección."
+  "a": "⚽ Próximos partidos anunciados de la Selección Mexicana: amistoso vs. Uruguay el 28 de enero en el Estadio Corregidora (Querétaro) y vs. Guatemala el 31 de enero en el Q2 Stadium (Austin, Texas). El 25 de marzo juega la semifinal de la Nations League vs. Estados Unidos en el SoFi Stadium. Confirma horarios en canales oficiales."
  },
  {
   "t": "frentes fríos Cancún",
