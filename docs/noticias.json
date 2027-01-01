@@ -136,7 +136,12 @@
   "s": "internacional",
   "src": "EFE vía eldiario.es, Swissinfo (registro interno)",
   "url": "https://www.eldiario.es/internacional/entra-vigor-tregua-ano-nuevo-rusia-ucrania_1_13767597.html",
-  "ts": 1798796992000
+  "ts": 1798796992000,
+  "img": "https://images.pexels.com/photos/33486220/pexels-photo-33486220.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "Anna Stepko, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/kyiv-winter-cityscape-with-snow-covered-streets-33486220/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20270101i2",
@@ -147,7 +152,12 @@
   "s": "internacional",
   "src": "Europa Press y Democrata.es, Swissinfo, CNN en Español (registro interno)",
   "url": "https://www.democrata.es/politica/espana-afronta-el-fin-de-la-finul-en-libano-tras-dos-decadas-y-15-militares-fallecidos/amp/",
-  "ts": 1798796991000
+  "ts": 1798796991000,
+  "img": "https://images.pexels.com/photos/12259278/pexels-photo-12259278.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "Iakub Arifulin, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/drone-shot-of-pigeon-rocks-in-lebanon-12259278/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20270101i3",
@@ -158,7 +168,12 @@
   "s": "internacional",
   "src": "EFE vía ABC Color, CNN en Español, Prensa Libre (registro interno)",
   "url": "https://www.abc.com.py/internacionales/2026/12/30/una-tormenta-invernal-azota-california-con-alertas-de-evacuacion-y-riesgo-de-inundaciones/",
-  "ts": 1798796990000
+  "ts": 1798796990000,
+  "img": "https://images.pexels.com/photos/35323452/pexels-photo-35323452.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "Andrei Serikov, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/aerial-night-view-of-los-angeles-skyline-35323452/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20270101i4",
@@ -169,7 +184,12 @@
   "s": "internacional",
   "src": "LRT, Swissinfo (registro interno)",
   "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda",
-  "ts": 1798796989000
+  "ts": 1798796989000,
+  "img": "https://images.pexels.com/photos/33401027/pexels-photo-33401027.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "aleksandre lomadze, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/european-union-flag-waving-against-modern-building-33401027/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20270101d1",
