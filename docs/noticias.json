@@ -8,7 +8,12 @@
   "s": "cancun",
   "src": "Diario de Yucatán con cifras de ASUR (registro interno)",
   "url": "https://www.yucatan.com.mx/mexico/2026/12/09/aeropuerto-de-cancun-pierde-mas-de-1-5-millones-de-pasajeros-de-enero-a-noviembre-de-2026.html",
-  "ts": 1798797000000
+  "ts": 1798797000000,
+  "img": "https://images.pexels.com/photos/17061346/pexels-photo-17061346.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "Angel Valladares, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/aerial-view-of-the-grand-oasis-cancun-resort-cancun-mexico-17061346/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20270101c2",
@@ -99,7 +104,12 @@
   "s": "mexico",
   "src": "Expansión Política (registro interno)",
   "url": "https://politica.expansion.mx/mexico/2026/12/30/jornada-laboral-rentas-impuestos-cambios-en-mexico-2027",
-  "ts": 1798796994000
+  "ts": 1798796994000,
+  "img": "https://images.pexels.com/photos/12894711/pexels-photo-12894711.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "Julio Lopez, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/the-national-palace-in-mexico-12894711/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20270101m4",
@@ -110,7 +120,12 @@
   "s": "mexico",
   "src": "Bloomberg Línea, Expansión Política (registro interno)",
   "url": "https://www.bloomberglinea.com/latinoamerica/mexico/reforma-fiscal-2027-en-mexico-que-cambia-en-resico-para-personas-y-empresas/",
-  "ts": 1798796993000
+  "ts": 1798796993000,
+  "img": "https://images.pexels.com/photos/28688454/pexels-photo-28688454.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "Hazel Montero, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/mexican-flag-at-zocalo-in-mexico-city-28688454/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20270101i1",
