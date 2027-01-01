@@ -1,78 +1,7 @@
 {
- "actualizado": 1798715707671,
- "fuente": "ESPN, CBS Sports, Yahoo Sports, NHL.com, NCAA.com, Onward State, Auburn Tigers, Arseblog, 365Scores, MLB.com, LMP, Premier League, LaLiga, Récord, Superluchas, Fox Sports, Claro Sports, College Football Playoff, Tribuna, Los Noticieristas, UX Scoreboard",
+ "actualizado": 1798777398309,
+ "fuente": "ESPN, CBS Sports, Yahoo Sports, NHL.com, IIHF, TSN, Global News, Washington Times, Huskers.com, USC Athletics, Ole Miss Athletics, NBA.com, VAVEL, Premier League, Football Web Pages, El Desmarque, Juventus.com, SI, El Imparcial, Los Noticieristas, De10, Claro Sports, SoloBoxeo, Daily Faceoff, La Nación, Tennisnerd, Basketball-Reference",
  "agenda": [
-  {
-   "f": "2026-12-31",
-   "h": "12:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · ReliaQuest Bowl",
-   "e": "(19) Florida vs Nebraska",
-   "lugar": "Tampa, Florida",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-31",
-   "h": "14:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Sun Bowl",
-   "e": "SMU vs (15) UCLA",
-   "lugar": "El Paso, Texas",
-   "tv": "CBS"
-  },
-  {
-   "f": "2026-12-31",
-   "h": "15:45",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Las Vegas Bowl",
-   "e": "(12) USC vs (21) Ole Miss",
-   "lugar": "Las Vegas",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-31",
-   "h": "19:00",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Chequia vs Canadá",
-   "lugar": "Rogers Place, Edmonton",
-   "nota": "17:00 h de Alberta; misma noche: EU vs Suecia a las 19:30 h (zona no indicada)"
-  },
-  {
-   "f": "2026-12-31",
-   "h": "19:30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Texas Bowl",
-   "e": "Baylor vs Missouri",
-   "lugar": "Houston",
-   "tv": "ESPN"
-  },
-  {
-   "f": "2026-12-31",
-   "h": "20:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Lakers vs Pelicans",
-   "lugar": "Nueva Orleans"
-  },
-  {
-   "f": "2026-12-31",
-   "h": "20:15",
-   "dep": "Futbol americano",
-   "comp": "NFL · Semana 17",
-   "e": "Ravens de Baltimore vs Bengals de Cincinnati",
-   "lugar": "Cincinnati",
-   "tv": "Prime Video"
-  },
-  {
-   "f": "2026-12-31",
-   "h": "",
-   "dep": "Hockey",
-   "comp": "NHL · Winter Classic 2027",
-   "e": "Avalanche de Colorado vs Mammoth de Utah",
-   "lugar": "Rice-Eccles Stadium, Salt Lake City",
-   "nota": "Al aire libre, en Nochevieja; hora por confirmar"
-  },
   {
    "f": "2027-01-01",
    "h": "12:00",
@@ -80,6 +9,15 @@
    "comp": "NCAA · CFP cuartos de final (Cotton Bowl)",
    "e": "(3) Notre Dame vs (11) Iowa",
    "lugar": "Arlington, Texas"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Leeds United vs Everton",
+   "lugar": "Elland Road, Leeds",
+   "nota": "20:00 h de Reino Unido"
   },
   {
    "f": "2027-01-01",
@@ -108,6 +46,22 @@
   },
   {
    "f": "2027-01-01",
+   "h": "20:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Mavericks vs Rockets",
+   "lugar": "Houston"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "21:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Celtics vs Jazz",
+   "lugar": "Salt Lake City"
+  },
+  {
+   "f": "2027-01-01",
    "h": "",
    "dep": "Tenis",
    "comp": "United Cup 2027",
@@ -117,12 +71,12 @@
   },
   {
    "f": "2027-01-02",
-   "h": "09:15",
+   "h": "07:30",
    "dep": "Fútbol",
-   "comp": "LaLiga · Jornada 18",
-   "e": "Levante vs Valencia",
-   "lugar": "Valencia",
-   "nota": "Valencia de Javier Aguirre; Hora convertida desde España"
+   "comp": "Premier League",
+   "e": "Brighton vs Manchester United",
+   "lugar": "Brighton",
+   "nota": "12:30 h de Reino Unido"
   },
   {
    "f": "2027-01-02",
@@ -135,6 +89,24 @@
   },
   {
    "f": "2027-01-02",
+   "h": "10:00",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Arsenal vs Ipswich Town",
+   "lugar": "Londres",
+   "nota": "15:00 h de Reino Unido"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "10:15",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 18",
+   "e": "Levante vs Valencia",
+   "lugar": "Valencia",
+   "nota": "Valencia de Javier Aguirre; Hora convertida desde España"
+  },
+  {
+   "f": "2027-01-02",
    "h": "12:00",
    "dep": "Futbol americano",
    "comp": "NCAA · Citrus Bowl",
@@ -144,7 +116,15 @@
   },
   {
    "f": "2027-01-02",
-   "h": "14:00",
+   "h": "13:00",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Canadiens de Montreal vs Panthers de Florida",
+   "nota": "Hora del Este (igual a Cancún)"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "15:00",
    "dep": "Fútbol",
    "comp": "LaLiga · Jornada 18",
    "e": "Espanyol vs Barcelona",
@@ -159,6 +139,13 @@
    "e": "Memphis vs Louisiana Tech",
    "lugar": "Dallas, Texas",
    "tv": "ABC"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "15:30",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Oilers de Edmonton vs Red Wings de Detroit"
   },
   {
    "f": "2027-01-02",
@@ -177,6 +164,14 @@
    "e": "Ohio vs North Dakota State",
    "lugar": "Tucson, Arizona",
    "tv": "CW"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "17:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Knicks vs Nuggets",
+   "lugar": "Denver"
   },
   {
    "f": "2027-01-02",
@@ -207,6 +202,14 @@
   },
   {
    "f": "2027-01-02",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Lakers vs Bulls",
+   "lugar": "Chicago"
+  },
+  {
+   "f": "2027-01-02",
    "h": "",
    "dep": "Lucha libre",
    "comp": "AAA · Función especial",
@@ -222,8 +225,26 @@
    "nota": "Del 2 al 10 de enero, a siete juegos. Cruces: Naranjeros vs Venados, Charros vs Tomateros, Yaquis vs Cañeros, Águilas vs Algodoneros"
   },
   {
+   "f": "2027-01-02",
+   "h": "",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027 · Cuartos de final",
+   "e": "Cuatro partidos de cuartos de final",
+   "lugar": "Edmonton y Red Deer, Canadá",
+   "nota": "Horarios publicados: 12:00, 14:30, 17:00 y 19:30 h (hora de Alberta; en Cancún, 2 h más). Canadá llega como líder invicto del Grupo B"
+  },
+  {
    "f": "2027-01-03",
-   "h": "09:15",
+   "h": "09:00",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Chelsea vs Newcastle United",
+   "lugar": "Londres",
+   "nota": "14:00 h de Reino Unido"
+  },
+  {
+   "f": "2027-01-03",
+   "h": "10:15",
    "dep": "Fútbol",
    "comp": "LaLiga · Jornada 18",
    "e": "Real Madrid vs Getafe",
@@ -241,7 +262,7 @@
   },
   {
    "f": "2027-01-03",
-   "h": "13:45",
+   "h": "14:45",
    "dep": "Fútbol",
    "comp": "Serie A · Jornada 17",
    "e": "Bologna vs Juventus",
@@ -265,6 +286,22 @@
    "e": "Lions de Detroit vs Bears de Chicago",
    "lugar": "Chicago",
    "tv": "FOX"
+  },
+  {
+   "f": "2027-01-03",
+   "h": "19:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Lakers vs Raptors",
+   "lugar": "Toronto"
+  },
+  {
+   "f": "2027-01-03",
+   "h": "19:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Cavaliers vs Rockets",
+   "lugar": "Houston"
   },
   {
    "f": "2027-01-03",
@@ -295,6 +332,15 @@
   },
   {
    "f": "2027-01-04",
+   "h": "17:30",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027 · Semifinales",
+   "e": "Semifinales del Mundial Juvenil",
+   "lugar": "Rogers Place, Edmonton",
+   "nota": "15:30 y 19:30 h de Alberta (17:30 y 21:30 h en Cancún)"
+  },
+  {
+   "f": "2027-01-04",
    "h": "20:15",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 17 (Monday Night Football)",
@@ -313,6 +359,15 @@
   },
   {
    "f": "2027-01-05",
+   "h": "15:15",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Sunderland vs Liverpool",
+   "lugar": "Sunderland",
+   "nota": "20:15 h de Reino Unido"
+  },
+  {
+   "f": "2027-01-05",
    "h": "21:30",
    "dep": "Hockey",
    "comp": "Mundial Juvenil IIHF Sub-20 2027",
@@ -321,13 +376,39 @@
    "nota": "Bronce a las 17:30"
   },
   {
+   "f": "2027-01-05",
+   "h": "",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico · Playoffs, juego 3",
+   "e": "Las series cambian de sede: juegos en Mazatlán, Zapopan, Ciudad Obregón y Mexicali",
+   "nota": "Juego 4 el 6 de enero; juego 5, si hace falta, el 7"
+  },
+  {
    "f": "2027-01-06",
-   "h": "05:30",
+   "h": "06:30",
    "dep": "Fútbol",
    "comp": "Serie A · Jornada 18",
    "e": "Juventus vs Torino",
    "lugar": "Turín",
    "nota": "12:30 h de Italia"
+  },
+  {
+   "f": "2027-01-06",
+   "h": "15:15",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Leeds United vs Manchester City",
+   "lugar": "Leeds",
+   "nota": "20:15 h de Reino Unido"
+  },
+  {
+   "f": "2027-01-08",
+   "h": "14:30",
+   "dep": "Fútbol",
+   "comp": "Bundesliga",
+   "e": "Borussia Dortmund vs Mainz 05",
+   "lugar": "Dortmund",
+   "nota": "Regresa la Bundesliga; 20:30 h de Alemania"
   },
   {
    "f": "2027-01-08",
@@ -337,6 +418,33 @@
    "e": "Arranca el Clausura 2027: Atlante vs Querétaro, Atlas vs León y FC Juárez vs Cruz Azul",
    "lugar": "",
    "nota": "América vs Necaxa y Tijuana vs Chivas el sábado 9"
+  },
+  {
+   "f": "2027-01-09",
+   "h": "12:30",
+   "dep": "Fútbol",
+   "comp": "Bundesliga",
+   "e": "Borussia Mönchengladbach vs Bayern Múnich",
+   "lugar": "Mönchengladbach",
+   "nota": "18:30 h de Alemania"
+  },
+  {
+   "f": "2027-01-09",
+   "h": "12:30",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 19",
+   "e": "Valencia vs Málaga",
+   "lugar": "Mestalla, Valencia",
+   "nota": "18:30 h de España"
+  },
+  {
+   "f": "2027-01-09",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 19",
+   "e": "Real Madrid vs Levante",
+   "lugar": "Santiago Bernabéu, Madrid",
+   "nota": "21:00 h de España"
   },
   {
    "f": "2027-01-09",
@@ -353,8 +461,8 @@
    "dep": "Rally",
    "comp": "Rally Dakar 2027",
    "e": "Arranca el Dakar con el prólogo",
-   "lugar": "",
-   "nota": "Termina el 23 de enero en Marrakech, Marruecos"
+   "lugar": "Portimão, Portugal",
+   "nota": "Del 9 al 23 de enero; termina en Marrakech, Marruecos"
   },
   {
    "f": "2027-01-09",
@@ -369,7 +477,7 @@
    "f": "2027-01-09",
    "h": "",
    "dep": "Box",
-   "comp": "Peso mosca",
+   "comp": "Títulos pluma AMB y OMB",
    "e": "Amanda Serrano vs Skye Falzon",
    "lugar": "San Juan, Puerto Rico"
   },
@@ -380,6 +488,41 @@
    "comp": "Título interino superpluma CMB",
    "e": "Ryan Garner vs James Dickens",
    "lugar": "Bournemouth, Reino Unido"
+  },
+  {
+   "f": "2027-01-09",
+   "h": "",
+   "dep": "Fútbol",
+   "comp": "FA Cup · Tercera ronda",
+   "e": "Chelsea vs Manchester United",
+   "nota": "Tercera ronda el fin de semana del 9 y 10 de enero; también Nottingham Forest vs Liverpool y Exeter vs Manchester City"
+  },
+  {
+   "f": "2027-01-09",
+   "h": "",
+   "dep": "Box",
+   "comp": "Título minimosca AMB",
+   "e": "Oscar Collazo vs Joey Canoy",
+   "lugar": "San Juan, Puerto Rico",
+   "nota": "En la cartelera de Amanda Serrano"
+  },
+  {
+   "f": "2027-01-10",
+   "h": "14:45",
+   "dep": "Fútbol",
+   "comp": "Serie A · Jornada 19",
+   "e": "Inter vs Juventus",
+   "lugar": "San Siro, Milán",
+   "nota": "20:45 h de Italia"
+  },
+  {
+   "f": "2027-01-10",
+   "h": "15:00",
+   "dep": "Fútbol",
+   "comp": "LaLiga · Jornada 19",
+   "e": "Osasuna vs Barcelona",
+   "lugar": "El Sadar, Pamplona",
+   "nota": "21:00 h de España"
   },
   {
    "f": "2027-01-10",
@@ -400,12 +543,46 @@
    "nota": "Horarios por confirmar"
   },
   {
+   "f": "2027-01-10",
+   "h": "",
+   "dep": "Tenis",
+   "comp": "United Cup 2027",
+   "e": "Final de la United Cup",
+   "lugar": "Sídney, Australia"
+  },
+  {
+   "f": "2027-01-11",
+   "h": "",
+   "dep": "Tenis",
+   "comp": "ATP 250 Adelaide / ATP 250 Auckland",
+   "e": "Arrancan el Adelaide International y el ASB Classic",
+   "lugar": "Adelaide / Auckland",
+   "nota": "Del 11 al 16 de enero; Djokovic juega en Adelaide"
+  },
+  {
+   "f": "2027-01-11",
+   "h": "",
+   "dep": "Box",
+   "comp": "Unificación minimosca AMB, CMB y OMB",
+   "e": "Shokichi Iwata vs René Santiago",
+   "lugar": "Tokio, Japón"
+  },
+  {
    "f": "2027-01-12",
    "h": "",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico · Semifinales",
    "e": "Arrancan las semifinales",
    "nota": "Del 12 al 20 de enero"
+  },
+  {
+   "f": "2027-01-13",
+   "h": "14:30",
+   "dep": "Fútbol",
+   "comp": "Bundesliga",
+   "e": "Bayern Múnich vs Bayer Leverkusen",
+   "lugar": "Múnich",
+   "nota": "20:30 h de Alemania"
   },
   {
    "f": "2027-01-14",
@@ -461,48 +638,6 @@
    "nota": "Del 17 al 31 de enero"
   },
   {
-   "f": "2027-01-21",
-   "h": "",
-   "dep": "Golf",
-   "comp": "PGA Tour 2027",
-   "e": "Arranca la temporada en PGA West (The American Express)",
-   "lugar": "La Quinta, California",
-   "nota": "Por primera vez en décadas no hay gira en Hawái"
-  },
-  {
-   "f": "2027-01-22",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico · Gran final",
-   "e": "Arranca la Gran Final de la LMP",
-   "nota": "Del 22 al 30 de enero; el campeón va a la Serie del Caribe Hermosillo 2027"
-  },
-  {
-   "f": "2027-01-23",
-   "h": "",
-   "dep": "Box",
-   "comp": "Título supermediano OMB (vacante)",
-   "e": "Jacob Bank vs Zhanibek Alimkhanuly",
-   "lugar": "Horsens, Dinamarca"
-  },
-  {
-   "f": "2027-01-25",
-   "h": "18:30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · CFP Campeonato Nacional",
-   "e": "Final del College Football Playoff",
-   "lugar": "Allegiant Stadium, Las Vegas",
-   "tv": "ABC, ESPN"
-  },
-  {
-   "f": "2027-01-30",
-   "h": "",
-   "dep": "Box",
-   "comp": "Título pesado OMB",
-   "e": "Daniel Dubois vs Joseph Parker",
-   "lugar": "Mánchester, Reino Unido"
-  },
-  {
    "f": "2027-01-31",
    "h": "",
    "dep": "Fútbol",
@@ -536,18 +671,70 @@
    "e": "Abierto Mexicano Telcel",
    "lugar": "Arena GNP Seguros, Acapulco",
    "nota": "Del 20 al 27 de febrero"
-  },
-  {
-   "f": "2027-03-14",
-   "h": "",
-   "dep": "Fórmula 1",
-   "comp": "Temporada 2027",
-   "e": "Gran Premio de Bahréin",
-   "lugar": "Sakhir",
-   "nota": "Primera carrera de 2027"
   }
  ],
  "resultados": [
+  {
+   "f": "2026-12-31",
+   "dep": "Futbol americano",
+   "comp": "NCAA · ReliaQuest Bowl",
+   "e": "Nebraska 22-18 (19) Florida",
+   "nota": "Los Huskers remontaron en el último cuarto"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Sun Bowl",
+   "e": "(15) UCLA 30-0 SMU",
+   "nota": "UCLA logra su primera temporada de 11 victorias"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Futbol americano",
+   "comp": "NCAA · Las Vegas Bowl",
+   "e": "Ole Miss 35-24 (12) USC",
+   "nota": "Trinidad Chambliss, 345 yardas y 3 touchdowns"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Hockey",
+   "comp": "NHL · Winter Classic 2027",
+   "e": "Mammoth 2-1 Avalanche",
+   "nota": "Remontada con goles de Weegar y Trocheck en los últimos cinco minutos, en Salt Lake City"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Canadá 5-1 Chequia",
+   "nota": "Canadá, invicto, termina primero del Grupo B"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Suiza 7-3 Letonia",
+   "nota": "Suiza asegura el tercer lugar del Grupo B"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Finlandia 6-2 Eslovaquia"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Lakers 116-111 Pelicans",
+   "nota": "Dončić y Reaves cerraron el triunfo"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Hawks 128-111 Bucks"
+  },
   {
    "f": "2026-12-30",
    "dep": "Béisbol",
@@ -728,31 +915,6 @@
   },
   {
    "f": "2026-12-29",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Mavericks 115-99 Heat",
-   "nota": "Cooper Flagg 39 puntos"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Thunder 116-104 Bucks"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Rangers 5-4 Red Wings"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Predators 5-4 Lightning"
-  },
-  {
-   "f": "2026-12-29",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
    "e": "Yaquis 9-4 Venados",
@@ -763,36 +925,6 @@
    "dep": "Futbol americano",
    "comp": "NCAA · Alamo Bowl",
    "e": "Oregon 38-16 Houston"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Hawks 112-111 Bulls"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Hornets 102-79 Magic"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Pacers 120-118 Clippers"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Spurs 123-104 Grizzlies"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Trail Blazers 132-118 Nets"
   },
   {
    "f": "2026-12-29",
