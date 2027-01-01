@@ -67,7 +67,12 @@
   "s": "mexico",
   "src": "Presidencia de la República, Ruptura360, Vanguardia, Swissinfo (registro interno)",
   "url": "https://ruptura360.mx/el-pais/servicio-universal-de-salud-arranca-enero/",
-  "ts": 1798796996000
+  "ts": 1798796996000,
+  "img": "https://images.pexels.com/photos/11744954/pexels-photo-11744954.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "David Vincent Villavicencio, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/an-ambulance-on-the-road-11744954/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20270101m2",
@@ -176,7 +181,12 @@
   "s": "deportes",
   "src": "Telemundo Deportes, Claro Sports, El Imparcial (registro interno)",
   "url": "https://www.telemundo.com/deportes/mas-deporte/gilberto-mora-la-joya-mexicana-que-europa-ya-mira-para-2027-rcna616190",
-  "ts": 1798796987000
+  "ts": 1798796987000,
+  "img": "https://images.pexels.com/photos/34649361/pexels-photo-34649361.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "El gringo photo, licencia Pexels",
+  "cu": "https://www.pexels.com/photo/crowded-soccer-stadium-with-vibrant-fans-34649361/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20270101d3",
@@ -203,7 +213,12 @@
   "s": "deportes",
   "src": "ESPN Deportes, Claro Sports (registro interno)",
   "url": "https://www.espn.com.mx/futbol/mexico/nota/_/id/17679212/america-chivas-pumas-cruz-azul-refuerzos-clausura-2027",
-  "ts": 1798796985000
+  "ts": 1798796985000,
+  "img": "https://images.pexels.com/photos/12327672/pexels-photo-12327672.jpeg?auto=compress&cs=tinysrgb&w=1280",
+  "cr": "S L V (@slvpro), licencia Pexels",
+  "cu": "https://www.pexels.com/photo/people-inside-a-football-stadium-12327672/",
+  "cp": "Pexels",
+  "ar": true
  },
  {
   "id": "n20261231c1",
