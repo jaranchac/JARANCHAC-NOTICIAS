@@ -1,6 +1,6 @@
 {
- "actualizado": 1798777398309,
- "fuente": "ESPN, CBS Sports, Yahoo Sports, NHL.com, IIHF, TSN, Global News, Washington Times, Huskers.com, USC Athletics, Ole Miss Athletics, NBA.com, VAVEL, Premier League, Football Web Pages, El Desmarque, Juventus.com, SI, El Imparcial, Los Noticieristas, De10, Claro Sports, SoloBoxeo, Daily Faceoff, La Nación, Tennisnerd, Basketball-Reference",
+ "actualizado": 1798802118501,
+ "fuente": "ESPN, NHL.com, NBA.com, StadiumRant, SportBusy, CBS Sports, Yahoo Sports, IIHF, Premier League, Football Web Pages, El Desmarque, Juventus.com, SI, El Imparcial, Claro Sports, SoloBoxeo, De10, Los Noticieristas",
  "agenda": [
   {
    "f": "2027-01-01",
@@ -9,6 +9,14 @@
    "comp": "NCAA · CFP cuartos de final (Cotton Bowl)",
    "e": "(3) Notre Dame vs (11) Iowa",
    "lugar": "Arlington, Texas"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "14:00",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Panthers de Florida vs Predators de Nashville",
+   "lugar": "Nashville"
   },
   {
    "f": "2027-01-01",
@@ -21,11 +29,27 @@
   },
   {
    "f": "2027-01-01",
+   "h": "15:00",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Bruins de Boston vs Blackhawks de Chicago",
+   "lugar": "Chicago"
+  },
+  {
+   "f": "2027-01-01",
    "h": "16:00",
    "dep": "Futbol americano",
    "comp": "NCAA · CFP cuartos de final (Peach Bowl)",
    "e": "(1) Georgia vs (8) BYU",
    "lugar": "Atlanta"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "17:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Spurs vs Wizards",
+   "lugar": "Washington"
   },
   {
    "f": "2027-01-01",
@@ -38,11 +62,35 @@
   },
   {
    "f": "2027-01-01",
+   "h": "18:00",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Wild de Minnesota vs Penguins de Pittsburgh",
+   "lugar": "Pittsburgh"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "19:30",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Clippers vs Raptors",
+   "lugar": "Toronto"
+  },
+  {
+   "f": "2027-01-01",
    "h": "20:00",
    "dep": "Futbol americano",
    "comp": "NCAA · CFP cuartos de final (Rose Bowl)",
    "e": "(4) Wake Forest vs (5) Texas",
    "lugar": "Pasadena"
+  },
+  {
+   "f": "2027-01-01",
+   "h": "20:00",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "76ers vs Bucks",
+   "lugar": "Milwaukee"
   },
   {
    "f": "2027-01-01",
@@ -77,15 +125,6 @@
    "e": "Brighton vs Manchester United",
    "lugar": "Brighton",
    "nota": "12:30 h de Reino Unido"
-  },
-  {
-   "f": "2027-01-02",
-   "h": "10:00",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Liverpool vs Coventry City",
-   "lugar": "Liverpool",
-   "nota": "Hora convertida desde Reino Unido"
   },
   {
    "f": "2027-01-02",
@@ -231,7 +270,7 @@
    "comp": "Mundial Juvenil IIHF Sub-20 2027 · Cuartos de final",
    "e": "Cuatro partidos de cuartos de final",
    "lugar": "Edmonton y Red Deer, Canadá",
-   "nota": "Horarios publicados: 12:00, 14:30, 17:00 y 19:30 h (hora de Alberta; en Cancún, 2 h más). Canadá llega como líder invicto del Grupo B"
+   "nota": "Canadá vs Eslovaquia a las 20:30 y Chequia vs el 3º del Grupo A a las 15:30 en Edmonton (hora del Este, igual a Cancún, según NHL.com); Suiza y Letonia juegan en Red Deer ante el 2º y el 1º del Grupo A"
   },
   {
    "f": "2027-01-03",
@@ -391,15 +430,6 @@
    "e": "Juventus vs Torino",
    "lugar": "Turín",
    "nota": "12:30 h de Italia"
-  },
-  {
-   "f": "2027-01-06",
-   "h": "15:15",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Leeds United vs Manchester City",
-   "lugar": "Leeds",
-   "nota": "20:15 h de Reino Unido"
   },
   {
    "f": "2027-01-08",
@@ -576,15 +606,6 @@
    "nota": "Del 12 al 20 de enero"
   },
   {
-   "f": "2027-01-13",
-   "h": "14:30",
-   "dep": "Fútbol",
-   "comp": "Bundesliga",
-   "e": "Bayern Múnich vs Bayer Leverkusen",
-   "lugar": "Múnich",
-   "nota": "20:30 h de Alemania"
-  },
-  {
    "f": "2027-01-14",
    "h": "18:30",
    "dep": "Futbol americano",
@@ -736,6 +757,50 @@
    "e": "Hawks 128-111 Bucks"
   },
   {
+   "f": "2026-12-31",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Blues 4-2 Golden Knights"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Capitals 8-3 Blue Jackets",
+   "nota": "Protas y Strome, dos goles cada uno"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Senators 6-3 Penguins",
+   "nota": "Doblete de Claude Giroux"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Hurricanes 5-3 Red Wings"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Thunder 114-109 Heat"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Suns 121-102 Knicks"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Nuggets 123-114 Timberwolves"
+  },
+  {
    "f": "2026-12-30",
    "dep": "Béisbol",
    "comp": "Liga Mexicana del Pacífico",
@@ -871,67 +936,6 @@
    "dep": "Hockey",
    "comp": "Mundial Juvenil IIHF Sub-20 2027",
    "e": "Letonia 3-2 Noruega"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Everton 0-0 Manchester City",
-   "nota": "El City cierra el año con empate"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Birmingham Bowl",
-   "e": "South Carolina 35-27 East Carolina"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Pop-Tarts Bowl",
-   "e": "Oklahoma State 44-21 Clemson",
-   "nota": "Clemson termina la temporada 8-5"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Estados Unidos 2-1 Finlandia (TE)",
-   "nota": "Gol de Jacob Kvasnicka en tiempo extra; EU, líder del Grupo A"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Canadá 7-1 Noruega",
-   "nota": "Reschny con cuatro puntos; Canadá sigue invicto"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Chequia 4-1 Suiza",
-   "nota": "Doblete de Vaclav Nestrasil"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Yaquis 9-4 Venados",
-   "nota": "Juego pendiente reprogramado, en Ciudad Obregón; jonrón de Reivaj García"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Alamo Bowl",
-   "e": "Oregon 38-16 Houston"
-  },
-  {
-   "f": "2026-12-29",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico",
-   "e": "Tomateros 6-4 Mayos",
-   "nota": "Culiacán remontó un 0-4"
   }
  ]
 }
