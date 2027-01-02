@@ -1,6 +1,6 @@
 {
- "actualizado": 1798863387254,
- "fuente": "ESPN, NHL.com, NBA.com, CBS Sports, Yahoo Sports, College Football Playoff, Fox Sports, Flashscore, Premier League, Luz Noticias, El Imparcial, Heraldo de México, Mediotiempo, SoloBoxeo, Claro Sports, Golf Digest, IIHF, RaceUp",
+ "actualizado": 1798888803122,
+ "fuente": "ESPN, NHL.com, NBA.com, CBS Sports, Yahoo Sports, College Football Playoff, Fox Sports, Flashscore, Premier League, Luz Noticias, El Imparcial, Heraldo de México, Mediotiempo, SoloBoxeo, Claro Sports, Golf Digest, IIHF, RaceUp, Sky Sports, TV Azteca, Flashscore",
  "agenda": [
   {
    "f": "2027-01-02",
@@ -53,6 +53,15 @@
    "comp": "Mundial Juvenil IIHF Sub-20 2027 · Cuartos de final",
    "e": "Finlandia vs Suiza",
    "lugar": "Marchant Crane Centrium, Red Deer"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "14:30",
+   "dep": "Dardos",
+   "comp": "Mundial de Dardos PDC 2026/27 · Semifinales",
+   "e": "Ross Smith vs Ryan Joyce y Luke Littler vs Luke Humphries",
+   "lugar": "Alexandra Palace, Londres",
+   "nota": "19:30 h de Reino Unido"
   },
   {
    "f": "2027-01-02",
@@ -210,14 +219,6 @@
    "lugar": "Arena GNP Seguros, Acapulco"
   },
   {
-   "f": "2027-01-02",
-   "h": "",
-   "dep": "Béisbol",
-   "comp": "Liga Mexicana del Pacífico · Playoffs",
-   "e": "Arranca la primera ronda de playoffs",
-   "nota": "Del 2 al 10 de enero, a siete juegos. Cruces: Naranjeros vs Venados, Charros vs Tomateros, Yaquis vs Cañeros, Águilas vs Algodoneros"
-  },
-  {
    "f": "2027-01-03",
    "h": "09:00",
    "dep": "Fútbol",
@@ -255,6 +256,15 @@
   },
   {
    "f": "2027-01-03",
+   "h": "15:00",
+   "dep": "Dardos",
+   "comp": "Mundial de Dardos PDC 2026/27",
+   "e": "Final del Mundial de Dardos",
+   "lugar": "Alexandra Palace, Londres",
+   "nota": "20:00 h de Reino Unido; primera final en domingo en el Great Hall"
+  },
+  {
+   "f": "2027-01-03",
    "h": "16:25",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 17",
@@ -281,29 +291,12 @@
   },
   {
    "f": "2027-01-03",
-   "h": "19:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Cavaliers vs Rockets",
-   "lugar": "Houston"
-  },
-  {
-   "f": "2027-01-03",
    "h": "20:20",
    "dep": "Futbol americano",
    "comp": "NFL · Semana 17 (Sunday Night Football)",
    "e": "Broncos de Denver vs Patriots de Nueva Inglaterra",
    "lugar": "Foxborough",
    "tv": "NBC/Peacock"
-  },
-  {
-   "f": "2027-01-03",
-   "h": "",
-   "dep": "Dardos",
-   "comp": "Mundial de Dardos PDC 2026/27",
-   "e": "Final del Mundial de Dardos",
-   "lugar": "Alexandra Palace, Londres",
-   "nota": "Primera final en domingo en el Great Hall"
   },
   {
    "f": "2027-01-03",
@@ -368,31 +361,31 @@
    "nota": "Juego 4 el 6 de enero; juego 5, si hace falta, el 7"
   },
   {
-   "f": "2027-01-06",
-   "h": "06:30",
-   "dep": "Fútbol",
-   "comp": "Serie A · Jornada 18",
-   "e": "Juventus vs Torino",
-   "lugar": "Turín",
-   "nota": "12:30 h de Italia"
-  },
-  {
    "f": "2027-01-08",
-   "h": "14:30",
-   "dep": "Fútbol",
-   "comp": "Bundesliga",
-   "e": "Borussia Dortmund vs Mainz 05",
-   "lugar": "Dortmund",
-   "nota": "Regresa la Bundesliga; 20:30 h de Alemania"
-  },
-  {
-   "f": "2027-01-08",
-   "h": "",
+   "h": "20:00",
    "dep": "Fútbol",
    "comp": "Liga MX · Clausura 2027, Jornada 1",
-   "e": "Arranca el Clausura 2027: Atlante vs Querétaro, Atlas vs León y FC Juárez vs Cruz Azul",
-   "lugar": "",
-   "nota": "América vs Necaxa y Tijuana vs Chivas el sábado 9"
+   "e": "Atlante vs Querétaro",
+   "lugar": "Estadio Banorte, Ciudad de México",
+   "nota": "Arranca el Clausura 2027; 19:00 h del centro de México"
+  },
+  {
+   "f": "2027-01-08",
+   "h": "22:00",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Clausura 2027, Jornada 1",
+   "e": "Atlas vs León",
+   "lugar": "Estadio Jalisco, Guadalajara",
+   "nota": "21:00 h del centro de México"
+  },
+  {
+   "f": "2027-01-08",
+   "h": "22:00",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Clausura 2027, Jornada 1",
+   "e": "FC Juárez vs Cruz Azul",
+   "lugar": "Estadio Olímpico Benito Juárez, Ciudad Juárez",
+   "nota": "21:00 h del centro de México"
   },
   {
    "f": "2027-01-09",
@@ -423,6 +416,15 @@
   },
   {
    "f": "2027-01-09",
+   "h": "18:00",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Clausura 2027, Jornada 1",
+   "e": "Atlético de San Luis vs Pumas",
+   "lugar": "Estadio Libertad Financiera, San Luis Potosí",
+   "nota": "17:00 h del centro de México"
+  },
+  {
+   "f": "2027-01-09",
    "h": "20:00",
    "dep": "Fútbol",
    "comp": "Liga MX Femenil · Clausura 2027, Jornada 1",
@@ -432,21 +434,39 @@
   },
   {
    "f": "2027-01-09",
+   "h": "20:00",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Clausura 2027, Jornada 1",
+   "e": "América vs Necaxa",
+   "lugar": "Estadio Banorte, Ciudad de México",
+   "nota": "19:00 h del centro de México"
+  },
+  {
+   "f": "2027-01-09",
+   "h": "20:00",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Clausura 2027, Jornada 1",
+   "e": "Tigres vs Santos Laguna",
+   "lugar": "Estadio Universitario, San Nicolás de los Garza",
+   "nota": "19:00 h del centro de México"
+  },
+  {
+   "f": "2027-01-09",
+   "h": "22:00",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Clausura 2027, Jornada 1",
+   "e": "Tijuana vs Chivas",
+   "lugar": "Estadio Caliente, Tijuana",
+   "nota": "21:00 h del centro de México"
+  },
+  {
+   "f": "2027-01-09",
    "h": "",
    "dep": "Rally",
    "comp": "Rally Dakar 2027",
    "e": "Arranca el Dakar con el prólogo",
    "lugar": "Portimão, Portugal",
    "nota": "Del 9 al 23 de enero; termina en Marrakech, Marruecos"
-  },
-  {
-   "f": "2027-01-09",
-   "h": "",
-   "dep": "Fútbol",
-   "comp": "Liga MX · Clausura 2027, Jornada 1",
-   "e": "América vs Necaxa",
-   "lugar": "Estadio Banorte, Ciudad de México",
-   "nota": "Programado a las 19:00 h (horario publicado sin zona); también Tigres vs Santos y Tijuana vs Chivas"
   },
   {
    "f": "2027-01-09",
@@ -501,12 +521,21 @@
   },
   {
    "f": "2027-01-10",
-   "h": "",
+   "h": "19:00",
    "dep": "Fútbol",
    "comp": "Liga MX · Clausura 2027, Jornada 1",
-   "e": "Pachuca vs Rayados",
+   "e": "Toluca vs Puebla",
+   "lugar": "Estadio Nemesio Diez, Toluca",
+   "nota": "18:00 h del centro de México"
+  },
+  {
+   "f": "2027-01-10",
+   "h": "21:00",
+   "dep": "Fútbol",
+   "comp": "Liga MX · Clausura 2027, Jornada 1",
+   "e": "Pachuca vs Rayados de Monterrey",
    "lugar": "Estadio Hidalgo, Pachuca",
-   "nota": "Programado a las 20:00 h (horario publicado sin zona); antes, Toluca vs Puebla"
+   "nota": "20:00 h del centro de México"
   },
   {
    "f": "2027-01-10",
@@ -756,6 +785,39 @@
    "e": "Pistons 119-104 Magic"
   },
   {
+   "f": "2027-01-01",
+   "dep": "Dardos",
+   "comp": "Mundial de Dardos PDC 2026/27 · Cuartos de final",
+   "e": "Luke Littler 5-3 Rob Cross",
+   "nota": "Littler va por su tercer título mundial"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Dardos",
+   "comp": "Mundial de Dardos PDC 2026/27 · Cuartos de final",
+   "e": "Luke Humphries 5-1 Andrew Gilding",
+   "nota": "Ross Smith venció 5-2 a Gary Anderson y Ryan Joyce 5-1 a Alan Soutar"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Celtics 121-107 Jazz",
+   "nota": "Paul George, 33 puntos"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "76ers 113-101 Bucks"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Mavericks 114-104 Rockets"
+  },
+  {
    "f": "2026-12-31",
    "dep": "Hockey",
    "comp": "Mundial Juvenil IIHF Sub-20 2027",
@@ -906,37 +968,6 @@
    "comp": "NCAA · CFP cuartos de final (Fiesta Bowl)",
    "e": "(2) Utah 35-18 (7) Miami",
    "nota": "Utah avanza a la semifinal del Sugar Bowl"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Gator Bowl",
-   "e": "(23) Auburn 61-17 Louisville"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Futbol americano",
-   "comp": "NCAA · Music City Bowl",
-   "e": "Penn State 27-20 (24) Kentucky"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Fulham 1-2 Arsenal",
-   "nota": "Arsenal amplía a seis puntos su ventaja en la cima"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Aston Villa 2-5 Liverpool"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Ipswich Town 0-4 Chelsea"
   }
  ]
 }
