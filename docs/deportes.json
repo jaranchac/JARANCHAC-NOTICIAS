@@ -1,122 +1,7 @@
 {
- "actualizado": 1798802118501,
- "fuente": "ESPN, NHL.com, NBA.com, StadiumRant, SportBusy, CBS Sports, Yahoo Sports, IIHF, Premier League, Football Web Pages, El Desmarque, Juventus.com, SI, El Imparcial, Claro Sports, SoloBoxeo, De10, Los Noticieristas",
+ "actualizado": 1798863387254,
+ "fuente": "ESPN, NHL.com, NBA.com, CBS Sports, Yahoo Sports, College Football Playoff, Fox Sports, Flashscore, Premier League, Luz Noticias, El Imparcial, Heraldo de México, Mediotiempo, SoloBoxeo, Claro Sports, Golf Digest, IIHF, RaceUp",
  "agenda": [
-  {
-   "f": "2027-01-01",
-   "h": "12:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · CFP cuartos de final (Cotton Bowl)",
-   "e": "(3) Notre Dame vs (11) Iowa",
-   "lugar": "Arlington, Texas"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "14:00",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Panthers de Florida vs Predators de Nashville",
-   "lugar": "Nashville"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "15:00",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Leeds United vs Everton",
-   "lugar": "Elland Road, Leeds",
-   "nota": "20:00 h de Reino Unido"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "15:00",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Bruins de Boston vs Blackhawks de Chicago",
-   "lugar": "Chicago"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "16:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · CFP cuartos de final (Peach Bowl)",
-   "e": "(1) Georgia vs (8) BYU",
-   "lugar": "Atlanta"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "17:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Spurs vs Wizards",
-   "lugar": "Washington"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "18:00",
-   "dep": "Lucha libre",
-   "comp": "CMLL · Sin Salida 2027",
-   "e": "Jaula con 12 luchadores: 8 máscaras y 4 cabelleras en juego",
-   "lugar": "Arena México, Ciudad de México",
-   "nota": "17:00 h del centro de México"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "18:00",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Wild de Minnesota vs Penguins de Pittsburgh",
-   "lugar": "Pittsburgh"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "19:30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Clippers vs Raptors",
-   "lugar": "Toronto"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "20:00",
-   "dep": "Futbol americano",
-   "comp": "NCAA · CFP cuartos de final (Rose Bowl)",
-   "e": "(4) Wake Forest vs (5) Texas",
-   "lugar": "Pasadena"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "20:00",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "76ers vs Bucks",
-   "lugar": "Milwaukee"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "20:30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Mavericks vs Rockets",
-   "lugar": "Houston"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "21:30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Celtics vs Jazz",
-   "lugar": "Salt Lake City"
-  },
-  {
-   "f": "2027-01-01",
-   "h": "",
-   "dep": "Tenis",
-   "comp": "United Cup 2027",
-   "e": "Arranca la United Cup (equipos mixtos ATP/WTA)",
-   "lugar": "Perth y Sídney, Australia",
-   "nota": "Del 1 al 10 de enero"
-  },
   {
    "f": "2027-01-02",
    "h": "07:30",
@@ -163,6 +48,14 @@
   },
   {
    "f": "2027-01-02",
+   "h": "13:00",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027 · Cuartos de final",
+   "e": "Finlandia vs Suiza",
+   "lugar": "Marchant Crane Centrium, Red Deer"
+  },
+  {
+   "f": "2027-01-02",
    "h": "15:00",
    "dep": "Fútbol",
    "comp": "LaLiga · Jornada 18",
@@ -185,6 +78,24 @@
    "dep": "Hockey",
    "comp": "NHL",
    "e": "Oilers de Edmonton vs Red Wings de Detroit"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "15:30",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027 · Cuartos de final",
+   "e": "Chequia vs Suecia",
+   "lugar": "Rogers Place, Edmonton"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "16:00",
+   "dep": "Futbol americano",
+   "comp": "NCAA · CFP cuartos de final (Rose Bowl)",
+   "e": "(4) Wake Forest vs (5) Texas",
+   "lugar": "Rose Bowl, Pasadena",
+   "tv": "ABC",
+   "nota": "Aplazado del 1 de enero por lluvias e inundaciones en el sur de California; el ganador enfrenta a Georgia en el Orange Bowl"
   },
   {
    "f": "2027-01-02",
@@ -211,6 +122,14 @@
    "comp": "NBA",
    "e": "Knicks vs Nuggets",
    "lugar": "Denver"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "18:00",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027 · Cuartos de final",
+   "e": "Estados Unidos vs Letonia",
+   "lugar": "Marchant Crane Centrium, Red Deer"
   },
   {
    "f": "2027-01-02",
@@ -249,6 +168,41 @@
   },
   {
    "f": "2027-01-02",
+   "h": "20:00",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico · Playoffs, juego 1",
+   "e": "Cañeros de Los Mochis vs Yaquis de Obregón",
+   "lugar": "Chevron Park, Los Mochis",
+   "nota": "18:00 h de Sinaloa; juego 2 el domingo a las 17:00 h locales"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "20:00",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico · Playoffs, juego 1",
+   "e": "Algodoneros de Guasave vs Águilas de Mexicali",
+   "lugar": "Kuroda Park, Guasave",
+   "nota": "18:00 h de Sinaloa"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "20:05",
+   "dep": "Béisbol",
+   "comp": "Liga Mexicana del Pacífico · Playoffs, juego 1",
+   "e": "Tomateros de Culiacán vs Charros de Jalisco",
+   "lugar": "Estadio Juan Ley Fong, Culiacán",
+   "nota": "18:05 h de Sinaloa"
+  },
+  {
+   "f": "2027-01-02",
+   "h": "20:30",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027 · Cuartos de final",
+   "e": "Canadá vs Eslovaquia",
+   "lugar": "Rogers Place, Edmonton"
+  },
+  {
+   "f": "2027-01-02",
    "h": "",
    "dep": "Lucha libre",
    "comp": "AAA · Función especial",
@@ -262,15 +216,6 @@
    "comp": "Liga Mexicana del Pacífico · Playoffs",
    "e": "Arranca la primera ronda de playoffs",
    "nota": "Del 2 al 10 de enero, a siete juegos. Cruces: Naranjeros vs Venados, Charros vs Tomateros, Yaquis vs Cañeros, Águilas vs Algodoneros"
-  },
-  {
-   "f": "2027-01-02",
-   "h": "",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027 · Cuartos de final",
-   "e": "Cuatro partidos de cuartos de final",
-   "lugar": "Edmonton y Red Deer, Canadá",
-   "nota": "Canadá vs Eslovaquia a las 20:30 y Chequia vs el 3º del Grupo A a las 15:30 en Edmonton (hora del Este, igual a Cancún, según NHL.com); Suiza y Letonia juegan en Red Deer ante el 2º y el 1º del Grupo A"
   },
   {
    "f": "2027-01-03",
@@ -607,20 +552,20 @@
   },
   {
    "f": "2027-01-14",
-   "h": "18:30",
+   "h": "19:30",
    "dep": "Futbol americano",
    "comp": "NCAA · CFP semifinal (Orange Bowl)",
-   "e": "Semifinal del College Football Playoff",
-   "lugar": "Miami Gardens, Florida",
+   "e": "(1) Georgia vs ganador del Rose Bowl (Texas o Wake Forest)",
+   "lugar": "Hard Rock Stadium, Miami Gardens, Florida",
    "tv": "TNT, truTV, HBO Max"
   },
   {
    "f": "2027-01-15",
-   "h": "18:30",
+   "h": "19:30",
    "dep": "Futbol americano",
    "comp": "NCAA · CFP semifinal (Sugar Bowl)",
-   "e": "Semifinal del College Football Playoff",
-   "lugar": "Nueva Orleans, Luisiana",
+   "e": "(3) Notre Dame vs (2) Utah",
+   "lugar": "Caesars Superdome, Nueva Orleans",
    "tv": "ABC, ESPN"
   },
   {
@@ -659,6 +604,32 @@
    "nota": "Del 17 al 31 de enero"
   },
   {
+   "f": "2027-01-21",
+   "h": "",
+   "dep": "Golf",
+   "comp": "PGA Tour · The American Express",
+   "e": "Primer torneo del PGA Tour en 2027",
+   "lugar": "PGA West, La Quinta, California",
+   "nota": "Del 21 al 24 de enero; sin gira de Hawái este año"
+  },
+  {
+   "f": "2027-01-25",
+   "h": "19:30",
+   "dep": "Futbol americano",
+   "comp": "NCAA · CFP Campeonato Nacional",
+   "e": "Final del College Football Playoff",
+   "lugar": "Allegiant Stadium, Las Vegas",
+   "tv": "ABC, ESPN"
+  },
+  {
+   "f": "2027-01-30",
+   "h": "",
+   "dep": "Box",
+   "comp": "Título pesado OMB",
+   "e": "Daniel Dubois vs Joseph Parker",
+   "lugar": "Manchester, Inglaterra"
+  },
+  {
    "f": "2027-01-31",
    "h": "",
    "dep": "Fútbol",
@@ -666,6 +637,15 @@
    "e": "México vs Guatemala",
    "lugar": "",
    "nota": "Primer partido del Tri en 2027"
+  },
+  {
+   "f": "2027-01-31",
+   "h": "",
+   "dep": "Atletismo",
+   "comp": "Medio Maratón Playa del Carmen 2027",
+   "e": "Medio maratón en la Riviera Maya",
+   "lugar": "Playa del Carmen, Quintana Roo",
+   "nota": "Fecha según calendarios de carreras"
   },
   {
    "f": "2027-02-01",
@@ -695,6 +675,93 @@
   }
  ],
  "resultados": [
+  {
+   "f": "2027-01-01",
+   "dep": "Futbol americano",
+   "comp": "NCAA · CFP cuartos de final (Cotton Bowl)",
+   "e": "(3) Notre Dame 34-21 (11) Iowa",
+   "nota": "CJ Carr lanzó 3 touchdowns; Notre Dame enfrenta a Utah en el Sugar Bowl"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Futbol americano",
+   "comp": "NCAA · CFP cuartos de final (Peach Bowl)",
+   "e": "(1) Georgia 31-15 (8) BYU",
+   "nota": "Dos pases de touchdown de Gunner Stockton; Georgia va al Orange Bowl"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Fútbol",
+   "comp": "Premier League",
+   "e": "Leeds United 3-1 Everton"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Lucha libre",
+   "comp": "CMLL · Sin Salida 2027",
+   "e": "Raider gana la jaula y le quita la máscara a Péndulo",
+   "nota": "Arena México"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Predators 4-3 Panthers (penales)",
+   "nota": "Steven Stamkos anotó el penal decisivo"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Blackhawks 3-2 Bruins",
+   "nota": "Doblete de Oliver Moore"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Wild 5-2 Penguins",
+   "nota": "Dos goles de Quinn Hughes"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Ducks 3-1 Devils",
+   "nota": "Tres goles de Anaheim en el tercer periodo"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Hockey",
+   "comp": "NHL",
+   "e": "Flyers 2-1 Sharks"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Spurs 120-101 Wizards"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Raptors 130-95 Clippers",
+   "nota": "Collin Murray-Boyles, 28 puntos y 9 robos"
+  },
+  {
+   "f": "2027-01-01",
+   "dep": "Básquetbol",
+   "comp": "NBA",
+   "e": "Pistons 119-104 Magic"
+  },
+  {
+   "f": "2026-12-31",
+   "dep": "Hockey",
+   "comp": "Mundial Juvenil IIHF Sub-20 2027",
+   "e": "Estados Unidos 6-2 Suecia",
+   "nota": "EU cierra invicto la fase de grupos"
+  },
   {
    "f": "2026-12-31",
    "dep": "Futbol americano",
@@ -835,48 +902,6 @@
   },
   {
    "f": "2026-12-30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Warriors 106-105 Rockets"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Suns 123-117 76ers"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Knicks 115-111 Jazz"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Raptors 113-100 Wizards"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Pistons 115-97 Pelicans"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Oilers 4-1 Bruins"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Kings 3-2 Maple Leafs"
-  },
-  {
-   "f": "2026-12-30",
    "dep": "Futbol americano",
    "comp": "NCAA · CFP cuartos de final (Fiesta Bowl)",
    "e": "(2) Utah 35-18 (7) Miami",
@@ -912,30 +937,6 @@
    "dep": "Fútbol",
    "comp": "Premier League",
    "e": "Ipswich Town 0-4 Chelsea"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Fútbol",
-   "comp": "Premier League",
-   "e": "Manchester United 2-0 Sunderland"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Básquetbol",
-   "comp": "NBA",
-   "e": "Celtics 115-100 Bulls"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Hockey",
-   "comp": "NHL",
-   "e": "Capitals 4-2 Islanders"
-  },
-  {
-   "f": "2026-12-30",
-   "dep": "Hockey",
-   "comp": "Mundial Juvenil IIHF Sub-20 2027",
-   "e": "Letonia 3-2 Noruega"
   }
  ]
 }
