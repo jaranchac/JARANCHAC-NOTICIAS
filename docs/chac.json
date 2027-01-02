@@ -1,5 +1,95 @@
 [
  {
+  "t": "Carnaval Veracruz 2027",
+  "v": "2027-01-02",
+  "r": "carnaval.*veracruz|veracruz.*carnaval",
+  "a": "🎭 El Carnaval de Veracruz 2027 (edición 103) va del 2 al 10 de febrero: abre con la Quema del Mal Humor el martes 2, hay desfiles el sábado 6 y el domingo 7, y cierra el miércoles 10 con el Entierro de Juan Carnaval. Confirma cartelera y horarios en fuentes oficiales del municipio."
+ },
+ {
+  "t": "Toluca Clausura 2027",
+  "v": "2027-01-02",
+  "r": "toluca",
+  "a": "⚽ Toluca abre el Clausura 2027 recibiendo al Puebla el domingo 10 de enero a las 18:00 (hora del centro de México) en el Nemesio Díez, en el primer partido de liga de Diego Alonso como técnico. Horarios y canal pueden cambiar: confirma en Liga MX."
+ },
+ {
+  "t": "mariposa monarca santuarios",
+  "v": "2027-01-02",
+  "r": "mariposa.*monarca|monarca.*(santuario|mariposa)|santuarios? .*monarca",
+  "a": "🦋 La mariposa monarca hiberna en los bosques de Michoacán y el Estado de México. Esta temporada hay santuarios abiertos como El Rosario, Sierra Chincua, Senguio, Cerro Prieto, Los Remedios y El Asoleadero en Michoacán, y La Mesa en Edomex. Suele verse de noviembre a marzo; confirma apertura y tarifas antes de ir."
+ },
+ {
+  "t": "ballena gris Baja",
+  "v": "2027-01-02",
+  "r": "ballena.*(gris|baja|guerrero negro|san ignacio|magdalena)|(baja|guerrero negro).*ballena",
+  "a": "🐋 La ballena gris se ve en Baja California Sur, en las lagunas Ojo de Liebre (Guerrero Negro), San Ignacio y Bahía Magdalena. La temporada va del 15 de diciembre al 30 de abril (Bahía Magdalena desde el 1 de enero); febrero es el mejor mes por las crías. Reserva con operadores autorizados."
+ },
+ {
+  "t": "Año Nuevo Chino 2027",
+  "v": "2027-01-02",
+  "r": "^(?!.*(fuegos|fin de ano|nochevieja)).*(ano nuevo chino|chino.*ano nuevo|chinese new year)",
+  "a": "🧧 El Año Nuevo Chino 2027 es el 6 de febrero y da inicio al año de la Cabra según el calendario lunar. En México hay festejos con danza del dragón, sobre todo en la Ciudad de México; revisa la agenda local para horarios."
+ },
+ {
+  "t": "resultados NBA",
+  "v": "2027-01-02",
+  "r": "(nba|basquet(bol)?).*(anoche|ayer|resultado|marcador|hoy|quien gano)|(resultado|marcador|quien gano).*(nba|basquet)",
+  "a": "🏀 No tengo marcadores en tiempo real de la NBA. Para resultados de anoche y la tabla, consulta nba.com, la app oficial de la NBA o ESPN. Si quieres, te ayudo con otros deportes del día en la sección de deportes del sitio."
+ },
+ {
+  "t": "renta de autos seguro",
+  "v": "2027-01-02",
+  "r": "(seguro|insurance).*(renta|rentar|alquil|auto|coche|carro)|(rentar|renta de|alquil).*(auto|coche|carro).*(seguro|cancun)",
+  "a": "🚗 Al rentar auto en México la ley exige seguro de responsabilidad civil a terceros, y suele cobrarse aparte aunque tu tarjeta cubra daños al vehículo. Lee el contrato, pide el precio final con seguros incluidos y confirma qué cubre tu tarjeta. Revisa el auto con fotos al recibirlo."
+ },
+ {
+  "t": "Cancún a Mahahual",
+  "v": "2027-01-02",
+  "r": "mahahual|costa maya",
+  "a": "🚌 Mahahual está en la Costa Maya, al sur de Quintana Roo, a unas 4 a 5 horas de Cancún por carretera. Hay autobuses ADO con transbordo rumbo a Chetumal/Limones y traslados privados; confirma rutas y horarios actuales en ADO. Es un pueblo tranquilo de playa y buceo."
+ },
+ {
+  "t": "surf en México",
+  "v": "2027-01-02",
+  "r": "(surf|surfear|surfing|olas para surf)",
+  "a": "🏄 Para surfear en México: Puerto Escondido (Playa Zicatela, olas potentes para expertos), Sayulita y Punta de Mita en Nayarit, y Baja California (Todos Santos, San Miguel). En Cancún y el Caribe hay poco oleaje. Revisa el pronóstico de olas y la temporada antes de ir."
+ },
+ {
+  "t": "Palenque Chiapas",
+  "v": "2027-01-02",
+  "r": "^(?!.*(cuesta|precio|tarifa|boleto|costo|tren maya)).*palenque",
+  "a": "🏛️ Palenque es una zona arqueológica maya en la selva de Chiapas, Patrimonio Mundial de la UNESCO, famosa por el Templo de las Inscripciones. Cerca están las cascadas de Misol-Ha y Agua Azul. Hay estación del Tren Maya y se llega desde Cancún en Tren Maya; confirma tarifas y horarios."
+ },
+ {
+  "t": "Guadalajara qué hacer",
+  "v": "2027-01-02",
+  "r": "(guadalajara|tequila jalisco).*(que hacer|visitar|conocer|turismo|recomienda)|(que hacer|que visitar).*guadalajara",
+  "a": "🎺 En Guadalajara visita el Centro Histórico y la Catedral, los murales de Orozco en el Hospicio Cabañas, Tlaquepaque y Tonalá para artesanías, y prueba la torta ahogada. Cerca, el pueblo mágico de Tequila y su paisaje agavero (Patrimonio UNESCO) se visitan en tour o en el Tequila Express."
+ },
+ {
+  "t": "San Miguel de Allende",
+  "v": "2027-01-02",
+  "r": "san miguel de allende|san miguel allende",
+  "a": "🏙️ San Miguel de Allende, en Guanajuato, es Patrimonio Mundial de la UNESCO: calles empedradas, la Parroquia de San Miguel Arcángel, galerías, mercado de artesanías y gastronomía. Se llega por carretera desde Querétaro (aprox. 1 hora) o del aeropuerto de Querétaro o del Bajío."
+ },
+ {
+  "t": "receta sopa de tortilla",
+  "v": "2027-01-02",
+  "r": "(receta|como (hacer|preparo|se hace)|preparar).*sopa (de )?tortilla|sopa azteca",
+  "a": "🍲 Sopa de tortilla (4 porciones): fríe 8 tortillas en tiras hasta dorar. Licúa 4 jitomates con 1/4 de cebolla y 2 dientes de ajo, fríe y agrega 1 L de caldo de pollo; hierve 15 min con 1 chile pasilla asado. Sirve con las tiras, aguacate, queso fresco, crema y chicharrón."
+ },
+ {
+  "t": "receta pico de gallo",
+  "v": "2027-01-02",
+  "r": "(receta|como (hacer|preparo|se hace)|preparar).*pico de gallo",
+  "a": "🍅 Pico de gallo (4 porciones): pica 4 jitomates sin semillas, 1/2 cebolla, 1 o 2 chiles serranos y 1/2 taza de cilantro. Mezcla con el jugo de 2 limones y sal al gusto. Déjalo reposar 10 min y sírvelo con totopos, tacos o carnes asadas."
+ },
+ {
+  "t": "receta salsa verde",
+  "v": "2027-01-02",
+  "r": "(receta|como (hacer|preparo|se hace)|preparar).*salsa verde",
+  "a": "🌶️ Salsa verde (2 tazas): hierve 500 g de tomates verdes con 2 o 3 chiles serranos y 1/4 de cebolla 8 minutos. Licúa con 1 diente de ajo, un puño de cilantro y sal. Prueba y ajusta el picante; sírvela fría o caliente con tacos, chilaquiles o carnes."
+ },
+ {
   "t": "feriados puentes 2027",
   "v": "2027-01-01",
   "r": "(dia de la constitucion|natalicio|benito juarez|puentes?|dias? (feriados?|festivos?|inhabiles)|feriados?).*(2027|febrero|marzo|mexico)|(febrero|marzo).*(feriados?|puente|dia festivo)",
